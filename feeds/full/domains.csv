@@ -1,4 +1,8 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
+domain,2e6veme8xs.bmssystemg188.us,high,2026-11-28T23:07:45.493172+00:00,2026-11-28T23:07:45.493172+00:00,1,,"C&C domain used by SprySOCKS payload variant, attacker-registered lookalike infrastructure",c2
+domain,793tggz7mw91.itcom666.live,high,2026-11-28T23:07:45.493172+00:00,2026-11-28T23:07:45.493172+00:00,1,,"Subdomain on itcom666.live, a C&C domain attributed to Earth Lusca, sharing IP overlap with attacker infrastructure",c2
+domain,itcom666.live,high,2026-11-28T23:07:45.493172+00:00,2026-11-28T23:07:45.493172+00:00,1,,Explicitly described as a known C&C domain attributed to Earth Lusca,c2
+domain,lt76ux.confenos.shop,high,2026-11-28T23:07:45.493172+00:00,2026-11-28T23:07:45.493172+00:00,1,,C&C domain embedded in SprySOCKS payload version 1.3.6,c2
 domain,ccsigen321qc.com,high,2026-10-29T13:00:00+00:00,2026-11-28T07:52:32+00:00,2,,"Named as the command-and-control host that the compromised device sent 144 HTTPS POST requests to, indicating attacker-controlled C2 infrastructure.",c2
 domain,codes-team.com,high,2026-11-26T14:04:54.446769+00:00,2026-11-27T14:38:16.983793+00:00,1,,Root domain registered March 2026 hosting lookalike fake software download subdomains impersonating Teams and Roblox pages; attacker-registered.,fake_software
 domain,monkeysholder.info,high,2026-11-26T14:04:54.446769+00:00,2026-11-27T14:38:16.983793+00:00,1,,C2 server serving the Vinci RAT stager via api.php and index.php endpoints.,c2
@@ -14,9 +18,9 @@ domain,cgfcbftdsf-microsoft-auth-portal.static.hf.space,high,2026-11-26T10:36:03
 domain,accenture.international-interviews.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-impersonating phishing subdomain hosting fake Accenture site,phishing
 domain,nvidia.feedback-study.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-specific lookalike subdomain hosting a phishing page impersonating Nvidia,phishing
 domain,newpayapp.com,high,2026-11-23T15:15:15+00:00,2026-11-26T17:06:30.691545+00:00,2,,"Attempted malware domain first registered by the GT13 actor, per the article's attribution of attack infrastructure.",malware
-domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious VS Code extension contacts to receive tasks, operated by the attackers",c2
-domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered lookalike sender domain for the fake recruitment campaign,phishing
-domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the attackers to lure targets into running malware-laced projects,malware
+domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious extension contacts to receive the second-stage task script, tied to fake recruiter campaign",c2
+domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,"Lookalike sender domain registered seven days before the phishing emails, used to lure recruits",phishing
+domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal lookalike registered by the campaign operators to lure targets into running malware-laced assessments,malware
 domain,beta666888.cc,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,"Server address the buyer configures in the builder-generated RAT payloads, operating as the C2 backend for the seller's toolkit",c2
 domain,esou.bond,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,Seller's domain hosting 102 numbered subdomain download-page templates used to spread the RAT to victims,malware|fake_software
 domain,ftp.rivardxteriaspte.co.uk,high,2026-11-26T14:38:30.811044+00:00,2026-11-26T14:38:30.811044+00:00,1,,Article states this is a C2 server run by the malicious actor for FTP exfiltration communications,c2
@@ -35,6 +39,7 @@ domain,static.docs-helper.top,high,2026-11-26T12:42:14+00:00,2026-11-26T13:04:00
 domain,svc.workplace-local.com,high,2026-11-26T12:42:14+00:00,2026-11-26T13:04:00.879904+00:00,2,,Listed under C2 Domains (installer module and MDM) in IOC section,c2
 domain,upfiles.top,high,2026-11-26T12:42:14+00:00,2026-11-26T13:04:00.879904+00:00,2,,Listed as download host in malware hosting IOCs,malware
 domain,wallpaper-engine.pro,high,2026-11-26T12:42:14+00:00,2026-11-26T13:04:00.879904+00:00,2,,Listed under Malware Hosting Domains; impersonates Wallpaper Engine,malware
+domain,keef.cc,high,2026-11-26T11:16:35+00:00,2026-11-26T11:16:35+00:00,1,,Named as the remote communication endpoint (C2) of the KeefStealer sample,c2
 domain,cloaderx.sytes.net,high,2026-11-25T19:44:32+00:00,2026-11-25T19:44:32+00:00,1,,Named as the C2 domain the LuaJIT dropper calls back to; dynamic DNS subdomain used for malware callbacks,c2|dynamic_dns
 domain,activisionblizzard-legal.com,high,2026-11-24T17:00:36.145307+00:00,2026-11-25T15:38:09.370457+00:00,1,,"Brand-themed legal lookalike domain in the vishing lure cluster, attacker-registered for credential phishing",phishing
 domain,henryschein-legal.com,high,2026-11-24T17:00:36.145307+00:00,2026-11-25T15:38:09.370457+00:00,1,,Attacker-registered lookalike lure domain targeting Henry Schein,phishing
