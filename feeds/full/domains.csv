@@ -1,12 +1,18 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
+domain,moooooooooooops.cv,high,2026-11-29T19:33:02.831978+00:00,2026-11-30T17:00:57.022742+00:00,1,,Listed in the IOC appendix as a C2 domain for the 24 Nov build,c2
+domain,mopsikimilie.cc,high,2026-11-29T19:33:02.831978+00:00,2026-11-30T17:00:57.022742+00:00,1,,Listed in the IOC appendix as a C2 domain from the same kit,c2
+domain,mopsteam.cc,high,2026-11-29T19:33:02.831978+00:00,2026-11-30T17:00:57.022742+00:00,1,,Listed in the IOC appendix as a C2 domain for the 13 and 17 Nov builds,c2
+domain,promptreel.xo.je,high,2026-11-29T19:33:02.831978+00:00,2026-11-30T17:00:57.022742+00:00,1,,Listed as fallback C2 and fake-update payload host in the IOC appendix,c2|malware
+domain,aibigdatausa.com,high,2026-11-30T16:47:14+00:00,2026-11-30T16:47:14+00:00,1,,"Operator-linked infrastructure node embedded in the malware sample, tied to the GreedyRat botnet and proxy service",botnet|c2
+domain,codes-team.com,high,2026-11-26T14:04:54.446769+00:00,2026-11-30T13:03:51.298349+00:00,1,,Root domain registered March 2026 hosting lookalike fake software download subdomains impersonating Teams and Roblox pages; attacker-registered.,fake_software
+domain,monkeysholder.info,high,2026-11-26T14:04:54.446769+00:00,2026-11-30T13:03:51.298349+00:00,1,,C2 server serving the Vinci RAT stager via api.php and index.php endpoints.,c2
+domain,snipp.codes-team.com,high,2026-11-26T13:04:30+00:00,2026-11-30T13:03:51.298349+00:00,2,,Fake snipping tool installation site subdomain under attacker-registered codes-team.com delivering the malicious installer.,fake_software|malware
+domain,lababalbaba.com,high,2026-11-29T17:05:05.336622+00:00,2026-11-30T07:26:58+00:00,2,,Callback/control domain mapped to 45.83.182[.]68 in the crew's payload configuration and hosts-mapping files,c2|malware
 domain,2e6veme8xs.bmssystemg188.us,high,2026-11-28T23:07:45.493172+00:00,2026-11-28T23:07:45.493172+00:00,1,,"C&C domain used by SprySOCKS payload variant, attacker-registered lookalike infrastructure",c2
 domain,793tggz7mw91.itcom666.live,high,2026-11-28T23:07:45.493172+00:00,2026-11-28T23:07:45.493172+00:00,1,,"Subdomain on itcom666.live, a C&C domain attributed to Earth Lusca, sharing IP overlap with attacker infrastructure",c2
 domain,itcom666.live,high,2026-11-28T23:07:45.493172+00:00,2026-11-28T23:07:45.493172+00:00,1,,Explicitly described as a known C&C domain attributed to Earth Lusca,c2
 domain,lt76ux.confenos.shop,high,2026-11-28T23:07:45.493172+00:00,2026-11-28T23:07:45.493172+00:00,1,,C&C domain embedded in SprySOCKS payload version 1.3.6,c2
 domain,ccsigen321qc.com,high,2026-10-29T13:00:00+00:00,2026-11-28T07:52:32+00:00,2,,"Named as the command-and-control host that the compromised device sent 144 HTTPS POST requests to, indicating attacker-controlled C2 infrastructure.",c2
-domain,codes-team.com,high,2026-11-26T14:04:54.446769+00:00,2026-11-27T14:38:16.983793+00:00,1,,Root domain registered March 2026 hosting lookalike fake software download subdomains impersonating Teams and Roblox pages; attacker-registered.,fake_software
-domain,monkeysholder.info,high,2026-11-26T14:04:54.446769+00:00,2026-11-27T14:38:16.983793+00:00,1,,C2 server serving the Vinci RAT stager via api.php and index.php endpoints.,c2
-domain,snipp.codes-team.com,high,2026-11-26T13:04:30+00:00,2026-11-27T14:38:16.983793+00:00,2,,Fake snipping tool installation site subdomain under attacker-registered codes-team.com delivering the malicious installer.,fake_software|malware
 domain,teams-bing.codes-team.com,high,2026-11-27T11:49:34+00:00,2026-11-27T11:49:34+00:00,1,,Attacker-registered subdomain spoofing Microsoft Teams download pages,malware|fake_software
 domain,ollama-ko.com,high,2026-11-27T10:27:26+00:00,2026-11-27T10:27:26+00:00,1,,Impersonating lookalike site distributing the malware installer,malware|fake_software|phishing
 domain,mail.c1a2.top,high,2026-11-27T09:34:01+00:00,2026-11-27T09:34:01+00:00,1,,Attacker-controlled host serving the trojanized payloads (7zr.exe and dsv2_py39_agent.7z) for the Python RAT delivery chain.,malware
@@ -18,9 +24,9 @@ domain,cgfcbftdsf-microsoft-auth-portal.static.hf.space,high,2026-11-26T10:36:03
 domain,accenture.international-interviews.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-impersonating phishing subdomain hosting fake Accenture site,phishing
 domain,nvidia.feedback-study.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-specific lookalike subdomain hosting a phishing page impersonating Nvidia,phishing
 domain,newpayapp.com,high,2026-11-23T15:15:15+00:00,2026-11-26T17:06:30.691545+00:00,2,,"Attempted malware domain first registered by the GT13 actor, per the article's attribution of attack infrastructure.",malware
-domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious extension contacts to receive the second-stage task script, tied to fake recruiter campaign",c2
+domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious VS Code extension contacts and receives tasks from, operated by the attacker",c2
 domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,"Lookalike sender domain registered seven days before the phishing emails, used to lure recruits",phishing
-domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal lookalike registered by the campaign operators to lure targets into running malware-laced assessments,malware
+domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal lookalike used by attackers to lure targets into running malware-laced projects,malware
 domain,beta666888.cc,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,"Server address the buyer configures in the builder-generated RAT payloads, operating as the C2 backend for the seller's toolkit",c2
 domain,esou.bond,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,Seller's domain hosting 102 numbered subdomain download-page templates used to spread the RAT to victims,malware|fake_software
 domain,ftp.rivardxteriaspte.co.uk,high,2026-11-26T14:38:30.811044+00:00,2026-11-26T14:38:30.811044+00:00,1,,Article states this is a C2 server run by the malicious actor for FTP exfiltration communications,c2
