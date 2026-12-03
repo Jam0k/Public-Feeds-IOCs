@@ -1,32 +1,42 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
-domain,13d.pw,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,"Listed in ESET's TZRat IOC table as a TZRat admin panel domain, attacker-run C2 infrastructure",c2
-domain,1f46k.sbs,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,2x1.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,3gi8r.sbs,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,3z4.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,4ad.pw,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,a2d.pw,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,g5k.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,l9t.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,v2.p9a.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,Listed in TZRat IOC table as a TZRat admin panel domain,c2
-domain,v3.p9a.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,2,,Identified as TZRat C&C server hosting the operators' admin panel,c2
-domain,v5.p9a.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-01T20:34:29.068589+00:00,1,,C&C subdomain examined by researchers and listed in IOC table as TZRat admin panel,c2
+domain,moooooooooooops.cv,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed in the IOC appendix as a C2 domain for the 24 Nov build,c2
+domain,mopsikimilie.cc,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed in the IOC appendix as a C2 domain from the same kit,c2
+domain,mopsteam.cc,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed in the IOC appendix as a C2 domain for the 13 and 17 Nov builds,c2
+domain,promptreel.xo.je,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed as fallback C2 and fake-update payload host in the IOC appendix,c2|malware
+domain,openapi.az-sellers.com,high,2026-12-02T22:18:40.391667+00:00,2026-12-02T22:18:40.391667+00:00,1,,Server hosting the apps' exfiltration endpoint (black-team telegram-bot path) receiving victim data; attacker-operated C2-style host.,exfiltration|c2
+domain,13d.pw,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,"Listed in ESET's TZRat IOC table as a TZRat admin panel domain, attacker-registered C2 infrastructure",c2
+domain,1f46k.sbs,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain on attacker C2 infrastructure,c2
+domain,2x1.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain,c2
+domain,3gi8r.sbs,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain,c2
+domain,3z4.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain,c2
+domain,4ad.pw,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain,c2
+domain,a2d.pw,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain,c2
+domain,g5k.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain,c2
+domain,l9t.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain,c2
+domain,v2.p9a.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain,c2
+domain,v3.p9a.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,4,,Identified as TZRat's C&C server with the operators' admin panel,c2
+domain,v5.p9a.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,3,,"C&C server subdomain of the TZRat operators, listed in the IOC table",c2
+domain,newpayapp.com,high,2026-11-23T15:15:15+00:00,2026-12-02T10:30:51.496064+00:00,2,,"Attempted malware domain first registered by the GT13 actor, per the article's attribution of attack infrastructure.",malware
+domain,pcstroretimmyfor4.com,high,2026-12-02T07:24:23+00:00,2026-12-02T07:24:23+00:00,1,,"Known C2 domain of Azerbaijan-linked malware campaign, newly registered",c2
+domain,internet-money.xyz,high,2026-12-01T23:11:27+00:00,2026-12-02T07:05:15+00:00,4,,Microsoft linked this domain to the attacker-controlled CyberStrikeAI instance and intrusion infrastructure.,c2
 domain,rateclue.com,high,2026-12-01T00:00:00+00:00,2026-12-01T12:36:27+00:00,2,,Listed as the external doorway/installer delivery host in the IOC list for the campaign,fake_software|malware
 domain,simpol.info,high,2026-12-01T00:00:00+00:00,2026-12-01T12:36:27+00:00,2,,"Listed as PowerShell delivery, API and ZIP hosting infrastructure for the campaign",malware|c2
 domain,tefhvibe.com,high,2026-12-01T00:00:00+00:00,2026-12-01T12:36:27+00:00,2,,Attacker-controlled redirect target returned by the on-chain contract lookup,traffic_distribution
-domain,newpayapp.com,high,2026-11-23T15:15:15+00:00,2026-12-01T12:07:57.726328+00:00,2,,"Attempted malware domain first registered by the GT13 actor, per the article's attribution of attack infrastructure.",malware
 domain,needtowatchthelist.com,high,2026-12-01T10:12:53.825093+00:00,2026-12-01T10:12:53.825093+00:00,1,,"Explicitly named as one of the malware's C2 domains, registered by the attacker.",c2
 domain,m.needtowatchthelist.com,high,2026-12-01T09:37:01+00:00,2026-12-01T09:37:01+00:00,1,,"Described as the malware's C2 server for command-and-control, indicating attacker-controlled infrastructure.",c2
+domain,dir.sonikjp.org,high,2026-12-01T08:25:18+00:00,2026-12-01T08:25:18+00:00,1,,Hosted the malicious Advanced Installer package that installed the loader,malware
+domain,fruwertrwasq23.top,high,2026-12-01T08:25:18+00:00,2026-12-01T08:25:18+00:00,1,,Live C2 gateway used by the implant,c2
+domain,load.kokas4d.org,high,2026-12-01T08:25:18+00:00,2026-12-01T08:25:18+00:00,1,,Contacted by the Go/Wails loader as stage-two infrastructure,malware
+domain,lodercheck.xyz,high,2026-12-01T08:25:18+00:00,2026-12-01T08:25:18+00:00,1,,Attacker staging domain serving Stage-2 payloads and loaders for the trojanized apps,malware
+domain,lodereservehost.xyz,high,2026-12-01T08:25:18+00:00,2026-12-01T08:25:18+00:00,1,,Attacker host polled by the Stage-3 implant for C2 commands,c2
+domain,lodertech.xyz,high,2026-12-01T08:25:18+00:00,2026-12-01T08:25:18+00:00,1,,Attacker C2 beacon endpoint and shared staging domain for the malware family,c2|malware
+domain,yg2gh9erfyh5f4g.top,high,2026-12-01T08:25:18+00:00,2026-12-01T08:25:18+00:00,1,,Live C2 gateway retrieved from Telegram dead drop by the malware,c2
 domain,minio-api.ultra-cl-test.robcospa.com,high,2026-11-30T21:34:58.973496+00:00,2026-12-01T07:03:43.145921+00:00,1,,Subdomain of attacker-controlled robcospa.com hosting the MinIO exfiltration API used by the spyware,exfiltration
 domain,mobassistance.com,high,2026-11-30T21:34:58.973496+00:00,2026-12-01T07:03:43.145921+00:00,1,,Attacker domain used as the spyware C2 backend for exfiltration,c2
 domain,robcospa.com,high,2026-11-30T21:34:58.973496+00:00,2026-12-01T07:03:43.145921+00:00,1,,Attacker-controlled domain hosting phishing pages and C2 subdomains attributed to UltraMob,phishing|c2
 domain,supportassistances.com,high,2026-11-30T21:34:58.973496+00:00,2026-12-01T07:03:43.145921+00:00,1,,Listed among spyware domains and subdomains used for C2 communication,c2|phishing
 domain,support.mobassistance.com,high,2026-11-30T21:34:58.973496+00:00,2026-12-01T07:03:43.145921+00:00,1,,C2 upload endpoint for exfiltrated spyware data,c2
 domain,ultra-proxied.ultra-cl-test.robcospa.com,high,2026-11-30T21:34:58.973496+00:00,2026-12-01T07:03:43.145921+00:00,1,,Attacker subdomain resolving to the phishing server IP,phishing|c2
-domain,moooooooooooops.cv,high,2026-11-29T19:33:02.831978+00:00,2026-12-01T05:04:21.601743+00:00,1,,Listed in the IOC appendix as a C2 domain for the 24 Nov build,c2
-domain,mopsikimilie.cc,high,2026-11-29T19:33:02.831978+00:00,2026-12-01T05:04:21.601743+00:00,1,,Listed in the IOC appendix as a C2 domain from the same kit,c2
-domain,mopsteam.cc,high,2026-11-29T19:33:02.831978+00:00,2026-12-01T05:04:21.601743+00:00,1,,Listed in the IOC appendix as a C2 domain for the 13 and 17 Nov builds,c2
-domain,promptreel.xo.je,high,2026-11-29T19:33:02.831978+00:00,2026-12-01T05:04:21.601743+00:00,1,,Listed as fallback C2 and fake-update payload host in the IOC appendix,c2|malware
 domain,bringyournewproduct.org,high,2026-11-30T21:10:08+00:00,2026-11-30T21:10:08+00:00,1,,"Phishing domain in the attacker's rotating campaign infrastructure, tied to shared ObjectId tracking URLs.",phishing
 domain,fasteshop.site,high,2026-11-30T21:10:08+00:00,2026-11-30T21:10:08+00:00,1,,"Tracking URLs on this domain reuse ObjectIds from the campaign, indicating attacker infrastructure.",traffic_distribution
 domain,offerestore.online,high,2026-11-30T21:10:08+00:00,2026-11-30T21:10:08+00:00,1,,"Tracking URLs on this domain reuse campaign ObjectIds, indicating attacker infrastructure.",traffic_distribution
@@ -57,9 +67,9 @@ domain,clubown.com,high,2026-11-27T07:11:58+00:00,2026-11-27T07:11:58+00:00,1,,L
 domain,cgfcbftdsf-microsoft-auth-portal.static.hf.space,high,2026-11-26T10:36:03.851361+00:00,2026-11-27T05:01:00.461937+00:00,1,,Attacker-created Space serving a fake Microsoft login page that exfiltrates credentials to Telegram,phishing
 domain,accenture.international-interviews.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-impersonating phishing subdomain hosting fake Accenture site,phishing
 domain,nvidia.feedback-study.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-specific lookalike subdomain hosting a phishing page impersonating Nvidia,phishing
-domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious VS Code extension contacts to deliver the remote-access task payload, operated by the campaign.",c2
-domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered lookalike sender and lure domain used in fraudulent recruitment phishing.,phishing
-domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the campaign operators to lure targets into running malware-laced projects.,malware
+domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,Attacker server the malicious extension contacts to receive tasks and scripts,c2
+domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered sender domain for fraudulent recruitment emails,phishing
+domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the attacker to lure targets into running malware-laced assessment projects,malware
 domain,beta666888.cc,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,"Server address the buyer configures in the builder-generated RAT payloads, operating as the C2 backend for the seller's toolkit",c2
 domain,esou.bond,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,Seller's domain hosting 102 numbered subdomain download-page templates used to spread the RAT to victims,malware|fake_software
 domain,ftp.rivardxteriaspte.co.uk,high,2026-11-26T14:38:30.811044+00:00,2026-11-26T14:38:30.811044+00:00,1,,Article states this is a C2 server run by the malicious actor for FTP exfiltration communications,c2
