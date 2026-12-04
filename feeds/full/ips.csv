@@ -1,16 +1,29 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
-ipv4,145.63.134.94,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Explicitly identified as the C2 server for MopsStealer on TCP 406/408,c2
-ipv4,192.162.199.167,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed in the IOC appendix as the C2 for the 24 Nov build,c2
+ipv4,103.168.66.36,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Origin server for the BADNEWS C2 domain metaslate.org.,c2
+ipv4,162.216.241.163,high,2026-12-04T08:50:20+00:00,2026-12-04T12:00:49.598912+00:00,2,,Origin server for C2 domain secscience.org and conteck.org.,c2
+ipv4,194.150.166.244,high,2026-11-12T01:45:00+00:00,2026-12-03T18:09:05+00:00,2,,Exfiltration target explicitly named for stolen data in the campaign.,exfiltration
+ipv4,156.234.7.141,high,2026-12-03T17:48:14+00:00,2026-12-03T17:48:14+00:00,1,,Attacker-controlled Endpoint Central server the agent enrolls into,c2
+ipv4,202.61.160.251,high,2026-12-03T17:48:14+00:00,2026-12-03T17:48:14+00:00,1,,XiSe RAT C2 address the malware connects to over TCP 5788,c2
+ipv4,145.63.134.94,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T16:12:30.988847+00:00,1,,Explicitly identified as the C2 server for MopsStealer on TCP 406/408,c2
+ipv4,192.162.199.167,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T16:12:30.988847+00:00,1,,Listed in the IOC appendix as the C2 for the 24 Nov build,c2
+ipv4,45.142.143.218,high,2026-12-03T13:10:23+00:00,2026-12-03T13:10:23+00:00,1,,"Hosts snekblockdev.com, a C2 domain registered by the operator",c2
+ipv4,107.148.37.48,high,2026-12-03T08:04:39+00:00,2026-12-03T10:47:59+00:00,2,,Attacker's own server used for reverse SSH tunnels,proxy_tunnel|c2
+ipv4,176.32.39.195,high,2026-12-03T08:04:39+00:00,2026-12-03T10:47:59+00:00,2,,Typhoon Loader C2 server,c2
+ipv4,45.89.229.19,high,2026-12-03T08:04:39+00:00,2026-12-03T10:47:59+00:00,2,,Listed as PhantomNet C2,c2
+ipv4,5.39.253.206,high,2026-07-16T13:05:56+00:00,2026-12-03T10:47:59+00:00,2,,ShadowRelay C2 and reverse SSH endpoint,c2
+ipv4,185.87.121.140,high,2026-12-03T02:23:58+00:00,2026-12-03T09:36:48+00:00,2,,"Attacker's workspace, command receiver and SSRF redirector server",c2|traffic_distribution
+ipv4,185.195.237.123,high,2026-12-03T09:31:02.943932+00:00,2026-12-03T09:31:02.943932+00:00,1,,Described as malicious RUDEBIRD C2 node,c2
+ipv4,192.123.245.79,high,2026-12-03T09:31:02.943932+00:00,2026-12-03T09:31:02.943932+00:00,1,,EAGERBEE C2 IP described as malicious,c2
+ipv4,2.26.80.51,high,2026-12-01T23:11:27+00:00,2026-12-03T02:19:26+00:00,5,,Microsoft linked this IP to the self-hosted CyberStrikeAI console used by the operator,c2
 ipv4,107.148.150.50,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in IOC table as hosting a TZRat admin panel,c2
 ipv4,108.165.255.120,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in IOC table as hosting a TZRat admin panel,c2
 ipv4,222.255.184.131,high,2026-12-02T11:36:21.779379+00:00,2026-12-02T11:36:21.779379+00:00,1,,"Resolved IP of the PureRAT C2 host outlook1.microsoft.l.lc, an attacker-controlled lookalike hostname",c2
-ipv4,2.26.80.51,high,2026-12-01T23:11:27+00:00,2026-12-01T23:11:27+00:00,1,,Web interface hosting a threat actor-controlled CyberStrikeAI console that compromised hosts communicated with,c2
 ipv4,38.46.222.130,high,2026-11-30T18:01:12.453643+00:00,2026-11-30T18:01:12.453643+00:00,1,,Named as the C2 endpoint (38.46.222.130:1884 MQTT) for GreedyRat clients,c2|botnet
 ipv4,192.157.198.103,high,2026-11-30T17:41:06.546938+00:00,2026-11-30T17:41:06.546938+00:00,1,,Listed in APT3 writeup as the SOCKS5 C2 endpoint used by the APT3 downloader,c2|abused_service
 ipv4,64.95.13.164,high,2026-11-29T16:31:58+00:00,2026-11-29T16:31:58+00:00,1,,Described as payload C2 and open directory host run by the operator,c2|exfiltration
 ipv4,154.91.0.103,high,2026-11-27T13:36:17.344726+00:00,2026-11-27T13:36:17.344726+00:00,1,,Attacker bootstrapper server address at port 27017 used for C2,c2|malware
 ipv4,85.239.60.213,high,2026-11-27T13:36:17.344726+00:00,2026-11-27T13:36:17.344726+00:00,1,,Attacker upload endpoint for stolen data at port 27017,exfiltration|c2
-ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address extracted from wallet data by the malware,malware
+ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address extracted from the NullReceiver wallet for fetching payloads.,malware
 ipv4,118.45.196.225,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,Listed in the Cling C2/payload distribution URL list as an attacker-operated host serving alya binaries on port 800,malware
 ipv4,202.110.70.60,high,2026-11-26T15:05:50.662051+00:00,2026-11-26T15:05:50.662051+00:00,1,,"Hosts alya payload binaries at port 800 in the IOC table, indicating attacker-controlled distribution infrastructure",malware|botnet
 ipv4,58.211.144.243,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,"Hosts alya payload binaries at port 800 in the IOC table, indicating attacker-controlled distribution infrastructure",malware
@@ -22,8 +35,8 @@ ipv4,95.164.46.35,high,2026-11-24T17:02:16.639839+00:00,2026-11-24T17:02:16.6398
 ipv4,150.242.254.199,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Listed in the article's Indicators of Compromise as the reverse shell target used in the attack,c2
 ipv4,204.194.54.240,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Described as the hard-coded attacker C2 server used for payload staging and cradles,c2|malware
 ipv4,38.253.224.12,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Listed in the IOC section as GSocket and SSH tunnel relay used by the attackers,proxy_tunnel|c2
-ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Earlier C2 server pointed to by the attacker wallet heartbeats,c2
-ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,C2 server pointed to by attacker wallet heartbeat,c2
+ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Historical C2 server pointed to by the attacker wallet heartbeats.,c2
+ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Historical C2 server pointed to by the attacker wallet for one heartbeat.,c2
 ipv4,217.60.102.123,high,2026-11-23T11:35:39+00:00,2026-11-23T11:35:39+00:00,1,,Listed as LOLD C2 server in the IOC list,c2
 ipv4,91.92.243.204,high,2026-11-23T11:35:39+00:00,2026-11-23T11:35:39+00:00,1,,Listed as LOLD C2 server in the IOC list,c2
 ipv4,103.147.251.5,high,2026-11-20T14:14:50+00:00,2026-11-20T14:14:50+00:00,1,,Listed as a suspected obfuscation-network IP address associated with ARMORY CASTLE intrusion,other
@@ -122,7 +135,6 @@ ipv4,154.44.31.4,high,2026-11-12T15:00:29+00:00,2026-11-12T15:03:54+00:00,2,,Ser
 ipv4,155.94.150.39,high,2026-11-11T22:56:21+00:00,2026-11-12T13:47:54+00:00,4,,Listed as an attacker-controlled ScreenConnect panel,malware|abused_service
 ipv4,157.20.241.16,high,2026-11-12T11:51:43+00:00,2026-11-12T11:51:43+00:00,1,,Used in a targeted attack against N-central servers,exploit
 ipv4,185.99.255.28,high,2026-11-11T22:56:21+00:00,2026-11-12T04:39:48+00:00,3,,Identified as an attacker ScreenConnect server,malware|abused_service
-ipv4,194.150.166.244,high,2026-11-12T01:45:00+00:00,2026-11-12T01:45:00+00:00,1,,IP address used as a callback server for exfiltration in a campaign.,exfiltration
 ipv4,193.124.203.226,high,2026-10-14T15:02:37.397197+00:00,2026-11-11T16:58:35.900937+00:00,1,,IP address listed among others in a context suggesting attacker-controlled infrastructure.,other
 ipv4,107.148.225.248,high,2026-11-11T14:09:04+00:00,2026-11-11T14:09:04+00:00,1,,Used as a C2 server for malware delivery.,c2|malware
 ipv4,45.115.26.23,high,2026-11-11T14:05:36+00:00,2026-11-11T14:05:36+00:00,1,,Used as a reverse shell endpoint in a PowerShell command for remote control and persistence.,c2
@@ -629,7 +641,6 @@ ipv4,23.94.252.228,high,2026-07-20T15:43:55+00:00,2026-07-20T15:43:55+00:00,1,,I
 ipv4,62.182.81.38,high,2026-07-18T23:37:00.762243+00:00,2026-07-18T23:37:00.762243+00:00,1,,[article sweep] Identified as backend for Kairos data-leak site,exfiltration
 ipv4,80.200.28.28,high,2026-07-18T06:38:04+00:00,2026-07-18T06:38:04+00:00,1,,C2 server for npm malware,c2|botnet|malware
 ipv4,176.32.34.135,high,2026-07-16T13:05:56+00:00,2026-07-16T13:05:56+00:00,1,,IP address used for malicious activities,other
-ipv4,5.39.253.206,high,2026-07-16T13:05:56+00:00,2026-07-16T13:05:56+00:00,1,,Used as a command server for SSH tunnels,c2
 ipv4,113.196.56.150,high,2026-07-15T18:05:44+00:00,2026-07-15T18:05:44+00:00,1,,IP address used for malicious activities,other
 ipv4,96.1.1.1,high,2026-07-14T15:24:12+00:00,2026-07-14T15:24:12+00:00,1,,Used by attackers to receive exported configuration files from compromised devices.,exfiltration
 ipv4,137.175.93.126,high,2026-07-12T17:12:45+00:00,2026-07-12T17:12:45+00:00,1,,IP address used for malicious activities,malware

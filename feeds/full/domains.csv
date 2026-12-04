@@ -1,8 +1,57 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
-domain,moooooooooooops.cv,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed in the IOC appendix as a C2 domain for the 24 Nov build,c2
-domain,mopsikimilie.cc,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed in the IOC appendix as a C2 domain from the same kit,c2
-domain,mopsteam.cc,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed in the IOC appendix as a C2 domain for the 13 and 17 Nov builds,c2
-domain,promptreel.xo.je,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T01:01:21.967955+00:00,1,,Listed as fallback C2 and fake-update payload host in the IOC appendix,c2|malware
+domain,asfpk.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Staging domain in the attacker's campaign infrastructure.,malware
+domain,asiannetmark.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,C2 server configured in an encrypted BADNEWS payload.,c2
+domain,birdlogo.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Attacker origin server domain following the group's C2 registration pattern.,c2
+domain,boxmoto.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Staging domain linked to the campaigns.,malware
+domain,cas-edu.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Attacker-hosted payload URL on a lookalike academic-style domain.,malware|phishing
+domain,conteck.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Attacker C2 infrastructure hosted on the group's origin servers.,c2
+domain,digitalresearchlab.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Listed in the IOC list as attacker-linked Patchwork infrastructure.,other
+domain,fia.gov-pksupport.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Attacker lookalike subdomain under the attacker's gov-pksupport.org; not a real government domain.,phishing
+domain,futuregreenpower.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Listed in the IOC list as attacker-linked Patchwork infrastructure.,other
+domain,fysat.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Attacker payload delivery host in the IOC URL list.,malware
+domain,graypark.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Attacker C2 URL host in the IOC list.,c2
+domain,hituniversities.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,"Listed in the IOC list as attacker-linked infrastructure, not a real university.",phishing
+domain,lvksecurity.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Attacker payload delivery host in the IOC URL list.,malware
+domain,mail.baykartach.com,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Listed attacker subdomain in the IOC list.,phishing
+domain,mail.gov-pksupport.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,"Attacker subdomain under gov-pksupport.org, listed in the IOC list.",phishing
+domain,metaslate.org,high,2026-12-04T08:50:20+00:00,2026-12-04T12:00:49.598912+00:00,2,,BADNEWS C2 domain with origin server 103.168.66.36.,c2
+domain,ncciapk.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Lookalike lure domain in the same attacker infrastructure cluster.,phishing
+domain,nr3c.gov-pksupport.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,"Attacker lookalike subdomain under gov-pksupport.org, listed in the IOC list.",phishing
+domain,pakcop.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Attacker payload delivery host in the IOC URL list.,malware
+domain,pakfileserver.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Staging domain linked to the campaigns.,malware
+domain,pakonline.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Staging domain hosting payloads in the IOC list.,malware
+domain,pakpower.live,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Staging domain linked to the campaigns.,malware
+domain,paksecure.org,high,2026-12-04T08:50:20+00:00,2026-12-04T12:00:49.598912+00:00,2,,Staging domain serving the lure archive and payloads.,malware
+domain,paksecurity.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Staging domain serving payloads in the IOC list.,malware
+domain,peeca.site,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Payload URL host in the IOC list.,malware
+domain,pieas.gov-pksupport.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,"Attacker lookalike subdomain under gov-pksupport.org, listed in the IOC list.",phishing
+domain,pksecure.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Lure link host serving the password-protected archive.,malware
+domain,secscience.org,high,2026-12-04T08:50:20+00:00,2026-12-04T12:00:49.598912+00:00,2,,BADNEWS C2 domain with origin server 162.216.241.163.,c2
+domain,suparco.gov-pksupport.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,"Attacker lookalike subdomain under gov-pksupport.org, listed in the IOC list.",phishing
+domain,techoption.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Payload URL host in the IOC list.,malware
+domain,webmajic.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Payload URL host in the IOC list.,malware
+domain,webrobt.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Payload URL host in the IOC list.,malware
+domain,wtechnote.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Protego C2 endpoint receiving POST beacons.,c2
+domain,matclick.com,high,2026-12-04T11:02:26.181901+00:00,2026-12-04T11:02:26.181901+00:00,1,,Named as GraphicalProton HTTPS C2 URL host (matclick.com/wp-query.php) in the IOC list,c2
+domain,moooooooooooops.cv,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T16:12:30.988847+00:00,1,,Listed in the IOC appendix as a C2 domain for the 24 Nov build,c2
+domain,mopsikimilie.cc,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T16:12:30.988847+00:00,1,,Listed in the IOC appendix as a C2 domain from the same kit,c2
+domain,mopsteam.cc,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T16:12:30.988847+00:00,1,,Listed in the IOC appendix as a C2 domain for the 13 and 17 Nov builds,c2
+domain,promptreel.xo.je,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T16:12:30.988847+00:00,1,,Listed as fallback C2 and fake-update payload host in the IOC appendix,c2|malware
+domain,cloudvault-app.com,high,2026-12-03T15:36:32.673278+00:00,2026-12-03T15:36:32.673278+00:00,1,,"Upload endpoint embedded in PhotoCache stealer builds, serving as campaign C2",c2
+domain,horizonlauncher.net,high,2026-12-03T15:36:32.673278+00:00,2026-12-03T15:36:32.673278+00:00,1,,Staging server serving the attacker's launcher and install.ps1 payloads,malware
+domain,snekblockdev.com,high,2026-12-03T13:10:23+00:00,2026-12-03T13:10:23+00:00,1,,"C2 domain identified by RL sandbox, registered on disclosure day, serving fake GTA VI clients",c2
+domain,bigstake.club,high,2026-12-03T11:59:51+00:00,2026-12-03T11:59:51+00:00,1,,"Stealer C2 domain the operator points the Polygon contract at, serving further modules",c2
+domain,top.argshipgis.com,high,2026-12-03T08:04:39+00:00,2026-12-03T10:47:59+00:00,2,,Explicitly used as EAGERBEE C2 server for the loader,c2
+domain,down.soft-update.com,high,2026-12-03T09:30:52.635390+00:00,2026-12-03T09:30:52.635390+00:00,1,,Explicitly labelled as DimanoRAT C2 in the malware analysis,c2
+domain,parking.samogony.com,high,2026-12-03T09:30:52.635390+00:00,2026-12-03T09:30:52.635390+00:00,1,,Listed as Donnect C2 in the malware analysis,c2
+domain,reformamebel.com,high,2026-12-03T09:30:52.635390+00:00,2026-12-03T09:30:52.635390+00:00,1,,Listed as DimanoRAT C2,c2
+domain,yandexcloud.samogony.com,high,2026-12-03T09:30:52.635390+00:00,2026-12-03T09:30:52.635390+00:00,1,,Explicitly labelled DimanoRAT C2,c2
+domain,seat.glongtim.com,high,2026-12-03T08:04:39+00:00,2026-12-03T08:04:39+00:00,1,,Listed as PhantomNet C2 in IOC list,c2
+domain,top.glongtim.com,high,2026-12-03T08:04:39+00:00,2026-12-03T08:04:39+00:00,1,,Listed as C2 in IOC list,c2
+domain,arcadehearth.com,high,2026-12-03T02:23:58+00:00,2026-12-03T02:23:58+00:00,1,,"Disposable email domain the attacker used for actor accounts, per Perplexity's published indicators",other
+domain,marchslurp.com,high,2026-12-03T02:23:58+00:00,2026-12-03T02:23:58+00:00,1,,"Disposable email domain the attacker used, listed among published campaign indicators",other
+domain,roomsranked.com,high,2026-12-03T02:23:58+00:00,2026-12-03T02:23:58+00:00,1,,"Disposable email domain the attacker used, listed among published campaign indicators",other
+domain,internet-money.xyz,high,2026-12-01T23:11:27+00:00,2026-12-03T02:19:26+00:00,6,,Microsoft linked this domain to the self-hosted CyberStrikeAI console operated by the attacker,c2
 domain,openapi.az-sellers.com,high,2026-12-02T22:18:40.391667+00:00,2026-12-02T22:18:40.391667+00:00,1,,Server hosting the apps' exfiltration endpoint (black-team telegram-bot path) receiving victim data; attacker-operated C2-style host.,exfiltration|c2
 domain,13d.pw,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,"Listed in ESET's TZRat IOC table as a TZRat admin panel domain, attacker-registered C2 infrastructure",c2
 domain,1f46k.sbs,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain on attacker C2 infrastructure,c2
@@ -18,7 +67,6 @@ domain,v3.p9a.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.7863
 domain,v5.p9a.xyz,high,2026-12-01T12:03:51.130370+00:00,2026-12-02T21:03:44.786396+00:00,3,,"C&C server subdomain of the TZRat operators, listed in the IOC table",c2
 domain,newpayapp.com,high,2026-11-23T15:15:15+00:00,2026-12-02T10:30:51.496064+00:00,2,,"Attempted malware domain first registered by the GT13 actor, per the article's attribution of attack infrastructure.",malware
 domain,pcstroretimmyfor4.com,high,2026-12-02T07:24:23+00:00,2026-12-02T07:24:23+00:00,1,,"Known C2 domain of Azerbaijan-linked malware campaign, newly registered",c2
-domain,internet-money.xyz,high,2026-12-01T23:11:27+00:00,2026-12-02T07:05:15+00:00,4,,Microsoft linked this domain to the attacker-controlled CyberStrikeAI instance and intrusion infrastructure.,c2
 domain,rateclue.com,high,2026-12-01T00:00:00+00:00,2026-12-01T12:36:27+00:00,2,,Listed as the external doorway/installer delivery host in the IOC list for the campaign,fake_software|malware
 domain,simpol.info,high,2026-12-01T00:00:00+00:00,2026-12-01T12:36:27+00:00,2,,"Listed as PowerShell delivery, API and ZIP hosting infrastructure for the campaign",malware|c2
 domain,tefhvibe.com,high,2026-12-01T00:00:00+00:00,2026-12-01T12:36:27+00:00,2,,Attacker-controlled redirect target returned by the on-chain contract lookup,traffic_distribution
@@ -67,9 +115,9 @@ domain,clubown.com,high,2026-11-27T07:11:58+00:00,2026-11-27T07:11:58+00:00,1,,L
 domain,cgfcbftdsf-microsoft-auth-portal.static.hf.space,high,2026-11-26T10:36:03.851361+00:00,2026-11-27T05:01:00.461937+00:00,1,,Attacker-created Space serving a fake Microsoft login page that exfiltrates credentials to Telegram,phishing
 domain,accenture.international-interviews.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-impersonating phishing subdomain hosting fake Accenture site,phishing
 domain,nvidia.feedback-study.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-specific lookalike subdomain hosting a phishing page impersonating Nvidia,phishing
-domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,Attacker server the malicious extension contacts to receive tasks and scripts,c2
-domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered sender domain for fraudulent recruitment emails,phishing
-domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the attacker to lure targets into running malware-laced assessment projects,malware
+domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,Server the malicious VS Code extension contacts and receives tasks from; operator-run backend.,c2
+domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered lookalike sender domain used for recruitment phishing.,phishing
+domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the attacker to lure targets into running malware-laced projects.,malware
 domain,beta666888.cc,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,"Server address the buyer configures in the builder-generated RAT payloads, operating as the C2 backend for the seller's toolkit",c2
 domain,esou.bond,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,Seller's domain hosting 102 numbered subdomain download-page templates used to spread the RAT to victims,malware|fake_software
 domain,ftp.rivardxteriaspte.co.uk,high,2026-11-26T14:38:30.811044+00:00,2026-11-26T14:38:30.811044+00:00,1,,Article states this is a C2 server run by the malicious actor for FTP exfiltration communications,c2
@@ -420,7 +468,7 @@ domain,gifmi.site,high,2026-11-12T19:43:22+00:00,2026-11-12T19:43:22+00:00,1,,Do
 domain,badvolf.com,high,2026-11-12T15:49:09+00:00,2026-11-12T15:49:09+00:00,1,,Identified as part of the Storm-1516 network operated by Dougan.,influence_operations
 domain,pweobmxdlboi.com,high,2026-10-14T15:02:34.120624+00:00,2026-11-12T15:31:58.402260+00:00,2,,Domain used to host and deliver a malicious payload as part of the attack campaign.,malware
 domain,cdn007-digitaldownloads.com,high,2026-11-11T22:56:21+00:00,2026-11-12T14:31:27.691600+00:00,4,,Domain used as a download source for unauthorized ScreenConnect client installations,malware
-domain,ns.mo7sen.dev,high,2026-11-11T22:56:21+00:00,2026-11-12T14:31:27.691600+00:00,6,,Used as a staging endpoint for malware campaign,malware
+domain,ns.mo7sen.dev,high,2026-11-11T22:56:21+00:00,2026-11-12T14:31:27.691600+00:00,5,,Used as a staging endpoint for malware campaign,malware
 domain,sc.payproofkit.com,high,2026-11-11T22:56:21+00:00,2026-11-12T14:31:27.691600+00:00,5,,Configured download source for unauthorized ScreenConnect client installations,malware
 domain,backend-updates.top,high,2026-11-12T14:01:13.174343+00:00,2026-11-12T14:01:13.174343+00:00,1,,"Domain used as backend for cryptocurrency mining operations, suspended after abuse reports.",cryptomining
 domain,updates-windows.to,high,2026-11-12T14:01:13.174343+00:00,2026-11-12T14:01:13.174343+00:00,1,,"Domain used as backend for cryptocurrency mining operations, suspended after abuse reports.",cryptomining
