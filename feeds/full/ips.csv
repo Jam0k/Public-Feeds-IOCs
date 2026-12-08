@@ -1,14 +1,18 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
+ipv4,82.47.0.124,high,2026-12-07T10:30:12+00:00,2026-12-08T10:30:33.899702+00:00,4,,Explicitly identified as the threat actor's RedSwitches VPS that sent the test webhook request,other
+ipv4,103.168.66.36,high,2026-12-04T12:00:49.598912+00:00,2026-12-08T09:05:46.622696+00:00,1,,Origin server for the BADNEWS C2 domain metaslate.org.,c2
+ipv4,162.216.241.163,high,2026-12-04T08:50:20+00:00,2026-12-08T09:05:46.622696+00:00,2,,Origin server for C2 domain secscience.org and conteck.org.,c2
+ipv4,145.63.134.94,high,2026-11-29T19:33:02.831978+00:00,2026-12-08T06:01:16.679330+00:00,1,,Explicitly identified as the C2 server for MopsStealer on TCP 406/408,c2
+ipv4,192.162.199.167,high,2026-11-29T19:33:02.831978+00:00,2026-12-08T06:01:16.679330+00:00,1,,Listed in the IOC appendix as the C2 for the 24 Nov build,c2
+ipv4,84.75.40.95,high,2026-12-07T06:00:00+00:00,2026-12-08T04:39:31+00:00,2,,C2 endpoint the actor's BusyBox reverse shell connects to on port 8443,c2
+ipv4,217.60.242.76,high,2026-12-07T14:35:49.825664+00:00,2026-12-07T14:35:49.825664+00:00,1,,Listed as attack source IP in the indicators table for PHP2Shell exploitation,exploit
+ipv4,145.63.142.222,high,2026-12-06T12:00:00+00:00,2026-12-06T12:00:00+00:00,1,,"StealC reports to this IP, the attacker's stage/C2 endpoint for the Blender MCP lure",c2
 ipv4,144.31.231.56,high,2026-12-04T16:13:39.878458+00:00,2026-12-06T10:01:05.575862+00:00,1,,Secondary download server providing fallback payload delivery for the attacker,malware
 ipv4,62.60.226.113,high,2026-12-05T11:06:42+00:00,2026-12-05T11:06:42+00:00,1,,Beretta infostealer exfiltration C2 at 62.60.226.113:6673,exfiltration|spyware
 ipv4,188.253.12.143,high,2026-12-04T15:01:23.218978+00:00,2026-12-04T15:01:23.218978+00:00,1,,Command server that delivered the 64-bit Linux program and issued admin tokens to the operator,c2
-ipv4,103.168.66.36,high,2026-12-04T12:00:49.598912+00:00,2026-12-04T12:00:49.598912+00:00,1,,Origin server for the BADNEWS C2 domain metaslate.org.,c2
-ipv4,162.216.241.163,high,2026-12-04T08:50:20+00:00,2026-12-04T12:00:49.598912+00:00,2,,Origin server for C2 domain secscience.org and conteck.org.,c2
 ipv4,194.150.166.244,high,2026-11-12T01:45:00+00:00,2026-12-03T18:09:05+00:00,2,,Explicitly named as the exfiltration target for stolen data in the campaign.,exfiltration
 ipv4,156.234.7.141,high,2026-12-03T17:48:14+00:00,2026-12-03T17:48:14+00:00,1,,Attacker-controlled Endpoint Central server the agent enrolls into,c2
 ipv4,202.61.160.251,high,2026-12-03T17:48:14+00:00,2026-12-03T17:48:14+00:00,1,,XiSe RAT C2 address the malware connects to over TCP 5788,c2
-ipv4,145.63.134.94,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T16:12:30.988847+00:00,1,,Explicitly identified as the C2 server for MopsStealer on TCP 406/408,c2
-ipv4,192.162.199.167,high,2026-11-29T19:33:02.831978+00:00,2026-12-03T16:12:30.988847+00:00,1,,Listed in the IOC appendix as the C2 for the 24 Nov build,c2
 ipv4,45.142.143.218,high,2026-12-03T13:10:23+00:00,2026-12-03T13:10:23+00:00,1,,"Hosts snekblockdev.com, a C2 domain registered by the operator",c2
 ipv4,107.148.37.48,high,2026-12-03T08:04:39+00:00,2026-12-03T10:47:59+00:00,2,,Attacker's own server used for reverse SSH tunnels,proxy_tunnel|c2
 ipv4,176.32.39.195,high,2026-12-03T08:04:39+00:00,2026-12-03T10:47:59+00:00,2,,Typhoon Loader C2 server,c2
@@ -26,7 +30,7 @@ ipv4,192.157.198.103,high,2026-11-30T17:41:06.546938+00:00,2026-11-30T17:41:06.5
 ipv4,64.95.13.164,high,2026-11-29T16:31:58+00:00,2026-11-29T16:31:58+00:00,1,,Described as payload C2 and open directory host run by the operator,c2|exfiltration
 ipv4,154.91.0.103,high,2026-11-27T13:36:17.344726+00:00,2026-11-27T13:36:17.344726+00:00,1,,Attacker bootstrapper server address at port 27017 used for C2,c2|malware
 ipv4,85.239.60.213,high,2026-11-27T13:36:17.344726+00:00,2026-11-27T13:36:17.344726+00:00,1,,Attacker upload endpoint for stolen data at port 27017,exfiltration|c2
-ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address extracted by NullReceiver from attacker wallet,malware
+ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address extracted from the NullReceiver wallet data,malware
 ipv4,118.45.196.225,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,Listed in the Cling C2/payload distribution URL list as an attacker-operated host serving alya binaries on port 800,malware
 ipv4,202.110.70.60,high,2026-11-26T15:05:50.662051+00:00,2026-11-26T15:05:50.662051+00:00,1,,"Hosts alya payload binaries at port 800 in the IOC table, indicating attacker-controlled distribution infrastructure",malware|botnet
 ipv4,58.211.144.243,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,"Hosts alya payload binaries at port 800 in the IOC table, indicating attacker-controlled distribution infrastructure",malware
@@ -38,8 +42,8 @@ ipv4,95.164.46.35,high,2026-11-24T17:02:16.639839+00:00,2026-11-24T17:02:16.6398
 ipv4,150.242.254.199,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Listed in the article's Indicators of Compromise as the reverse shell target used in the attack,c2
 ipv4,204.194.54.240,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Described as the hard-coded attacker C2 server used for payload staging and cradles,c2|malware
 ipv4,38.253.224.12,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Listed in the IOC section as GSocket and SSH tunnel relay used by the attackers,proxy_tunnel|c2
-ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Earlier C2 server in the wallet-published heartbeat history,c2
-ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,C2 server pointed to by attacker wallet heartbeat,c2
+ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Historical C2 server pointed to by the attacker wallet heartbeats,c2
+ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Historical C2 server pointed to by the attacker wallet for one heartbeat,c2
 ipv4,217.60.102.123,high,2026-11-23T11:35:39+00:00,2026-11-23T11:35:39+00:00,1,,Listed as LOLD C2 server in the IOC list,c2
 ipv4,91.92.243.204,high,2026-11-23T11:35:39+00:00,2026-11-23T11:35:39+00:00,1,,Listed as LOLD C2 server in the IOC list,c2
 ipv4,103.147.251.5,high,2026-11-20T14:14:50+00:00,2026-11-20T14:14:50+00:00,1,,Listed as a suspected obfuscation-network IP address associated with ARMORY CASTLE intrusion,other
