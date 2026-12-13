@@ -1,36 +1,53 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
 sha256,19d87910d1a7ad9632161fd9dd6a54c8a059a64fc5f5a41cf5055cd37ec0499d,high,2026-12-11T22:01:49.601104+00:00,2026-12-12T17:01:40.015377+00:00,1,,"Hash of assembly.dll, the Godzilla post-exploitation payload reflectively loaded by the attacker.",malware|exploit
 sha256,c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16,high,2026-12-11T19:56:52+00:00,2026-12-12T12:31:40.549751+00:00,2,,SHA-256 of the ShadowWraith backdoor sample analysed in the report,malware|c2
+sha256,0229d576161cf3b09ae6cce725170ba563450b606a314ec896e6aebe1c5f78aa,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,PowerShell stealer collect.ps1 listed as a sample using the attacker C2,malware
+sha256,07e8129d54dac38902ab7fdc814f76b5b41efd262d11f405c8aa6340b1586056,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Obfuscated Coba PowerShell payload served from attacker C2 paths,malware
 sha256,0e0c9742f51d5985f1c8b35dca3f16ddb93f538a5a10cbcded377a9b9caaf103,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,"Hash of arm.exe Chrome stealer sample, attacker malware",malware
 sha256,0ec33373b1dcb65ada6e93f94177bcdb8489cdec68cb92d44883edd3c528c439,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of WWLIB.dll loader malware sample,malware
 sha256,20cbd21e5a8f9b0e4a837679416946b6229d1e81795c93b5465d30d87b19cc00,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of native COBA DLL payload sample,malware
 sha256,27f5b82bd3f1c1f22026512d40410cb4110dcee0c3fdacf786ad2e43410e33c9,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of v2 WWLIB.dll loader malware sample,malware
+sha256,2ec944ebf73f6c5b7729da0ac7e134558e6ed7c552fefcedaefdf11b58efc43f,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Attacker kit ZIP containing malicious loader components,malware
 sha256,2fbece8cad164bae5a8ca52fed337b44353fd33166e155c28436b1d8e4e3feb2,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of cybersecua.pdf.exe malware sample,malware
+sha256,57f6c1ac12fc69709c28cd692af5b37698435d96c8ea7d794683b6331b4d5cbc,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Disguised .cer file that is a base64 ZIP delivering the malware kit,malware
 sha256,58798fb51fd81cd2b509ec1cd84e6dfea47595fea1d63f5b3b438a16778660ca,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of obfuscated JavaScript payload used in the campaign,malware
 sha256,59140b6bf2f780166c5daff00f6a8b1c6a6b01c065a470600f1562a95b645c58,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of the payload stub inside vcruntime140.dll,malware
 sha256,59c65aea5b07e0362908bf2850ba65df8aa46ca56c6ece431d7c61283c5f0bf0,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of the packed vcruntime140 loader DLL,malware
 sha256,67e0cfe26c6d7ffcbbd922f7ed621dbd5690a38c537219cf4e8be7dee4fccc70,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of the second-stage executable malware sample,malware
 sha256,69480b1b7bd2e2b9935d7f798601efec1a4b17b7de0d7094fd4c31066fd4e97a,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of the malicious downloaded archive containing the loader,malware
+sha256,6e5c1bdbbd9819d90f9603455e528fee4a2d7529de5580fc029fc555da421320,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Attacker vcruntime140.dll container holding the payload,malware
+sha256,82d30df6f5b9845770b4a9df96c195ca58a09907e2cd3ce9fa8740372830afed,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Dropped .ps1 that downloads the attacker's Coba PowerShell,malware
+sha256,89059fef00050ce6353656d8fc9910681b354890f20ebe4ba55cd294154eda0d,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Attacker Coba PowerShell variant masquerading as a Microsoft script,malware
 sha256,9f30e07c4b1b199c5d249cb40cd1772eb70ae77ec0aa204fba0147fb1a64398d,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Hash of v2 WWLIB.dll loader malware,malware
+sha256,b3f998d12b668d683f82fede276051b5fac8fa15eb10cd6b7c98916d5650b3fc,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Embedded Coba EXE payload in the attacker container,malware
+sha256,c90991055abc5848fe35243c614bbd32c310300fc7ecbb615271d2295c9cc8aa,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,3Armyeu.exe malware sample tied to attacker C2,malware
+sha256,daa1fdf00dd4260427dc852bb73a153b3f15f7908790e27fc74e42821593913b,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Native Coba EXE payload connecting to attacker C2,malware
+sha256,e50f4e17242dd0e25b83cc30e9be43bcbbfcf7ad4c3caf28d6ce11e1ba374815,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Attacker pdf.vbs dropper served from attacker-controlled page,malware
+sha256,ef36aa3f238c3bad2eeaa6cdb780786e11f5d6790fece0d1cba9bcee0bf890bf,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Coba DLL payload loaded in memory by the attacker container,malware
+sha256,28ad6d142b864e819c0081d17d34c98365884389526dcbdfc26b128a66aeebb7,high,2026-12-11T22:14:47.608000+00:00,2026-12-11T22:14:47.608000+00:00,1,,Hash of trojanized rich-cf-2-mac.zip malware download,supply_chain|malware
+sha256,2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7,high,2026-12-11T22:14:47.608000+00:00,2026-12-11T22:14:47.608000+00:00,1,,Universal Mach-O malware sample in the IOC list,malware
+sha256,2fa5f2d961d8b3cf0e6a8342f28af285678ff92e32fb0260aa7a93b585c1a7d1,high,2026-12-11T22:14:47.608000+00:00,2026-12-11T22:14:47.608000+00:00,1,,Embedded native Windows PE malware in the IOC list,malware
+sha256,8eb4b930c8cb3a06aab35e480da59cfd60299c6256c6aeebbf8bdfc46da0ae00,high,2026-12-11T22:14:47.608000+00:00,2026-12-11T22:14:47.608000+00:00,1,,Trojanized rich-cf-2.exe Windows download in the IOC list,supply_chain|malware
+sha256,d5d15ed06f09f794528e62d129bb87e32dfef12adc7e6be3a2b8829e665e76a8,high,2026-12-11T22:14:47.608000+00:00,2026-12-11T22:14:47.608000+00:00,1,,Decrypted Windows loader stage in the IOC list,malware
 sha256,2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0,high,2026-06-27T13:16:43.840666+00:00,2026-12-11T19:56:52+00:00,2,,"SHA-256 of the FrostyStash bridge component sample, a malware file analysed in the report",malware
 sha256,02ffab86036c1ba034e8b040f07728a27d2a3e8b554c73f47362a730d8a0cae4,high,2026-12-11T17:18:15.412589+00:00,2026-12-11T17:18:15.412589+00:00,1,,SHA-256 of Cobalt Strike Beacon malware sample,malware
 sha256,29034afdc04c9ba19b0c14c4f62ac3adecebd161366f4dcb511f170b47bc4faa,high,2026-12-11T17:18:15.412589+00:00,2026-12-11T17:18:15.412589+00:00,1,,SHA-256 of XMRig payload delivered by attacker,cryptomining|malware
 sha256,958313a5d79f9746dfc993f86b27f14a5b1afde8828c4ce6b1a250317eb2a93e,high,2026-12-11T17:18:15.412589+00:00,2026-12-11T17:18:15.412589+00:00,1,,SHA-256 of winsvc.exe implant (FleetAgent RAT) sample,malware
 sha256,96661e3d54e85246176c356549cb31dbcc02e6bfa840d8e2607c5d9885676d6d,high,2026-12-11T17:18:15.412589+00:00,2026-12-11T17:18:15.412589+00:00,1,,SHA-256 of WolF web shell sample,malware
 sha256,6dcf6401113111e7b4991efbcbb1735f5abe84a7ea2b866ccda10daf80f86820,high,2026-12-11T07:05:50+00:00,2026-12-11T17:17:40.336259+00:00,2,,Identified as the PHANTOMPULSE loader sample hash and listed as embedded PSBridge helper malware.,malware
-sha256,0b1724edefbcbed4c33e4d739a8815bb4aaa4a3a9dbd9127007bc43555474c0c,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Malicious archive hash in IOC table,malware
-sha256,5b4211c3720dc5047b0d359924ae06c037d8f499f4a3dd277290a55930e26ecc,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Infostealer sample in IOC table,malware
-sha256,95e2f6aa3ae6e3cd6e16539b481f067e63b7876c528c5825f80710c3b2f0ef41,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Malicious AutoIt script in IOC table,malware
-sha256,ce6a32e8abfd7d005095f2f2083f8090adba8036a9bc290e23e8ac0459a03b9b,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Archive of malicious files in IOC table,malware
-sha256,e9aca52e2ea8df9516ebfc554176fae0f45b271eb2b0e09ae576cbace77d56cc,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Malicious sideloaded DLL in IOC table,malware
-sha256,05d9eb20548298c6663a3bf323a099325ad0312318983fa04dfc819cd0268bd8,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,"Hash of backdoor dropped by malicious installer, listed in IOC table",malware
-sha256,31568291dd5bd782667043f7438f44d7b9f1d1bd4b580971c84ef3183768ae0d,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Password-protected malicious delivery archive in IOC table,malware
-sha256,586171ff2e021d64a58d0764fe1ec7b5a0677a1839d0b1319f679328c35b6857,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Fake libcurl backdoor sample in IOC table,malware
-sha256,68b2975a46d43d6351ec037cf31d77f0d0df530ac3d8854a2db5054dbd137a82,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Rust crypter sample in IOC table,malware
-sha256,948e7a5c92e42b64c0ee6cbc83dd33eb026d19010422764093496f8cf2a851a1,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Older backdoor build sample in IOC table,malware
-sha256,d4d962763d643a2d2e1228cdd3740d6ba6b18d90ce0e0152fa7e406637753fd4,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Backdoor sample in IOC table,malware
-sha256,d6ae7051cc76c2174e65dccfa3c04d87a18bbb041cb34182e669512f5f8cb110,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Rust crypter sample in IOC table,malware
-sha256,dcf285be919e7621c5ac0a8a8acf0380d65cbce34ddf0a345c21610367bff3a1,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Delivery archive in IOC table,malware
+sha256,0b1724edefbcbed4c33e4d739a8815bb4aaa4a3a9dbd9127007bc43555474c0c,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Listed malicious archive hash in IOC table,malware
+sha256,5b4211c3720dc5047b0d359924ae06c037d8f499f4a3dd277290a55930e26ecc,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Listed infostealer sample hash in IOC table,malware
+sha256,95e2f6aa3ae6e3cd6e16539b481f067e63b7876c528c5825f80710c3b2f0ef41,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Listed malicious AutoIt script hash,malware
+sha256,ce6a32e8abfd7d005095f2f2083f8090adba8036a9bc290e23e8ac0459a03b9b,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Listed archive holding malicious files,malware
+sha256,e9aca52e2ea8df9516ebfc554176fae0f45b271eb2b0e09ae576cbace77d56cc,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Listed malicious sideloaded DLL hash,malware
+sha256,05d9eb20548298c6663a3bf323a099325ad0312318983fa04dfc819cd0268bd8,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Listed malware sample hash for backdoor dropped by Install.exe,malware
+sha256,31568291dd5bd782667043f7438f44d7b9f1d1bd4b580971c84ef3183768ae0d,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Listed hash of password-protected malicious delivery archive,malware
+sha256,586171ff2e021d64a58d0764fe1ec7b5a0677a1839d0b1319f679328c35b6857,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Listed hash of fake libcurl carrying backdoor,malware
+sha256,68b2975a46d43d6351ec037cf31d77f0d0df530ac3d8854a2db5054dbd137a82,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Listed Rust crypter sample hash,malware
+sha256,948e7a5c92e42b64c0ee6cbc83dd33eb026d19010422764093496f8cf2a851a1,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Listed older backdoor build hash in libcurl.dll,malware
+sha256,d4d962763d643a2d2e1228cdd3740d6ba6b18d90ce0e0152fa7e406637753fd4,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Listed backdoor sample hash,malware
+sha256,d6ae7051cc76c2174e65dccfa3c04d87a18bbb041cb34182e669512f5f8cb110,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Listed Rust crypter sample hash,malware
+sha256,dcf285be919e7621c5ac0a8a8acf0380d65cbce34ddf0a345c21610367bff3a1,high,2026-12-11T09:51:59+00:00,2026-12-11T09:51:59+00:00,1,,Listed delivery archive hash for fake emulator,malware
 sha256,6c81d2af950e958f4872d3ced470d9f70b7d73bc0b92c20a34ce8bf75d551609,high,2026-12-09T16:01:27.836566+00:00,2026-12-11T08:00:49.622178+00:00,1,,Listed in the Appendix A IOC SHA256 hashes as a malware sample,malware
 sha256,8508003c5aafdf89749d0abbfb9f5deb6d7b615f604bbb11b8702ddba2e365e7,high,2026-12-09T16:01:27.836566+00:00,2026-12-11T08:00:49.622178+00:00,1,,Malicious Word document sample with metadata table and listed in IOC appendix,malware
 sha256,d60e54854f2b28c2ce197f8a3b37440dfa8dea18ce7939a356f5503ece9e5eb7,high,2026-12-09T16:01:27.836566+00:00,2026-12-11T08:00:49.622178+00:00,1,,"Malicious Word document sample with metadata table, listed in IOC appendix",malware
@@ -86,7 +103,7 @@ md5,c5999f3d393bc49eb59cfade2719cc74,high,2026-12-08T06:01:16.376511+00:00,2026-
 sha256,97bfd8a0a504f37a0527b11a378384eac6126d7afb7f5305fbf2363f5e9d614b,high,2026-12-08T06:01:16.376511+00:00,2026-12-08T06:01:16.376511+00:00,1,,SHA-256 of the stage 2 bot sample in the IOC list,malware
 sha256,bbe9c46885ad9515f383f8df2346e778c272876153e137bc18f9d92e4145d2de,high,2026-12-08T06:01:16.376511+00:00,2026-12-08T06:01:16.376511+00:00,1,,SHA-256 of the stage 1 fake lcurl.dll sample in the IOC list,malware
 sha256,548bf4f4baf538e7edab61afa5d56aa0e7fd1b55c23dae3b0670b1a9a66d6a53,high,2026-12-07T22:38:58.312000+00:00,2026-12-07T22:38:58.312000+00:00,1,,SHA-256 of the installer contained in all payload ZIP archives,malware
-sha256,0334e7fc2b81f49843bee9af383bfcfaf385c1f7dc41e7d1d6188d917a4764fc,high,2026-12-07T15:00:10+00:00,2026-12-07T15:00:10+00:00,1,,SHA-256 of the malicious APK credit card harvester,malware
+sha256,0334e7fc2b81f49843bee9af383bfcfaf385c1f7dc41e7d1d6188d917a4764fc,high,2026-12-07T15:00:10+00:00,2026-12-07T15:00:10+00:00,1,,SHA-256 of the credit card harvester APK distributed by the scam site,malware
 sha256,07d5509988b1aa6f8d5203bc4b75e6d7be6acf5055831cc961a51d3e921f96bd,high,2026-12-07T11:36:16.034004+00:00,2026-12-07T11:36:16.034004+00:00,1,,Malicious Word document lure listed in the IOC hash table,malware
 sha256,290ac98de80154705794e96d0c6d657c948b7dff7abf25ea817585e4c923adb2,high,2026-12-07T11:36:16.034004+00:00,2026-12-07T11:36:16.034004+00:00,1,,BADNEWS SHA-256 hash listed in the IOC table,malware
 sha256,a67220bcf289af6a99a9760c05d197d09502c2119f62762f78523aa7cbc96ef1,high,2026-12-07T11:36:16.034004+00:00,2026-12-07T11:36:16.034004+00:00,1,,Malicious Word document lure listed in the IOC table,malware
@@ -319,12 +336,12 @@ sha256,fa1d70b6b5b1a5e478c7d9d840aae0cc23d80476d9eea884a73d1b7e3926a209,high,202
 sha256,fa7fbca583b22d92ae6d832d90ee637cc6ac840203cd059c6582298beb955aee,high,2026-11-28T23:07:44.149491+00:00,2026-11-28T23:07:44.149491+00:00,1,,Listed in BIOPASS backdoor sample table as malware,malware
 sha256,fb770a3815c9ebcf1ba46b75b8f3686acc1af903de30c43bab8b86e5b46de851,high,2026-11-28T23:07:44.149491+00:00,2026-11-28T23:07:44.149491+00:00,1,,Listed in BIOPASS backdoor sample table as malware,malware
 sha256,fb812a2ccdab0a9703e8e4e12c479ff809a72899374c1abf06aef55abbbf8edc,high,2026-11-28T23:07:44.149491+00:00,2026-11-28T23:07:44.149491+00:00,1,,Listed in BIOPASS backdoor sample table as malware,malware
-sha256,1a21bad1df69b51efebfd2fae849ac27722b0dfac7b1cb459cf81d38b36f9705,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in IOC table as the fa-solid-900.woff2 malware sample.,malware
-sha256,3b572a613f5013a64e1877dfed3873f2bcbd52e5259b199d41e02c33840abbcb,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in IOC table as the fa-solid-300.llf malware sample.,malware
-sha256,6200054e0ea8575c3af37e4da10e23249bf0a17d1d6843ecc81ee35af2f7d1f2,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in IOC table as attacker-planted .vscode/tasks.json file.,malware
-sha256,90a3875ff84a53473107a03cec6ad19636da0cc0eccb02c036d03b8f2a5dff28,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in IOC table as attacker-planted tasks.json with Windows line endings.,malware
-sha256,91e334655d31f84963e6b9369d41698f51b00d7a203cf314ceba01780e6f337c,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in IOC table as the tampered eslint.config.mjs file.,malware
-sha256,fbf0e36dd7eb1e70fc4868a8d0d0cd8f6c80753241cd88a3518f40e9a67d232e,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in IOC table as attacker-modified .vscode/tasks.json file.,malware
+sha256,1a21bad1df69b51efebfd2fae849ac27722b0dfac7b1cb459cf81d38b36f9705,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC list as the fa-solid-900.woff2 malware sample,malware
+sha256,3b572a613f5013a64e1877dfed3873f2bcbd52e5259b199d41e02c33840abbcb,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as the fa-solid-300.llf payload hash,malware
+sha256,6200054e0ea8575c3af37e4da10e23249bf0a17d1d6843ecc81ee35af2f7d1f2,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as the malicious tasks.json file,malware
+sha256,90a3875ff84a53473107a03cec6ad19636da0cc0eccb02c036d03b8f2a5dff28,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as the Windows-line-ending tasks.json sample,malware
+sha256,91e334655d31f84963e6b9369d41698f51b00d7a203cf314ceba01780e6f337c,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as the malicious eslint.config.mjs payload,malware
+sha256,fbf0e36dd7eb1e70fc4868a8d0d0cd8f6c80753241cd88a3518f40e9a67d232e,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as the tasks.json file hash,malware
 md5,b6275be58a539ea9548d02ab6229c768,high,2026-11-26T14:38:30.811044+00:00,2026-11-26T14:38:30.811044+00:00,1,,MD5 of the Windows Update.exe malware sample analysed in the article,malware
 sha256,3d155fb874cbef9bf44cff125520a437e791e6faf33efb9f5937097a99f6d31e,high,2026-11-26T12:42:14+00:00,2026-11-26T12:42:14+00:00,1,,Malicious Wallpaper_Engine.zip hash in the IOC list,malware
 sha256,419f95a427116725e8eb691a53afacaf71ca023139b3f78d51edf66d332b5ec9,high,2026-11-26T12:42:14+00:00,2026-11-26T12:42:14+00:00,1,,Malicious Wallpaper_Engine.zip hash in the IOC list,malware
@@ -357,8 +374,8 @@ sha256,f4d68918fe8b7ef0a5b0e53a7c62216e67ccca27e2000a8ba6dcd03140b0c2b9,high,202
 md5,d0e0afa502fea2beea301ab04bd7d78c,high,2026-11-26T11:16:35+00:00,2026-11-26T11:16:35+00:00,1,,File hash of the KeefStealer malware sample listed in the IOC/YARA section,malware
 sha1,a06d9df103098d088c25d86138e26b71799adb3c,high,2026-11-26T11:16:35+00:00,2026-11-26T11:16:35+00:00,1,,SHA1 file hash of the KeefStealer malware sample listed in the IOC/YARA section,malware
 sha256,a023f69f7522d547c6b1430fb79595f1b9cf0b9c7de8a54623b02f0ec0f4217e,high,2026-11-26T11:16:35+00:00,2026-11-26T11:16:35+00:00,1,,SHA256 file hash of the KeefStealer malware sample listed in the IOC/YARA section,malware
-sha256,b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5,high,2026-11-26T02:02:45.082472+00:00,2026-11-26T02:02:45.805175+00:00,1,,"SHA-256 of the malicious api.js loader, listed in the IOC section as the payload.",supply_chain|malware
-sha256,8d463b9511a97b3f73f00acdc2b5ea7ffea64546c93c6898fb70e97f4737b391,high,2026-11-26T02:02:45.082472+00:00,2026-11-26T02:02:45.082472+00:00,1,,"Listed in the IOC section as SHA-256 of the malicious package.json, an attacker-produced artefact.",malware
+sha256,b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5,high,2026-11-26T02:02:45.082472+00:00,2026-11-26T02:02:45.805175+00:00,1,,SHA-256 of the malicious api.js loader payload listed in the IOCs,supply_chain|malware
+sha256,8d463b9511a97b3f73f00acdc2b5ea7ffea64546c93c6898fb70e97f4737b391,high,2026-11-26T02:02:45.082472+00:00,2026-11-26T02:02:45.082472+00:00,1,,SHA-256 of the malicious package.json listed in the indicators of compromise,malware
 sha256,63e404011aeabb964ce63f467be29d678d0576bddb72124d491ab5565e1044cf,high,2026-11-24T17:02:16.639839+00:00,2026-11-24T17:02:16.639839+00:00,1,,"Hash of the malicious Excel file that leads to C2 162.223.89.11, a malware sample",malware
 sha256,48cf14560a8c2c5eaa984078cb345a81bc6d49d6695a06851499a3a31260aa91,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,SHA-256 of enterotoxin.exe RAT sample described in article,malware
 sha256,ca2b7eced5937817b2aca2d50542d2e171bc95593be72a94c158616ed17a5334,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,SHA-256 of obfuscated JavaScript dropper/stealer in malicious npm packages,malware|supply_chain
