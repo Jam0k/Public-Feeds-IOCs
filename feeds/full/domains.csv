@@ -1,4 +1,25 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
+domain,wpopupmakerr.com,high,2026-12-14T04:38:25+00:00,2026-12-14T22:15:25+00:00,2,,Attacker-controlled lookalike of wppopupmaker.com hosting the malicious loader.js and listed as malicious host in IOC list,malware|phishing
+domain,cdn.cloudshare.sbs,high,2026-12-13T07:18:46.373739+00:00,2026-12-14T19:33:59.007078+00:00,1,,Attacker domain hosting HEADACHE shellcode and SLIVER C2 path,c2|malware
+domain,tibet-library.shop,high,2026-12-13T07:18:46.373739+00:00,2026-12-14T19:33:59.007078+00:00,1,,Identified as StormBamboo-controlled malicious domain hosting fingerprinting script and malware files,malware|phishing
+domain,bleakmidnight.com,high,2026-12-14T11:34:30+00:00,2026-12-14T18:47:03+00:00,2,,Primary malware domain listed in the vendor's indicators for blocking outbound malware connections,c2
+domain,akgdsakfnsdkfgnsdgnjanfjabgjsdnfkdsagjdanfsanf.top,high,2026-12-14T15:06:07.864467+00:00,2026-12-14T15:06:07.864467+00:00,1,,Listed as SILENTLOOP fallback C2 with serverHold status in the article's attacker infrastructure list,c2
+domain,fdghertherthrthertherthert.shop,high,2026-12-14T15:06:07.864467+00:00,2026-12-14T15:06:07.864467+00:00,1,,Listed as SILENTLOOP C2 domain in the article's attacker infrastructure list,c2|malware
+domain,mdm-server-update-telemetry-bbestlite.sbs,high,2026-12-14T15:06:07.864467+00:00,2026-12-14T15:06:07.864467+00:00,1,,Listed as CamelSpy exfiltration domain in the article's attacker infrastructure list,exfiltration|malware
+domain,ukrainian-queens.com,high,2026-12-14T14:55:46+00:00,2026-12-14T14:55:46+00:00,1,,Listed as lure page domain registered by the attacker; article notes the live site belongs to the attacker,phishing|malware
+domain,ah2.hc9m8.cc,high,2026-12-14T09:47:41.472670+00:00,2026-12-14T09:47:41.472670+00:00,1,,"Attacker-registered hc9m8.cc subdomain in the RatHat C2 cluster, a Debian box with proxy",c2|proxy_tunnel
+domain,hc9m8.cc,high,2026-12-14T08:15:12+00:00,2026-12-14T09:47:41.472670+00:00,2,,Attacker C2 sibling domain registered two days after vm7um.cc,c2
+domain,hy.vm7um.cc,high,2026-12-14T09:47:41.472670+00:00,2026-12-14T09:47:41.472670+00:00,1,,Attacker C2 subdomain in the vm7um.cc cluster,c2
+domain,k3.hc9m8.cc,high,2026-12-14T09:47:41.472670+00:00,2026-12-14T09:47:41.472670+00:00,1,,Attacker frp tunnel server in the RatHat C2 cluster,c2|proxy_tunnel
+domain,test.hc9m8.cc,high,2026-12-14T09:47:41.472670+00:00,2026-12-14T09:47:41.472670+00:00,1,,Attacker C2 subdomain exposing frp port 7000 in the cluster,c2|proxy_tunnel
+domain,vm7um.cc,high,2026-12-14T08:15:12+00:00,2026-12-14T09:47:41.472670+00:00,2,,"Attacker C2 domain for the RatHat cluster, registered 13 August 2026",c2
+domain,aovpr.cc,high,2026-12-14T08:15:12+00:00,2026-12-14T08:15:12+00:00,1,,Attacker sibling C2 domain registered 13 August 2026 and mapped to the RatHat cluster,c2
+domain,api.gamevixoluna.com,high,2026-12-14T08:15:12+00:00,2026-12-14T08:15:12+00:00,1,,"Dropper install-reporting endpoint for the campaign, attacker-controlled",c2
+domain,api.globalgamingplatform.com,high,2026-12-14T08:15:12+00:00,2026-12-14T08:15:12+00:00,1,,"Earlier build reporting endpoint, attacker-controlled telemetry domain",c2
+domain,jin.vm7um.cc,high,2026-12-14T08:15:12+00:00,2026-12-14T08:15:12+00:00,1,,Payload C2 endpoint the RAT connects to over WebSocket,c2
+domain,www.indianoil.cc,high,2026-12-14T08:15:12+00:00,2026-12-14T08:15:12+00:00,1,,Attacker-registered lookalike lure site impersonating IndianOil,phishing|malvertising
+domain,my-tasjeel-ae.com,high,2026-12-13T22:35:46.975563+00:00,2026-12-13T22:35:46.975563+00:00,1,,Serves malicious redirector and getid/getfr/droid scripts; threat actor-controlled host,traffic_distribution|malware
+domain,www-wpx.net,high,2026-12-13T22:35:46.975563+00:00,2026-12-13T22:35:46.975563+00:00,1,,Malicious domain controlled by threat actor serving malicious installer,fake_software|malware
 domain,asfpk.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-13T18:07:40.221275+00:00,1,,Staging domain in the attacker's campaign infrastructure.,malware
 domain,asiannetmark.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-13T18:07:40.221275+00:00,1,,C2 server configured in an encrypted BADNEWS payload.,c2
 domain,birdlogo.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-13T18:07:40.221275+00:00,1,,Attacker origin server domain following the group's C2 registration pattern.,c2
@@ -33,9 +54,8 @@ domain,webmajic.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-13T18:07:40.22
 domain,webrobt.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-13T18:07:40.221275+00:00,1,,Payload URL host in the IOC list.,malware
 domain,wtechnote.org,high,2026-12-04T12:00:49.598912+00:00,2026-12-13T18:07:40.221275+00:00,1,,Protego C2 endpoint receiving POST beacons.,c2
 domain,afdentry.workstation.eu.org,high,2026-12-13T16:51:53.966614+00:00,2026-12-13T16:51:53.966614+00:00,1,,Described as the malicious domain KEYPLUG C2 traffic is redirected to via Cloudflare; attacker-controlled C2 endpoint,c2|dynamic_dns
-domain,cdn.cloudshare.sbs,high,2026-12-13T07:18:46.373739+00:00,2026-12-13T07:18:46.373739+00:00,1,,Attacker domain hosting shellcode and used as SLIVER C2 address,c2|malware
-domain,tibet-library.shop,high,2026-12-13T07:18:46.373739+00:00,2026-12-13T07:18:46.373739+00:00,1,,"Malicious domain attributed by Volexity as StormBamboo-controlled, hosting payloads and fingerprinting script",malware|phishing
-domain,blog.tibetanmonasteries.com,high,2026-12-13T06:28:51+00:00,2026-12-13T06:28:51+00:00,1,,Attacker-created lookalike domain used for HEADACHE malware delivery and SLIVER C2 per the article,c2|malware
+domain,blog.tibetanmonasteries.com,high,2026-12-13T06:28:51+00:00,2026-12-13T06:28:51+00:00,1,,"Lookalike domain used for HEADACHE malware delivery and SLIVER C2, attacker-controlled",c2|malware
+domain,lantern.it.com,high,2026-12-13T06:28:51+00:00,2026-12-13T06:28:51+00:00,1,,StormBamboo-controlled fake Lantern VPN website delivering malware,fake_software|malware
 domain,studiogalaktika.com,high,2026-12-12T05:47:59+00:00,2026-12-12T11:30:59.372655+00:00,2,,"Article states the operator's remote management malware ecosystem is hosted at this domain, with a control panel and infected agents, indicating attacker-controlled C2 infrastructure.",c2|malware
 domain,authgatemeforever.xyz,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Attacker C2/payload delivery domain serving the PowerShell COBA stage,malware
 domain,klichkogov.pro,high,2026-12-12T11:30:59.071270+00:00,2026-12-12T11:30:59.071270+00:00,1,,Attacker-hosted domain serving 3Armyeu.exe and sharing C2 with the campaign,malware|c2
@@ -81,8 +101,8 @@ domain,ext2.info,high,2026-12-11T08:30:45.139495+00:00,2026-12-11T08:30:45.13949
 domain,asia.adoptionsanjose.com,high,2026-12-11T04:05:56.448809+00:00,2026-12-11T04:05:56.448809+00:00,1,,Attacker C2 subdomain queried via DNS TXT records by the macOS binary,c2
 domain,usa.adoptionsanjose.com,high,2026-12-11T04:05:56.448809+00:00,2026-12-11T04:05:56.448809+00:00,1,,Attacker C2 subdomain used for DNS TXT lookups by the macOS binary,c2
 domain,desembocase.cfd,high,2026-12-11T01:06:47+00:00,2026-12-11T01:06:47+00:00,1,,Newly registered domain hosting a phishing PHP script impersonating a California court summons,phishing
-domain,179.43.175.22.nip.io,high,2026-12-11T00:42:18+00:00,2026-12-11T00:42:18+00:00,1,,Attacker-operated nip.io hostname serving payloads and used as the implant beacon endpoint for WinWatchdog,malware|c2
-domain,c05.45-39-198-18.sslip.io,high,2026-12-11T00:42:18+00:00,2026-12-11T00:42:18+00:00,1,,Attacker-created sslip.io subdomain used as c05 operator's callback host in install script,malware|cryptomining
+domain,179.43.175.22.nip.io,high,2026-12-11T00:42:18+00:00,2026-12-11T00:42:18+00:00,1,,Attacker-controlled nip.io host used for payload download and C2 beaconing by WinWatchdog cluster,malware|c2
+domain,c05.45-39-198-18.sslip.io,high,2026-12-11T00:42:18+00:00,2026-12-11T00:42:18+00:00,1,,Attacker-created sslip.io subdomain used as operator host for c05 install script,malware|cryptomining
 domain,activisionblizzard-legal.com,high,2026-11-24T17:00:36.145307+00:00,2026-12-11T00:01:24.384032+00:00,1,,"Brand-themed legal lookalike domain in the vishing lure cluster, attacker-registered for credential phishing",phishing
 domain,henryschein-legal.com,high,2026-11-24T17:00:36.145307+00:00,2026-12-11T00:01:24.384032+00:00,1,,Attacker-registered lookalike lure domain targeting Henry Schein,phishing
 domain,iheartmedia-legal.com,high,2026-11-24T17:00:36.145307+00:00,2026-12-11T00:01:24.384032+00:00,1,,Attacker-registered lookalike lure domain targeting iHeartMedia,phishing
@@ -283,9 +303,9 @@ domain,clubown.com,high,2026-11-27T07:11:58+00:00,2026-11-27T07:11:58+00:00,1,,L
 domain,cgfcbftdsf-microsoft-auth-portal.static.hf.space,high,2026-11-26T10:36:03.851361+00:00,2026-11-27T05:01:00.461937+00:00,1,,Attacker-created Space serving a fake Microsoft login page that exfiltrates credentials to Telegram,phishing
 domain,accenture.international-interviews.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-impersonating phishing subdomain hosting fake Accenture site,phishing
 domain,nvidia.feedback-study.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-specific lookalike subdomain hosting a phishing page impersonating Nvidia,phishing
-domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,Server the malicious extension contacts with hostname and machineId and holds the WebSocket to deliver tasks,c2
-domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered sender and lure domain for the fake recruitment campaign,phishing
-domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the attackers to lure targets into running the malware-laced assessment,malware
+domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,Server the malicious VS Code extension contacts and receives tasks from; operated by the attacker.,c2
+domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered sender and lure domain for the fake recruitment campaign.,phishing
+domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the attacker for the fraudulent recruitment lure used to deliver malware.,malware
 domain,beta666888.cc,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,"Server address the buyer configures in the builder-generated RAT payloads, operating as the C2 backend for the seller's toolkit",c2
 domain,esou.bond,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,Seller's domain hosting 102 numbered subdomain download-page templates used to spread the RAT to victims,malware|fake_software
 domain,ftp.rivardxteriaspte.co.uk,high,2026-11-26T14:38:30.811044+00:00,2026-11-26T14:38:30.811044+00:00,1,,Article states this is a C2 server run by the malicious actor for FTP exfiltration communications,c2
