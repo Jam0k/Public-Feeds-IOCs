@@ -1,7 +1,7 @@
 {
   "feed": "threatcluster-public-iocs",
   "version": 1,
-  "generated_at": "2026-12-15T01:33:52Z",
+  "generated_at": "2026-12-16T02:17:19Z",
   "filters": {
     "confidence": "high",
     "window_days": 30,
@@ -11,9 +11,133 @@
       "domain"
     ]
   },
-  "count": 660,
+  "count": 722,
   "notice": "Free 30-day blocklist: indicator values only. The reason, sources, campaign and malware tags and categories behind each indicator are on Starter, with 90 days of history: https://threatcluster.io/pricing",
   "iocs": [
+    {
+      "type": "ipv4",
+      "value": "46.8.102.144"
+    },
+    {
+      "type": "domain",
+      "value": "abra-cadabra.cfd"
+    },
+    {
+      "type": "domain",
+      "value": "abra-cadabra.sbs"
+    },
+    {
+      "type": "domain",
+      "value": "api.abra-cadabra.cfd"
+    },
+    {
+      "type": "domain",
+      "value": "afri-beat.com"
+    },
+    {
+      "type": "domain",
+      "value": "crmocv.ru"
+    },
+    {
+      "type": "domain",
+      "value": "oneclickvisa.pro"
+    },
+    {
+      "type": "domain",
+      "value": "skalafoundation.com"
+    },
+    {
+      "type": "domain",
+      "value": "skalafoundation.ru"
+    },
+    {
+      "type": "domain",
+      "value": "zim-daily.com"
+    },
+    {
+      "type": "domain",
+      "value": "zw-today.com"
+    },
+    {
+      "type": "domain",
+      "value": "vault88x.secure-efficient2.su"
+    },
+    {
+      "type": "ipv4",
+      "value": "144.31.6.10"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.200.58.21"
+    },
+    {
+      "type": "ipv4",
+      "value": "2.57.122.129"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.39.198.18"
+    },
+    {
+      "type": "domain",
+      "value": "ftp.jiancai008.com"
+    },
+    {
+      "type": "domain",
+      "value": "i.jiancai008.com"
+    },
+    {
+      "type": "domain",
+      "value": "i.zhzy999.net"
+    },
+    {
+      "type": "domain",
+      "value": "site.jiancai008.com"
+    },
+    {
+      "type": "domain",
+      "value": "x.trustx.cc"
+    },
+    {
+      "type": "domain",
+      "value": "x.tustx.cc"
+    },
+    {
+      "type": "domain",
+      "value": "z.zhzy999.net"
+    },
+    {
+      "type": "ipv4",
+      "value": "103.161.118.107"
+    },
+    {
+      "type": "ipv4",
+      "value": "103.169.206.73"
+    },
+    {
+      "type": "domain",
+      "value": "bleakmidnight.com"
+    },
+    {
+      "type": "ipv4",
+      "value": "134.122.128.145"
+    },
+    {
+      "type": "ipv4",
+      "value": "137.220.155.23"
+    },
+    {
+      "type": "ipv4",
+      "value": "82.23.246.75"
+    },
+    {
+      "type": "domain",
+      "value": "chavejverificacao.com"
+    },
+    {
+      "type": "domain",
+      "value": "websessiondiagnostic.com"
+    },
     {
       "type": "domain",
       "value": "wpopupmakerr.com"
@@ -28,7 +152,115 @@
     },
     {
       "type": "domain",
-      "value": "bleakmidnight.com"
+      "value": "api.chavejverificacao.com"
+    },
+    {
+      "type": "domain",
+      "value": "api.conexaousuario.com"
+    },
+    {
+      "type": "domain",
+      "value": "api.lumvinox.com"
+    },
+    {
+      "type": "domain",
+      "value": "api.vareltrix.com"
+    },
+    {
+      "type": "domain",
+      "value": "api.websessiondiagnostic.com"
+    },
+    {
+      "type": "domain",
+      "value": "api.zensatia.com"
+    },
+    {
+      "type": "domain",
+      "value": "autodiagnosticopj.com"
+    },
+    {
+      "type": "domain",
+      "value": "balneariopapordosul.com"
+    },
+    {
+      "type": "domain",
+      "value": "chavejdiagnosticoib.com"
+    },
+    {
+      "type": "domain",
+      "value": "chavejdiagnosticopj.com"
+    },
+    {
+      "type": "domain",
+      "value": "chavejdiagnosticos.com"
+    },
+    {
+      "type": "domain",
+      "value": "clienteeusuario.com"
+    },
+    {
+      "type": "domain",
+      "value": "cloud-layer-labs.com"
+    },
+    {
+      "type": "domain",
+      "value": "conexaoliberada.com"
+    },
+    {
+      "type": "domain",
+      "value": "diagnosticoacesso.com"
+    },
+    {
+      "type": "domain",
+      "value": "diagnosticoportal.com"
+    },
+    {
+      "type": "domain",
+      "value": "floripapordosul.com"
+    },
+    {
+      "type": "domain",
+      "value": "global-route-hub.com"
+    },
+    {
+      "type": "domain",
+      "value": "kyantos.com"
+    },
+    {
+      "type": "domain",
+      "value": "metricnewsdaily.com"
+    },
+    {
+      "type": "domain",
+      "value": "mikonospordosul.com"
+    },
+    {
+      "type": "domain",
+      "value": "nexocra.com"
+    },
+    {
+      "type": "domain",
+      "value": "partbela.com"
+    },
+    {
+      "type": "domain",
+      "value": "portalsessiondiagnostic.com"
+    },
+    {
+      "type": "domain",
+      "value": "sessionstateanalyzer.com"
+    },
+    {
+      "type": "domain",
+      "value": "usuariodeacesso.com"
+    },
+    {
+      "type": "domain",
+      "value": "vareltrix.com"
+    },
+    {
+      "type": "domain",
+      "value": "zensatia.com"
     },
     {
       "type": "domain",
@@ -49,6 +281,106 @@
     {
       "type": "domain",
       "value": "ukrainian-queens.com"
+    },
+    {
+      "type": "domain",
+      "value": "atrjyc8dh0.communicatingmagic.com"
+    },
+    {
+      "type": "domain",
+      "value": "bcihsxb8ep.ideiasinel.shop"
+    },
+    {
+      "type": "domain",
+      "value": "bo6ntcc4ck.heartless-knight.com"
+    },
+    {
+      "type": "domain",
+      "value": "e6qjwfqo90.conotegway.xyz"
+    },
+    {
+      "type": "domain",
+      "value": "inygg5i7wd.green-pioneer.com"
+    },
+    {
+      "type": "domain",
+      "value": "kuwkdisq9v.fiazahforla.com"
+    },
+    {
+      "type": "domain",
+      "value": "manlivep.org"
+    },
+    {
+      "type": "domain",
+      "value": "nobj4oztkz.roles-board.eu.cc"
+    },
+    {
+      "type": "domain",
+      "value": "v8xux8mxjh.boardvaultrec.com"
+    },
+    {
+      "type": "domain",
+      "value": "vilhoyzw9m.jaxongadget.com"
+    },
+    {
+      "type": "domain",
+      "value": "zsem5hkbld.thearyani.com"
+    },
+    {
+      "type": "domain",
+      "value": "deck-luck.com"
+    },
+    {
+      "type": "domain",
+      "value": "fenimoraxu.com"
+    },
+    {
+      "type": "domain",
+      "value": "gqitipysyn.xavofflence.com"
+    },
+    {
+      "type": "domain",
+      "value": "knjigovodstvo-actormm.com"
+    },
+    {
+      "type": "domain",
+      "value": "kvmfindr.xyz"
+    },
+    {
+      "type": "domain",
+      "value": "pvfzfufzek.plandekl.pl"
+    },
+    {
+      "type": "domain",
+      "value": "samoaworshipcentre.shop"
+    },
+    {
+      "type": "domain",
+      "value": "thdferjgfq.zimageeditor.com"
+    },
+    {
+      "type": "domain",
+      "value": "xavofflence.com"
+    },
+    {
+      "type": "domain",
+      "value": "yjmssdxcsi.jacobsncompany.com"
+    },
+    {
+      "type": "domain",
+      "value": "tbpay.site"
+    },
+    {
+      "type": "domain",
+      "value": "ww-fifa.com"
+    },
+    {
+      "type": "domain",
+      "value": "www.ww-fifa.com"
+    },
+    {
+      "type": "ipv4",
+      "value": "222.167.244.34"
     },
     {
       "type": "domain",
@@ -104,23 +436,7 @@
     },
     {
       "type": "domain",
-      "value": "my-tasjeel-ae.com"
-    },
-    {
-      "type": "domain",
-      "value": "www-wpx.net"
-    },
-    {
-      "type": "ipv4",
-      "value": "193.143.1.205"
-    },
-    {
-      "type": "ipv4",
-      "value": "91.212.166.16"
-    },
-    {
-      "type": "ipv4",
-      "value": "91.212.166.86"
+      "value": "bch.electrumx.site"
     },
     {
       "type": "domain",
@@ -425,30 +741,6 @@
     {
       "type": "domain",
       "value": "179.43.175.22.nip.io"
-    },
-    {
-      "type": "domain",
-      "value": "c05.45-39-198-18.sslip.io"
-    },
-    {
-      "type": "ipv4",
-      "value": "144.31.6.10"
-    },
-    {
-      "type": "ipv4",
-      "value": "198.200.58.21"
-    },
-    {
-      "type": "ipv4",
-      "value": "2.57.122.129"
-    },
-    {
-      "type": "ipv4",
-      "value": "45.39.198.18"
-    },
-    {
-      "type": "ipv4",
-      "value": "5.253.57.10"
     },
     {
       "type": "domain",
@@ -2552,10 +2844,6 @@
     },
     {
       "type": "domain",
-      "value": "site.jiancai008.com"
-    },
-    {
-      "type": "domain",
       "value": "site.vietnam852.com"
     },
     {
@@ -2613,46 +2901,6 @@
     {
       "type": "domain",
       "value": "radnewage.com"
-    },
-    {
-      "type": "ipv4",
-      "value": "180.178.56.10"
-    },
-    {
-      "type": "ipv4",
-      "value": "221.146.68.107"
-    },
-    {
-      "type": "ipv4",
-      "value": "52.128.238.126"
-    },
-    {
-      "type": "ipv6",
-      "value": "2a09:bac1:7680:3d0::26b:5b"
-    },
-    {
-      "type": "domain",
-      "value": "dappradars.website"
-    },
-    {
-      "type": "domain",
-      "value": "worldlibertyfinancial-ai.com"
-    },
-    {
-      "type": "domain",
-      "value": "cherryberry.click"
-    },
-    {
-      "type": "ipv4",
-      "value": "206.251.239.164"
-    },
-    {
-      "type": "domain",
-      "value": "amazon.com.order-review.net"
-    },
-    {
-      "type": "domain",
-      "value": "order-review.net"
     }
   ],
   "license": "Free to use in your own environment and in non-commercial community defense, with attribution to ThreatCluster (https://threatcluster.io). Redistributing it in a commercial product or service requires a license: https://threatcluster.io/terms",
