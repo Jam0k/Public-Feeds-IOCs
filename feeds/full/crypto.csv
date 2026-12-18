@@ -1,4 +1,7 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
+xmr,4AYe7ZbZEAMezv8jVqnagtWz24nA8dkcPaqHa8p8MLpqZvcWJSk7umPNhDuoXM2KRXfoCB7N2w2ZTLmTPj5GgoTvBipk1s9,high,2026-12-16T22:21:43.734671+00:00,2026-12-16T22:21:43.734671+00:00,1,,Monero wallet used as XMRig user string for mining payouts,cryptomining
+xmr,44khbrvavGdA5vB4kPBgN5XUaKZrVAeHkGhSiwJhuEapj9xwoBrzCCG14W8YvNX1PGge3n4TG824GTERzWG5GymT3FNnBkj,high,2026-12-16T15:04:57+00:00,2026-12-16T15:04:57+00:00,1,,Monero wallet B listed as attacker mining wallet,cryptomining
+xmr,46uRdmFwYAoB1QBRTzT5c1KVsfWs87PvQAcbEp46YCKdMcnFnu1eS4eQkau3Paq44aVxKxwfDFgQgVRPke2QQU3LGurRcHu,high,2026-12-16T15:04:57+00:00,2026-12-16T15:04:57+00:00,1,,Monero wallet A listed as attacker mining wallet,cryptomining
 eth,0xB18ECA22C43a34021d885c63340e81f4d5a6a68e,high,2026-12-11T07:05:50+00:00,2026-12-11T17:17:40.336259+00:00,2,,"Configured wallet the malware uses to retrieve C2 commands from blockchain transactions, operator-controlled.",other
 eth,0x999941b74F6bbc921D5174A5b29911562cd2D7CF,high,2026-12-11T09:53:13+00:00,2026-12-11T09:53:13+00:00,1,,Attacker-controlled smart contract used to publish fallback C2 domain,other
 eth,0x43eb291f56688c63c93e8a93c4591fc997cf6349,high,2026-11-13T14:30:57.567509+00:00,2026-11-22T16:00:30.690463+00:00,1,,Ethereum contract used by malware to resolve its C2,other

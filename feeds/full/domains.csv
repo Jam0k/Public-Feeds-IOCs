@@ -1,9 +1,104 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
+domain,atlanticcouncil.co,high,2026-12-17T20:13:32.777950+00:00,2026-12-18T12:19:45.415594+00:00,1,,"Campaign domain serving the RandApp build and contacting C2, a lookalike of the real Atlantic Council brand (.org) registered for the lure",phishing|malware
+domain,add-signal-group.com,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,"Lookalike Signal domain used for fake group invite phishing, listed in IOC table",phishing
+domain,add-signal-groups.com,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,"Lookalike Signal domain used for fake group invite phishing, listed in IOC table",phishing
+domain,confirm-signal.site,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Hosts malicious device-linking QR code on UNC4221-controlled domain,phishing
+domain,group-teneta.online,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Listed as fake Kropyva group invite phishing domain in IOC table,phishing
+domain,signal-device-off.online,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Listed in IOC table as Signal phishing infrastructure,phishing
+domain,signal-group-add.com,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Listed in IOC table as Signal group invite phishing infrastructure,phishing
+domain,signal-groups-add.com,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Listed in IOC table as Signal group invite phishing infrastructure,phishing
+domain,signal-groups.tech,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Hosts modified Signal invite on UNC5792-controlled domain,phishing
+domain,signal-protect.host,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Phishing page hosted on UNC4221-controlled domain,phishing
+domain,signal-security.online,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Listed in IOC table as Signal phishing infrastructure,phishing
+domain,signal-security.site,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Listed in IOC table as Signal phishing infrastructure,phishing
+domain,teneta.join-group.online,high,2026-12-18T07:40:23.363878+00:00,2026-12-18T07:40:23.363878+00:00,1,,Listed in IOC table as fake Kropyva group invite domain,phishing
+domain,childrens-competition-md.online,high,2026-12-18T06:14:36+00:00,2026-12-18T06:14:36+00:00,1,,"Attacker-built lookalike lure page for the Pointe Fisher campaign, matched to a UAC-0195 page and serving fake voting links.",phishing
+domain,dance-kids-vote2026.xyz,high,2026-12-18T06:14:36+00:00,2026-12-18T06:14:36+00:00,1,,"Pointe Fisher phishing host serving fake ballet voting lures, identified as a Pointe Fisher page.",phishing
+domain,api.nvalt-manager.com,high,2026-12-10T18:02:15.586471+00:00,2026-12-17T22:28:15.738019+00:00,2,,"C2 server for Nvalt registration and polling, attacker-controlled",c2
+domain,drivewindows.com,high,2026-12-10T18:02:15.586471+00:00,2026-12-17T22:28:15.738019+00:00,2,,Described as the attacker's server hosting the decoy video and ZIP config download,malware
+domain,www.drivewindows.com,high,2026-12-11T11:05:40.993952+00:00,2026-12-17T22:28:15.738019+00:00,1,,"Attacker server hosting video and ZIP download, same as drivewindows.com",malware
+domain,www.nvalt-manager.com,high,2026-12-10T18:02:15.586471+00:00,2026-12-17T22:28:15.738019+00:00,2,,Login page for attacker's Nvalt web management panel,c2
+domain,newpayapp.com,high,2026-11-23T15:15:15+00:00,2026-12-17T22:27:11.172140+00:00,2,,"Attempted malware domain first registered by the GT13 actor, per the article's attribution of attack infrastructure.",malware
+domain,bgpost.ijgeui.cfd,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Lookalike of Bulgarian postal service used as phishing lure,phishing
+domain,cagob.pro,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Fake Mexican lure domain bound to Kylin console,phishing
+domain,dhi-bg.eu.cc,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Kylin phishing domain on the same fleet serving a DHL theme,phishing
+domain,dhlamxde.click,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Fleet phishing domain following DHL lure formula,phishing
+domain,dhlbges.pro,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Phishing domain in the message delivering the DHL lure,phishing
+domain,dhlmxth.click,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Fleet phishing domain following DHL lure formula,phishing
+domain,goblo.my,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Kylin lure domain bound to Mexican site console,phishing
+domain,gobmxan.pro,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Fake Mexican government portal in Kylin campaign,phishing
+domain,goboo.sbs,high,2026-12-17T20:06:57.154057+00:00,2026-12-17T20:06:57.154057+00:00,1,,Kylin lure domain served by attacker server,phishing
+domain,allshore-io.cam,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,"Lookalike domain used for /verify/ credential stages, registered by the group",phishing
+domain,ambitiousaboutautismorguk.com,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Lookalike of a UK charity registered by the group for credential harvesting,phishing
+domain,arubanetworks-inc.com,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,"Lure domain serving lure pages and payloads, impersonating a vendor",phishing
+domain,conferenceuniverses.buzz,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Listed among campaign delivery and lure domains,malware|phishing
+domain,corporate-sync-gate.net,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,"Panel redirect domain in the group's registry, Google account routing",traffic_distribution|phishing
+domain,coxnetwork.top,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure domain on token-fragment paths,phishing
+domain,doc.lauraice.xyz,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,DocuSign-themed host serving the PHP kit,phishing
+domain,docseedn.online,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker domain in the kit infrastructure list,phishing|malware
+domain,docseed.online,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker domain in the kit infrastructure list,phishing|malware
+domain,docsendsr.online,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,"Hosts device-code phishing lure pages, attacker-controlled",phishing
+domain,documentationreviewdocument2026review.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Listed in attacker domain list used for credential stages,phishing
+domain,documentensono.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Hosts voicemail-themed device-code phishing lure,phishing
+domain,documentsonitustechnologies.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker domain in the kit infrastructure list,phishing|malware
+domain,docuread.im,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,DocuSign-themed lure host serving the PHP build,phishing
+domain,docusign.web-viewww.es,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,DocuSign-themed host serving the PHP build,phishing
+domain,downloaddocumentcontechbuilding.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Listed in attacker domain list used for payload delivery,malware|phishing
+domain,emsafetoproceedtaward.top,high,2026-12-17T15:30:30+00:00,2026-12-17T19:36:40.572690+00:00,2,,"Attacker kit domain, among 170 domains serving the kit",phishing|malware
+domain,file.shared.cnrv.tech,high,2026-12-17T15:30:30+00:00,2026-12-17T19:36:40.572690+00:00,2,,Microsoft 365 document lure host,phishing
+domain,file.shared.m36s.site,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure host,phishing
+domain,file.shared.myscript.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure host,phishing
+domain,fincapitalxcom.cfd,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker domain in the kit infrastructure list,phishing|malware
+domain,gddfzxa.online,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Certificate-issued random-string domain serving the lures,phishing|malware
+domain,ghs.coorpes.com,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker-registered certificate domain on the operator account,phishing
+domain,greaterheights.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker-registered domain with certificate issued for lure hosting,phishing
+domain,legacy-bridge-node.net,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Listed among the group's delivery domains,malware
+domain,localcontex.online,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Hosts the delivery paths of the management-agent payload,malware
+domain,loq.file.cnrv.online,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure host,phishing
+domain,m36nx.file.cnrv.online,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure host,phishing
+domain,mail.boratlongyear.com,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Lure sending relay operated by the group,phishing
+domain,maillive.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Panel admin and device-code landing page,c2|phishing
+domain,mail.wirsann.com,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Lure sending relay operated by the group,phishing
+domain,mmswerod.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker-registered certificate domain on the operator account,other
+domain,netcoxweb.top,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure domain,phishing
+domain,pdfsecurtoview365.cfd,high,2026-12-17T15:30:30+00:00,2026-12-17T19:36:40.572690+00:00,2,,Panel redirect domain in the group's registry,traffic_distribution
+domain,pdfsecurtoview365.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft redirect destination in the panel,traffic_distribution
+domain,pdfsecurtoview.cfd,high,2026-12-17T15:30:30+00:00,2026-12-17T19:36:40.572690+00:00,2,,Panel redirect domain in the group's registry,traffic_distribution
+domain,pdfsecurtoview.info,high,2026-12-17T15:30:30+00:00,2026-12-17T19:36:40.572690+00:00,2,,Panel redirect domain in the group's registry,traffic_distribution
+domain,pdfsecurtoviewothers.cfd,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Panel domain in the group's registry,traffic_distribution
+domain,pdfsecurtoviewothers.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Panel domain in the group's registry,traffic_distribution
+domain,pdfsecurtoview.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker panel domain serving Adobe-themed phishing and redirects,phishing|traffic_distribution
+domain,pdfsecurtoviewsuite.sbs,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Panel domain in the group's registry,traffic_distribution
+domain,pikecac.cfd,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker domain in the kit infrastructure list,phishing
+domain,qrcoderuser.cfd,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Attacker domain in the kit infrastructure list,phishing
+domain,selectivelife03.sbs,high,2026-12-17T15:30:30+00:00,2026-12-17T19:36:40.572690+00:00,2,,Hosts the SharePoint-themed phishing lure sample,phishing
+domain,shared.file.cnrv.tech,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure host,phishing
+domain,shared.file.nn365.cloud,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure host,phishing
+domain,shared.note.nn365.cloud,high,2026-12-17T15:30:30+00:00,2026-12-17T19:36:40.572690+00:00,2,,Microsoft 365 document lure host,phishing
+domain,sharepointer-dr.com,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Lure domain used by the affiliate's lure lines,phishing
+domain,sharerpoint.cam,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Lookalike SharePoint domain used for credential stages,phishing
+domain,solarengyloanfunds.com,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Lookalike of a victim fund registered by the group,phishing
+domain,sqrd.m365.sharedfile.online,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure host,phishing
+domain,sqrd.m36s.sharedfile.tech,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure host,phishing
+domain,stubborn-academy.icu,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Listed among the group's delivery domains,malware
+domain,usoffweb69.top,high,2026-12-17T19:36:40.572690+00:00,2026-12-17T19:36:40.572690+00:00,1,,Microsoft 365 document lure domain,phishing
+domain,afri-beat.com,high,2026-12-15T20:03:04.371887+00:00,2026-12-17T16:36:30.391446+00:00,1,,Part of the OneClickVisa-coordinated fake news network sharing the attacker's origin server and registration timing,influence_operations
+domain,crmocv.ru,high,2026-12-15T20:03:04.371887+00:00,2026-12-17T16:36:30.391446+00:00,2,,"Recruiter CRM platform used to manage the recruitment pipeline, registered by the operation",other
+domain,oneclickvisa-app.pro,high,2026-12-16T16:36:21.151650+00:00,2026-12-17T16:36:30.391446+00:00,1,,Operation's domain distributing the recruitment Android app that collects visa documents,fake_software|phishing
+domain,oneclickvisa.pro,high,2026-12-15T20:03:04.371887+00:00,2026-12-17T16:36:30.391446+00:00,1,,"Primary operation domain hosting the recruitment infrastructure, registered by the attacker",scam_fraud
+domain,skalafoundation.com,high,2026-12-15T20:03:04.371887+00:00,2026-12-17T16:36:30.391446+00:00,1,,Skala-branded infrastructure domain resolving to the operation's Hostkey server,other
+domain,skalafoundation.ru,high,2026-12-15T20:03:04.371887+00:00,2026-12-17T16:36:30.391446+00:00,1,,Skala-branded infrastructure domain registered by the operation,other
+domain,zim-daily.com,high,2026-12-15T20:03:04.371887+00:00,2026-12-17T16:36:30.391446+00:00,1,,Part of the coordinated fake news network run by the OneClickVisa operation,influence_operations
+domain,zw-today.com,high,2026-12-15T20:03:04.371887+00:00,2026-12-17T16:36:30.391446+00:00,1,,Part of the coordinated fake news network run by the OneClickVisa operation,influence_operations
+domain,selectivelife01.sbs,high,2026-12-17T15:30:30+00:00,2026-12-17T15:30:30+00:00,1,,"Typosquat domain in the kit cluster, registered by the group",phishing
+domain,topadi.com,high,2026-12-17T13:12:54+00:00,2026-12-17T13:12:54+00:00,1,,External domain hosting the loader that fetches the skimmer and serves only to Lowe's pages; attacker-controlled malware delivery.,malware
+domain,auroraex.info,high,2026-12-17T13:06:37.704641+00:00,2026-12-17T13:06:37.704641+00:00,1,,Described as the GhostBroker distribution website hosting the malicious APK and IPA files.,fake_software|malware
 domain,dev.microsoft-server.top,high,2026-12-17T08:06:07.596163+00:00,2026-12-17T08:06:07.596163+00:00,1,,"Convincing lookalike CN on a Cobalt Strike server impersonating Microsoft, attacker-chosen",c2|phishing
 domain,googleapi2.com,high,2026-12-17T08:06:07.596163+00:00,2026-12-17T08:06:07.596163+00:00,1,,Lookalike domain hosting Cobalt Strike server impersonating Google,c2|phishing
 domain,lumitakes5gcreatinedaily.xyz,high,2026-12-17T08:06:07.596163+00:00,2026-12-17T08:06:07.596163+00:00,1,,Dedicated leak domain registered by the group to publish stolen data,ransomware
 domain,mailmicrosoft.com,high,2026-12-17T08:06:07.596163+00:00,2026-12-17T08:06:07.596163+00:00,1,,"Lookalike domain with Microsoft 365 tenant, probable phishing asset hosting Cobalt Strike",phishing|c2
 domain,drive.idstatus.co,high,2026-12-16T16:00:00+00:00,2026-12-17T06:26:05.507680+00:00,2,,Described as actor-controlled infrastructure redirecting targets from a phishing link,phishing
+domain,myeducation-gov-bc.ca,high,2026-12-17T02:32:20+00:00,2026-12-17T02:32:20+00:00,1,,Lookalike phishing domain registered by scammer to harvest MyEducation BC passwords,phishing
 domain,activisionblizzard-legal.com,high,2026-11-24T17:00:36.145307+00:00,2026-12-16T20:00:28.597576+00:00,1,,"Brand-themed legal lookalike domain in the vishing lure cluster, attacker-registered for credential phishing",phishing
 domain,henryschein-legal.com,high,2026-11-24T17:00:36.145307+00:00,2026-12-16T20:00:28.597576+00:00,1,,Attacker-registered lookalike lure domain targeting Henry Schein,phishing
 domain,iheartmedia-legal.com,high,2026-11-24T17:00:36.145307+00:00,2026-12-16T20:00:28.597576+00:00,1,,Attacker-registered lookalike lure domain targeting iHeartMedia,phishing
@@ -70,14 +165,6 @@ domain,0m2bzvji3i55fbn2.info-sospolice-pdf.com,high,2026-12-16T17:42:23.112694+0
 domain,ed.ophyhs.net,high,2026-12-16T17:42:23.112694+00:00,2026-12-16T17:42:23.112694+00:00,1,,Lure copy host on attacker-controlled ophyhs.net cluster listed in IOCs,malware|phishing
 domain,info-sospolice-pdf.com,high,2026-12-16T17:42:23.112694+00:00,2026-12-16T17:42:23.112694+00:00,1,,Lookalike police-themed lure domain listed in IOCs and used to serve payloads,phishing|malware
 domain,simpelpdf.com,high,2026-12-16T17:42:23.112694+00:00,2026-12-16T17:42:23.112694+00:00,1,,Configured SimpleHelp update URL in malware config and attacker lure domain,malware|phishing
-domain,afri-beat.com,high,2026-12-15T20:03:04.371887+00:00,2026-12-16T16:36:21.151650+00:00,1,,Part of the OneClickVisa-coordinated fake news network sharing the attacker's origin server and registration timing,influence_operations
-domain,crmocv.ru,high,2026-12-15T20:03:04.371887+00:00,2026-12-16T16:36:21.151650+00:00,2,,"Recruiter CRM platform used to manage the recruitment pipeline, registered by the operation",other
-domain,oneclickvisa-app.pro,high,2026-12-16T16:36:21.151650+00:00,2026-12-16T16:36:21.151650+00:00,1,,Operation's domain distributing the recruitment Android app that collects visa documents,fake_software|phishing
-domain,oneclickvisa.pro,high,2026-12-15T20:03:04.371887+00:00,2026-12-16T16:36:21.151650+00:00,1,,"Primary operation domain hosting the recruitment infrastructure, registered by the attacker",scam_fraud
-domain,skalafoundation.com,high,2026-12-15T20:03:04.371887+00:00,2026-12-16T16:36:21.151650+00:00,1,,Skala-branded infrastructure domain resolving to the operation's Hostkey server,other
-domain,skalafoundation.ru,high,2026-12-15T20:03:04.371887+00:00,2026-12-16T16:36:21.151650+00:00,1,,Skala-branded infrastructure domain registered by the operation,other
-domain,zim-daily.com,high,2026-12-15T20:03:04.371887+00:00,2026-12-16T16:36:21.151650+00:00,1,,Part of the coordinated fake news network run by the OneClickVisa operation,influence_operations
-domain,zw-today.com,high,2026-12-15T20:03:04.371887+00:00,2026-12-16T16:36:21.151650+00:00,1,,Part of the coordinated fake news network run by the OneClickVisa operation,influence_operations
 domain,abra-cadabra.cfd,high,2026-12-14T12:24:15+00:00,2026-12-16T16:19:36.232668+00:00,3,,"Registered by the threat actor as associated infrastructure for the campaign, hosting the attacker's server",malware|c2
 domain,abra-cadabra.sbs,high,2026-12-14T12:24:15+00:00,2026-12-16T16:19:36.232668+00:00,2,,"Sibling domain registered by the operator on 26 August, part of the attacker's infrastructure",malware|c2
 domain,api.abra-cadabra.cfd,high,2026-12-14T12:24:15+00:00,2026-12-16T16:19:36.232668+00:00,2,,Server hostname the operator stood up as the campaign's attacker-controlled server,malware|c2
@@ -124,7 +211,7 @@ domain,gta.aktionstage.online,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T1
 domain,subwayhalloweenn.site,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Money-game lure domain on attacker server 147.93.191.12 used to collect deposits without withdrawals,scam_fraud
 domain,subwnatalino.site,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Christmas re-skin lure domain on the same attacker-operated server,scam_fraud
 domain,survey-lowes.online,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Fake Lowe's survey phishing domain on attacker server 89.124.89.104,phishing|scam_fraud
-domain,vault88x.secure-efficient2.su,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Attacker-controlled host serving the obfuscated payload image in the malware delivery chain,malware
+domain,vault88x.secure-efficient2.su,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Attacker domain hosting the MSI_121350.png payload in the staged infection chain,malware
 domain,cloudredirect.online,high,2026-12-15T14:04:23+00:00,2026-12-15T14:04:23+00:00,1,,Listed as ClickFix delivery panel and exfiltration endpoint in IOC list,exfiltration|malware
 domain,forest-pet.com,high,2026-12-15T14:04:23+00:00,2026-12-15T14:04:23+00:00,1,,C2 server for Python implant on port 443,c2
 domain,c05.45-39-198-18.sslip.io,high,2026-12-11T00:42:18+00:00,2026-12-15T12:07:37.127063+00:00,2,,Attacker-created sslip.io subdomain used as c05 operator's install/C2 host,malware|cryptomining
@@ -266,10 +353,6 @@ domain,beacon.deployreport.io,high,2026-12-11T20:34:52.947351+00:00,2026-12-11T2
 domain,deployreport.io,high,2026-12-11T18:57:52+00:00,2026-12-11T20:34:52.947351+00:00,2,,Attacker-registered parent domain hosting the downloader and exfiltration infrastructure,malware
 domain,dl.deployreport.io,high,2026-12-11T18:57:52+00:00,2026-12-11T20:34:52.947351+00:00,2,,Malware delivery host serving the downloaded second-stage program on port 8897,malware
 domain,ex.deployreport.io,high,2026-12-11T20:34:52.947351+00:00,2026-12-11T20:34:52.947351+00:00,1,,Exfiltration endpoint in the decrypted malware config,exfiltration
-domain,api.nvalt-manager.com,high,2026-12-10T18:02:15.586471+00:00,2026-12-11T19:32:53.378686+00:00,2,,"C2 server for Nvalt registration and polling, attacker-controlled",c2
-domain,drivewindows.com,high,2026-12-10T18:02:15.586471+00:00,2026-12-11T19:32:53.378686+00:00,2,,Described as the attacker's server hosting the decoy video and ZIP config download,malware
-domain,www.drivewindows.com,high,2026-12-11T11:05:40.993952+00:00,2026-12-11T19:32:53.378686+00:00,1,,"Attacker server hosting video and ZIP download, same as drivewindows.com",malware
-domain,www.nvalt-manager.com,high,2026-12-10T18:02:15.586471+00:00,2026-12-11T19:32:53.378686+00:00,2,,Login page for attacker's Nvalt web management panel,c2
 domain,plexmex1bcd.tech,high,2026-12-11T17:18:15.412589+00:00,2026-12-11T17:18:15.412589+00:00,1,,Root domain registered December 9 2026 hosting rotated C2 servers for the EtherHiding Python backdoor,c2
 domain,fddddee32.com,high,2026-12-11T07:05:50+00:00,2026-12-11T17:17:40.336259+00:00,2,,"Embedded C2 fallback and downloader host of the PHANTOMPULSE implant, attacker-controlled.",c2|malware
 domain,sergifdhs.com,high,2026-12-11T07:05:50+00:00,2026-12-11T17:17:40.336259+00:00,2,,"C2 URL decoded from the 28 July blockchain transaction for the implant, attacker-controlled.",c2
@@ -300,7 +383,6 @@ domain,asia.adoptionsanjose.com,high,2026-12-11T04:05:56.448809+00:00,2026-12-11
 domain,usa.adoptionsanjose.com,high,2026-12-11T04:05:56.448809+00:00,2026-12-11T04:05:56.448809+00:00,1,,Attacker C2 subdomain used for DNS TXT lookups by the macOS binary,c2
 domain,desembocase.cfd,high,2026-12-11T01:06:47+00:00,2026-12-11T01:06:47+00:00,1,,Newly registered domain hosting a phishing PHP script impersonating a California court summons,phishing
 domain,179.43.175.22.nip.io,high,2026-12-11T00:42:18+00:00,2026-12-11T00:42:18+00:00,1,,Attacker-controlled nip.io hostname hosting payloads and used as C2 beacon endpoint for WinWatchdog,malware|c2
-domain,newpayapp.com,high,2026-11-23T15:15:15+00:00,2026-12-10T23:01:17.712147+00:00,2,,"Attempted malware domain first registered by the GT13 actor, per the article's attribution of attack infrastructure.",malware
 domain,adoptionsanjose.com,high,2026-12-10T21:49:13+00:00,2026-12-10T21:49:13+00:00,1,,"Attacker-controlled C2 domain (blocking advised, C2 DNS TXT records hosted under it, subdomains used by the implant)",c2
 domain,13d.pw,high,2026-12-01T12:03:51.130370+00:00,2026-12-10T20:02:15.846516+00:00,1,,"Listed in ESET's TZRat IOC table as a TZRat admin panel domain, attacker-registered C2 infrastructure",c2
 domain,1f46k.sbs,high,2026-12-01T12:03:51.130370+00:00,2026-12-10T20:02:15.846516+00:00,1,,Listed in the TZRat IOC table as a TZRat admin panel domain on attacker C2 infrastructure,c2
@@ -439,9 +521,9 @@ domain,clubown.com,high,2026-11-27T07:11:58+00:00,2026-11-27T07:11:58+00:00,1,,L
 domain,cgfcbftdsf-microsoft-auth-portal.static.hf.space,high,2026-11-26T10:36:03.851361+00:00,2026-11-27T05:01:00.461937+00:00,1,,Attacker-created Space serving a fake Microsoft login page that exfiltrates credentials to Telegram,phishing
 domain,accenture.international-interviews.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-impersonating phishing subdomain hosting fake Accenture site,phishing
 domain,nvidia.feedback-study.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-specific lookalike subdomain hosting a phishing page impersonating Nvidia,phishing
-domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious extension contacts and receives tasks from, operated by the campaign",c2
-domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered sender domain for the fake recruitment campaign,phishing
-domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Lookalike fake hiring portal registered by the campaign operators to lure targets into running malware-laced assessments,malware
+domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious VS Code extension contacts to receive tasks and scripts, operated by the attacker",c2
+domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered lookalike sender domain for fake recruitment emails,phishing
+domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the campaign operators to lure targets into running malware-laced assessments,malware
 domain,beta666888.cc,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,"Server address the buyer configures in the builder-generated RAT payloads, operating as the C2 backend for the seller's toolkit",c2
 domain,esou.bond,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,Seller's domain hosting 102 numbered subdomain download-page templates used to spread the RAT to victims,malware|fake_software
 domain,ftp.rivardxteriaspte.co.uk,high,2026-11-26T14:38:30.811044+00:00,2026-11-26T14:38:30.811044+00:00,1,,Article states this is a C2 server run by the malicious actor for FTP exfiltration communications,c2
