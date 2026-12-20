@@ -1,7 +1,7 @@
 {
   "feed": "threatcluster-public-iocs",
   "version": 1,
-  "generated_at": "2026-12-19T11:59:36Z",
+  "generated_at": "2026-12-20T12:09:07Z",
   "filters": {
     "confidence": "high",
     "window_days": 30,
@@ -11,13 +11,9 @@
       "domain"
     ]
   },
-  "count": 731,
+  "count": 682,
   "notice": "Free 30-day blocklist: indicator values only. The reason, sources, campaign and malware tags and categories behind each indicator are on Starter, with 90 days of history: https://threatcluster.io/pricing",
   "iocs": [
-    {
-      "type": "domain",
-      "value": "support-url.fly.dev"
-    },
     {
       "type": "domain",
       "value": "git.citalab.com"
@@ -33,6 +29,14 @@
     {
       "type": "domain",
       "value": "syncservice9638.com"
+    },
+    {
+      "type": "domain",
+      "value": "syslog.sbs"
+    },
+    {
+      "type": "domain",
+      "value": "support-url.fly.dev"
     },
     {
       "type": "domain",
@@ -2737,206 +2741,6 @@
     {
       "type": "ipv4",
       "value": "103.190.38.3"
-    },
-    {
-      "type": "domain",
-      "value": "bestbuy-in.online"
-    },
-    {
-      "type": "domain",
-      "value": "caapman.me"
-    },
-    {
-      "type": "domain",
-      "value": "gerlace.com"
-    },
-    {
-      "type": "domain",
-      "value": "nutmann.club"
-    },
-    {
-      "type": "domain",
-      "value": "okuneva.sbs"
-    },
-    {
-      "type": "domain",
-      "value": "vilialobos.lol"
-    },
-    {
-      "type": "domain",
-      "value": "vtevens.icu"
-    },
-    {
-      "type": "domain",
-      "value": "asgomd.com"
-    },
-    {
-      "type": "domain",
-      "value": "asgrsv.com"
-    },
-    {
-      "type": "ipv4",
-      "value": "89.34.90.203"
-    },
-    {
-      "type": "domain",
-      "value": "n0n-cases.net"
-    },
-    {
-      "type": "ipv4",
-      "value": "103.151.199.22"
-    },
-    {
-      "type": "ipv4",
-      "value": "45.38.60.254"
-    },
-    {
-      "type": "domain",
-      "value": "caude.ai"
-    },
-    {
-      "type": "domain",
-      "value": "charactor.ai"
-    },
-    {
-      "type": "domain",
-      "value": "chstgpt.com"
-    },
-    {
-      "type": "domain",
-      "value": "ckaude.ai"
-    },
-    {
-      "type": "domain",
-      "value": "clsude.ai"
-    },
-    {
-      "type": "domain",
-      "value": "cluade.ai"
-    },
-    {
-      "type": "domain",
-      "value": "copiot.com"
-    },
-    {
-      "type": "domain",
-      "value": "deepceek.com"
-    },
-    {
-      "type": "domain",
-      "value": "deepsek.icu"
-    },
-    {
-      "type": "domain",
-      "value": "deespeek.com"
-    },
-    {
-      "type": "domain",
-      "value": "deezyj.com"
-    },
-    {
-      "type": "domain",
-      "value": "elevenlebs.io"
-    },
-    {
-      "type": "domain",
-      "value": "elevnlabs.io"
-    },
-    {
-      "type": "domain",
-      "value": "hailou.ai"
-    },
-    {
-      "type": "domain",
-      "value": "hygen.ai"
-    },
-    {
-      "type": "domain",
-      "value": "klign.ai"
-    },
-    {
-      "type": "domain",
-      "value": "leonardi.ai"
-    },
-    {
-      "type": "domain",
-      "value": "lovabe.dev"
-    },
-    {
-      "type": "domain",
-      "value": "lovble.dev"
-    },
-    {
-      "type": "domain",
-      "value": "lovsble.dev"
-    },
-    {
-      "type": "domain",
-      "value": "midj0urney.org"
-    },
-    {
-      "type": "domain",
-      "value": "midjourny.com"
-    },
-    {
-      "type": "domain",
-      "value": "perplixity.ai"
-    },
-    {
-      "type": "domain",
-      "value": "poll.ai"
-    },
-    {
-      "type": "domain",
-      "value": "preplexity.ai"
-    },
-    {
-      "type": "domain",
-      "value": "purplexity.ai"
-    },
-    {
-      "type": "domain",
-      "value": "quickflashtool.com"
-    },
-    {
-      "type": "domain",
-      "value": "runawayml.com"
-    },
-    {
-      "type": "domain",
-      "value": "speachma.com"
-    },
-    {
-      "type": "domain",
-      "value": "sunno.ai"
-    },
-    {
-      "type": "domain",
-      "value": "viggie.ai"
-    },
-    {
-      "type": "domain",
-      "value": "vocie.ai"
-    },
-    {
-      "type": "ipv4",
-      "value": "185.138.88.3"
-    },
-    {
-      "type": "domain",
-      "value": "nzqztr2208262ea.cfd"
-    },
-    {
-      "type": "domain",
-      "value": "sync-node-serv.com"
-    },
-    {
-      "type": "ipv4",
-      "value": "145.63.138.67"
-    },
-    {
-      "type": "ipv4",
-      "value": "188.137.236.209"
     }
   ],
   "license": "Free to use in your own environment and in non-commercial community defense, with attribution to ThreatCluster (https://threatcluster.io). Redistributing it in a commercial product or service requires a license: https://threatcluster.io/terms",
