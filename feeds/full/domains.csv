@@ -1,14 +1,61 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
-domain,cdn.donorprefect.net,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Typosquat of DonorPerfect registered Oct 28 and used to load the CcrtcClient toolkit into forms,malware
-domain,digicert.selusogrowh.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,"Attacker control server subdomain the skimmer connects to, named after the victim",c2
-domain,heliumcomedy.heliumcomedy.site,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Skimmer delivery domain used against SeatEngine venue sites,malware
-domain,qjvuxi.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Exfiltration target receiving shopper data from The Children's Place attack,exfiltration
-domain,rafuhu.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Described as a QuickFetch domain loading scripts into Boletia's file,malware
+domain,ahalud.eu.cc,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,"Listed under WA Extractor panel infrastructure, a free-DNS subdomain used as attacker C2",dynamic_dns|c2
+domain,dow-world.com,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Sync network indicators as attacker infrastructure,c2
+domain,esgo.top,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Sync network indicators as attacker infrastructure,c2
+domain,fc.haoyunlai1688.com,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Sync network indicators as attacker infrastructure,c2
+domain,gooddowning.com,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,2,,"Listed as download infrastructure for delivery, attacker-controlled",malware
+domain,nmzkyap.eu.cc,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Extractor panel infrastructure as attacker C2,c2
+domain,poiucx.eu.cc,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Extractor panel infrastructure as attacker C2,c2
+domain,qeshdud.eu.cc,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Extractor panel infrastructure as attacker C2,c2
+domain,qqq.gooddowning.com,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Subdomain of attacker download infrastructure gooddowning.com,malware
+domain,whatsapp.esgo.top,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Subdomain under attacker-controlled esgo.top listed as WA Sync indicator,c2
+domain,xz.haoyunlai1688.com,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Sync network indicators as attacker infrastructure,c2
+domain,staticwebhelp.com,high,2026-12-23T18:30:17.797000+00:00,2026-12-24T11:03:47+00:00,4,,"Original C2 domain receiving stolen Steam cookies, registered by threat actor",c2|exfiltration
+domain,cargo-portal-europe.com,high,2026-12-23T04:10:19+00:00,2026-12-24T09:48:42+00:00,3,,Lookalike logistics domain hosting a fake Google Play page distributing CorpMDM spyware,fake_software|spyware
+domain,gps-trucking.com,high,2026-12-23T04:10:19+00:00,2026-12-24T09:48:42+00:00,3,,"Fake fleet-tracking site delivering a trojanized ZIP archive, consistent with PavinLoader delivery",fake_software|malware
+domain,carriers-access.com,high,2026-12-23T04:10:19+00:00,2026-12-24T07:15:44+00:00,2,,Listed among domains on the attacker's AWS server serving the GGOL phishing admin panel,phishing
+domain,eurotransportportal.com,high,2026-12-23T04:10:19+00:00,2026-12-24T07:15:44+00:00,2,,Listed among attacker domains on 13.63.66.26 serving the GGOL phishing panel,phishing
+domain,logistics-carriers.com,high,2026-12-23T04:10:19+00:00,2026-12-24T07:15:44+00:00,2,,Listed among attacker domains hosting the GGOL phishing console,phishing
+domain,registrations-logistic.com,high,2026-12-23T04:10:19+00:00,2026-12-24T07:15:44+00:00,2,,Listed among attacker domains hosting the GGOL phishing console,phishing
+domain,registrations-logistics.com,high,2026-12-23T04:10:19+00:00,2026-12-24T07:15:44+00:00,2,,Listed among attacker domains hosting the GGOL phishing console,phishing
+domain,sfqt6.com,high,2026-12-23T21:14:55.985000+00:00,2026-12-23T21:14:55.985000+00:00,1,,Injected browser loader endpoint listed under Indicators of Compromise,malware
+domain,cdn-apihub.org,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,"Replacement C2 domain registered by the threat actor after takedown, used for cookie upload and trade requests",c2|exfiltration
+domain,edge-webcache.buzz,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Replacement C2 domain registered by threat actor for exfiltration,c2|exfiltration
+domain,webstatichelp.com,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered replacement C2 domain used as fallback for cookie collection,c2
+domain,whapirelay.cfd,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing dlhcgfbkaihoilahhakondhppbofkgip,c2
+domain,whbeaconloop.bond,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing mhedjnlenajlhadpohabpomicppncjjl,c2
+domain,whboltgauge.bond,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing opdgebcofolhljbpplokmaomdjeiinne,c2
+domain,whcablesync.cfd,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing opdgebcofolhljbpplokmaomdjeiinne,c2
+domain,whcachesync.bond,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing dlhcgfbkaihoilahhakondhppbofkgip,c2
+domain,whflarewatch.buzz,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing mhedjnlenajlhadpohabpomicppncjjl,c2
+domain,whsparkrelay.cfd,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing mhedjnlenajlhadpohabpomicppncjjl,c2
+domain,whstaticnode.buzz,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing dlhcgfbkaihoilahhakondhppbofkgip,c2
+domain,whturretgrid.buzz,high,2026-12-23T18:30:17.797000+00:00,2026-12-23T18:30:17.797000+00:00,1,,Attacker-registered C2 domain in the rotation for listing opdgebcofolhljbpplokmaomdjeiinne,c2
+domain,wxqzav.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T17:58:36+00:00,4,,Domain from which the attacker's injected script loads the DigiCert loader,malware
+domain,hg0-q-nuu0fy8vm5a.lol,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Listed as exploit frame host in IOC list,exploit
+domain,hhtagg.cn,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Listed as fake verification check host in IOC list,other
+domain,iyegjb.cc,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Listed as injector host in IOC list,malware
+domain,tatomallets.com,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Variant of the malvertising domain for the fake-shop scam campaign,malvertising|scam_fraud
+domain,tatosmallet.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Malvertising domain variant in the FizzCore campaign,malvertising
+domain,tato-smallets.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Malvertising domain variant in the FizzCore campaign,malvertising
+domain,tatos-mallets.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Malvertising domain variant in the FizzCore campaign,malvertising
+domain,tatosm-allets.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Malvertising domain variant in the FizzCore campaign,malvertising
+domain,tatosmallets.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Primary malvertising domain of the FizzCore campaign,malvertising|scam_fraud
+domain,msicenterservice.com,high,2026-12-15T22:40:48+00:00,2026-12-23T15:45:53+00:00,3,,Listed as one of four domains the bot uses to run commands from; attacker-controlled C2 domain.,c2|malware
+domain,git.citalab.com,high,2026-12-18T05:44:59+00:00,2026-12-23T15:43:58.914417+00:00,6,,Attacker-controlled repository host from which victims cloned malware-laden code under the CITA Lab front,malware|c2
+domain,git.citalab.net,high,2026-12-18T05:44:59+00:00,2026-12-23T15:43:58.914417+00:00,6,,Attacker-controlled repository host serving the staged malware repository to victims,malware|c2
+domain,digicert.selusogrowh.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T15:19:08.165187+00:00,3,,Attacker control server subdomain the loader connects to for the skimmer,c2
+domain,gop4y.xyz,high,2026-12-23T13:10:35+00:00,2026-12-23T13:10:35+00:00,1,,Oldest known QuickFetch server registered by the group,malware
+domain,claude-talent.com,high,2026-12-23T10:43:28+00:00,2026-12-23T10:43:28+00:00,1,,"Phishing site impersonating Anthropic recruitment portal, registered by attackers",phishing
+domain,admins.ts5025.cc,high,2026-12-23T10:29:35+00:00,2026-12-23T10:29:35+00:00,1,,Operator's own C2 panel domain recovered from attacker code,c2
+domain,cdn.donorprefect.net,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Typosquat of DonorPerfect registered Oct 28 by the attacker and used to deliver the skimmer toolkit,malware
+domain,heliumcomedy.heliumcomedy.site,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Skimmer delivery host used by the attacker against SeatEngine venue sites,malware
+domain,qjvuxi.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Exfiltration destination for shopper data from The Children's Place attack,exfiltration
+domain,rafuhu.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Described as a QuickFetch domain that the attacker's injected script loads from,malware
 domain,selusogrowh.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Attacker server domain the group moved KÜHL and Lhasa OMS targets to,c2
-domain,wxqzav.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T07:41:26.222250+00:00,1,,Attacker domain hosting the loader script injected into DigiCert's OneLink file,malware
-domain,mops.to,high,2026-12-08T06:01:16.376511+00:00,2026-12-23T07:41:25.269882+00:00,6,,Bot server domain listed among attacker-held domains; resolves to attacker servers,c2
-domain,intelij.cv,high,2026-12-15T22:40:48+00:00,2026-12-23T06:33:36+00:00,2,,One of four domains the malware bot holds for its C2 servers; attacker-controlled bot infrastructure,c2|malware
-domain,msicenterservice.com,high,2026-12-15T22:40:48+00:00,2026-12-23T06:33:36+00:00,2,,"Bot domain held by the operator and listed among C2 domains, a lookalike of MSI Center software",c2|malware
+domain,mops.to,high,2026-12-08T06:01:16.376511+00:00,2026-12-23T07:41:25.269882+00:00,6,,Listed as one of four bot server domains that moved through attacker-used IPs; attacker-controlled C2 domain.,c2
+domain,intelij.cv,high,2026-12-15T22:40:48+00:00,2026-12-23T06:33:36+00:00,2,,Listed as one of four domains the bot uses to connect to its server infrastructure; attacker-controlled C2 domain.,c2|malware
+domain,app.gps-trucking.com,high,2026-12-23T04:10:19+00:00,2026-12-23T04:10:19+00:00,1,,Attacker-created subdomain of a trojanized GPS app distribution site,fake_software|malware
 domain,test.plexmex1bcd.tech,high,2026-12-22T19:54:53.337484+00:00,2026-12-22T19:54:53.337484+00:00,1,,Subdomain of attacker C2 domain resolving to delivery server in EtherSnake campaign,c2
 domain,claude.register-eventrsvp.com,high,2026-12-22T18:40:19.229877+00:00,2026-12-22T18:40:19.229877+00:00,1,,"Final phishing page cloning Anthropic's website, on attacker lookalike domain",phishing
 domain,continue.mslogstep.app,high,2026-12-22T18:40:19.229877+00:00,2026-12-22T18:40:19.229877+00:00,1,,Operator's backend success-redirect host in the NovaTokens phishing chain,phishing|traffic_distribution
@@ -108,8 +155,6 @@ domain,breachforums.hn,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53
 domain,breachforums.st,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750+00:00,2,,Described as a domain controlled by attackers to redirect users,cybercrime_forum
 domain,raid.lol,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750+00:00,1,,Described as a domain used by attackers for illegal activities,cybercrime_forum
 domain,rf.ws,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750+00:00,1,,Described as a domain used by attackers for illegal activities,cybercrime_forum
-domain,git.citalab.com,high,2026-12-18T05:44:59+00:00,2026-12-21T22:55:45.758266+00:00,6,,Attacker-controlled repository host from which victims cloned malware-laden code under the CITA Lab front,malware|c2
-domain,git.citalab.net,high,2026-12-18T05:44:59+00:00,2026-12-21T22:55:45.758266+00:00,6,,Attacker-controlled repository host serving the staged malware repository to victims,malware|c2
 domain,093457f36dec71.app,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,"Attacker-controlled relay host listed in the malware's node list and telemetry relays, not a filename",c2
 domain,093457f36dec71.app.lhr.life,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,Attacker-created localhost.run subdomain listed in nodes.json as a campaign relay,c2
 domain,relay-sync-oxc.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,Attacker relay serving nodes.json used by the stealer,c2|malware

@@ -1,8 +1,14 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
-ipv4,188.137.246.156,high,2026-12-23T06:33:36+00:00,2026-12-23T06:33:36+00:00,1,,Bot server answering on the C2 WebSocket and task ports,c2|botnet
-ipv4,192.162.199.167,high,2026-11-29T19:33:02.831978+00:00,2026-12-23T06:33:36+00:00,4,,Bot server answering on the C2 WebSocket and task ports,c2
+ipv4,103.70.77.22,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Extractor panel infrastructure,c2
+ipv4,134.122.173.212,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Sync network indicators,c2
+ipv4,137.220.205.159,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Sync network indicators,c2
+ipv4,143.92.40.187,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,2,,Explicitly called the attacker's C2 server,c2
+ipv4,143.92.40.224,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,2,,"Second address serving the same C2 certificate and API, attacker server",c2
+ipv4,207.57.188.168,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Extractor panel infrastructure,c2
+ipv4,131.162.125.176,high,2026-12-22T00:00:00+00:00,2026-12-24T10:03:17+00:00,10,,"Exfiltration endpoint (131.162.125.176:8080/collect) that the credential stealer posts stolen data to, so it is attacker-controlled C2/exfiltration infrastructure.",exfiltration|c2
+ipv4,188.137.246.156,high,2026-12-23T06:33:36+00:00,2026-12-23T06:33:36+00:00,1,,"Bot server answering on the C2 ports 406 and 408, identified as attacker infrastructure.",c2|botnet
+ipv4,192.162.199.167,high,2026-11-29T19:33:02.831978+00:00,2026-12-23T06:33:36+00:00,4,,"Bot server answering on the C2 ports 406 and 408, identified as attacker infrastructure.",c2
 ipv4,94.154.32.198,high,2026-12-22T17:31:20+00:00,2026-12-23T05:01:31+00:00,2,,Admin panel host for Demon Cookies v3.5.9 operator infrastructure on port 8443,phishing
-ipv4,131.162.125.176,high,2026-12-22T00:00:00+00:00,2026-12-22T14:53:38+00:00,9,,"Collection server the injected pymilvus payload posts stolen credentials to, rented for the operation.",exfiltration|c2
 ipv4,136.0.57.36,high,2026-12-22T12:26:38+00:00,2026-12-22T12:26:38+00:00,1,,C2 infrastructure for MOTT ADB botnet with port 55650,c2|botnet
 ipv4,203.25.119.71,high,2026-12-22T08:50:27+00:00,2026-12-22T08:50:27+00:00,1,,Hermes node described as an exposed attacker server running the agent runtime and reconnaissance pipeline,other
 ipv4,103.145.190.189,high,2026-12-21T12:14:50.034292+00:00,2026-12-22T00:26:47.084186+00:00,1,,Captured root router directing iOS visitors to exploit chains and command server,traffic_distribution|exploit
