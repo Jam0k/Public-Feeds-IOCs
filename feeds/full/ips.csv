@@ -1,10 +1,15 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
-ipv4,103.70.77.22,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Extractor panel infrastructure,c2
-ipv4,134.122.173.212,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Sync network indicators,c2
-ipv4,137.220.205.159,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Sync network indicators,c2
-ipv4,143.92.40.187,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,2,,Explicitly called the attacker's C2 server,c2
-ipv4,143.92.40.224,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,2,,"Second address serving the same C2 certificate and API, attacker server",c2
-ipv4,207.57.188.168,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T11:31:39.234413+00:00,1,,Listed under WA Extractor panel infrastructure,c2
+ipv4,156.246.93.111,high,2026-12-24T20:42:26.274572+00:00,2026-12-24T20:42:26.274572+00:00,1,,Host serving install.ps1 that staged the XMRig miner,malware
+ipv4,103.69.197.43,high,2026-12-24T09:55:13+00:00,2026-12-24T17:04:43+00:00,2,,Attacker shell download server and log source explicitly tied to the campaign,malware|exploit
+ipv4,103.69.197.44,high,2026-12-24T09:55:13+00:00,2026-12-24T17:04:43+00:00,2,,Attacker shell download server and log source explicitly tied to the campaign,malware|exploit
+ipv4,187.52.42.25,high,2026-12-24T15:11:19.624907+00:00,2026-12-24T15:11:19.624907+00:00,1,,Skimmer WebRTC server the loader connects to on UDP 40000 for stealer delivery,c2|malware
+ipv4,204.194.50.215,high,2026-12-24T14:31:45.146470+00:00,2026-12-24T14:31:45.146470+00:00,1,,Listed as attacker-operated TURN relay server used to carry stolen data,proxy_tunnel|exfiltration
+ipv4,103.70.77.22,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T13:16:30.107811+00:00,1,,Listed under WA Extractor panel infrastructure,c2
+ipv4,134.122.173.212,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T13:16:30.107811+00:00,1,,Listed under WA Sync network indicators,c2
+ipv4,137.220.205.159,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T13:16:30.107811+00:00,1,,Listed under WA Sync network indicators,c2
+ipv4,143.92.40.187,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T13:16:30.107811+00:00,2,,Explicitly called the attacker's C2 server,c2
+ipv4,143.92.40.224,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T13:16:30.107811+00:00,2,,"Second address serving the same C2 certificate and API, attacker server",c2
+ipv4,207.57.188.168,high,2026-12-23T18:02:00.393039+00:00,2026-12-24T13:16:30.107811+00:00,1,,Listed under WA Extractor panel infrastructure,c2
 ipv4,131.162.125.176,high,2026-12-22T00:00:00+00:00,2026-12-24T10:03:17+00:00,10,,"Exfiltration endpoint (131.162.125.176:8080/collect) that the credential stealer posts stolen data to, so it is attacker-controlled C2/exfiltration infrastructure.",exfiltration|c2
 ipv4,188.137.246.156,high,2026-12-23T06:33:36+00:00,2026-12-23T06:33:36+00:00,1,,"Bot server answering on the C2 ports 406 and 408, identified as attacker infrastructure.",c2|botnet
 ipv4,192.162.199.167,high,2026-11-29T19:33:02.831978+00:00,2026-12-23T06:33:36+00:00,4,,"Bot server answering on the C2 ports 406 and 408, identified as attacker infrastructure.",c2
@@ -67,8 +72,8 @@ ipv4,91.212.166.86,high,2026-12-13T22:35:46.975563+00:00,2026-12-13T22:35:46.975
 ipv4,103.168.66.36,high,2026-12-04T12:00:49.598912+00:00,2026-12-13T18:07:40.221275+00:00,1,,Origin server for the BADNEWS C2 domain metaslate.org.,c2
 ipv4,162.216.241.163,high,2026-12-04T08:50:20+00:00,2026-12-13T18:07:40.221275+00:00,2,,Origin server for C2 domain secscience.org and conteck.org.,c2
 ipv4,167.254.242.39,high,2026-12-11T16:41:37+00:00,2026-12-12T03:41:17+00:00,2,,Listed among suspicious communication destinations as the initial payload retrieval source,malware
-ipv4,195.160.221.203,high,2026-12-11T20:32:53.875187+00:00,2026-12-11T20:32:53.875187+00:00,1,,"WebSocket fallback server of the BTMOB malware, named as BTMOB infrastructure in the report.",c2
-ipv4,2.59.133.212,high,2026-12-11T20:32:53.875187+00:00,2026-12-11T20:32:53.875187+00:00,1,,HTTP tasking C2 server hardcoded in the malware.,c2
+ipv4,195.160.221.203,high,2026-12-11T20:32:53.875187+00:00,2026-12-11T20:32:53.875187+00:00,1,,"WebSocket fallback server for BTMOB malware infrastructure, listed in ESET's BTMOB infrastructure.",c2
+ipv4,2.59.133.212,high,2026-12-11T20:32:53.875187+00:00,2026-12-11T20:32:53.875187+00:00,1,,HTTP tasking C2 server used by the malware.,c2
 ipv4,103.96.1.40,high,2026-12-11T17:18:15.412589+00:00,2026-12-11T17:18:15.412589+00:00,1,,Source IP delivering Cobalt Strike via PowerShell stager,malware
 ipv4,38.33.137.165,high,2026-12-10T04:07:18+00:00,2026-12-11T17:18:15.412589+00:00,2,,Cobalt Strike loader and beacon C2 host for the Validate cluster,c2|malware
 ipv4,38.180.206.61,high,2026-12-09T16:01:27.836566+00:00,2026-12-11T08:00:49.622178+00:00,1,,Identified as the C2 server used by the malware samples and attributed to TAG-110,c2
@@ -115,7 +120,7 @@ ipv4,192.157.198.103,high,2026-11-30T17:41:06.546938+00:00,2026-11-30T17:41:06.5
 ipv4,64.95.13.164,high,2026-11-29T16:31:58+00:00,2026-11-29T16:31:58+00:00,1,,Described as payload C2 and open directory host run by the operator,c2|exfiltration
 ipv4,154.91.0.103,high,2026-11-27T13:36:17.344726+00:00,2026-11-27T13:36:17.344726+00:00,1,,Attacker bootstrapper server address at port 27017 used for C2,c2|malware
 ipv4,85.239.60.213,high,2026-11-27T13:36:17.344726+00:00,2026-11-27T13:36:17.344726+00:00,1,,Attacker upload endpoint for stolen data at port 27017,exfiltration|c2
-ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address extracted from the NullReceiver wallet for fetching payloads,malware
+ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address decoded from the attacker's NullReceiver wallet data.,malware
 ipv4,118.45.196.225,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,Listed in the Cling C2/payload distribution URL list as an attacker-operated host serving alya binaries on port 800,malware
 ipv4,202.110.70.60,high,2026-11-26T15:05:50.662051+00:00,2026-11-26T15:05:50.662051+00:00,1,,"Hosts alya payload binaries at port 800 in the IOC table, indicating attacker-controlled distribution infrastructure",malware|botnet
 ipv4,58.211.144.243,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,"Hosts alya payload binaries at port 800 in the IOC table, indicating attacker-controlled distribution infrastructure",malware
@@ -127,8 +132,8 @@ ipv4,95.164.46.35,high,2026-11-24T17:02:16.639839+00:00,2026-11-24T17:02:16.6398
 ipv4,150.242.254.199,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Listed in the article's Indicators of Compromise as the reverse shell target used in the attack,c2
 ipv4,204.194.54.240,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Described as the hard-coded attacker C2 server used for payload staging and cradles,c2|malware
 ipv4,38.253.224.12,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Listed in the IOC section as GSocket and SSH tunnel relay used by the attackers,proxy_tunnel|c2
-ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Historic C2 server pointed to by the attacker wallet heartbeats,c2
-ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Historic C2 server pointed to by the attacker wallet heartbeat,c2
+ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Earlier C2 server pointed to by the attacker's wallet heartbeats.,c2
+ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,C2 server the attacker's wallet pointed to for one heartbeat.,c2
 ipv4,217.60.102.123,high,2026-11-23T11:35:39+00:00,2026-11-23T11:35:39+00:00,1,,Listed as LOLD C2 server in the IOC list,c2
 ipv4,91.92.243.204,high,2026-11-23T11:35:39+00:00,2026-11-23T11:35:39+00:00,1,,Listed as LOLD C2 server in the IOC list,c2
 ipv4,103.147.251.5,high,2026-11-20T14:14:50+00:00,2026-11-20T14:14:50+00:00,1,,Listed as a suspected obfuscation-network IP address associated with ARMORY CASTLE intrusion,other
