@@ -1,7 +1,7 @@
 {
   "feed": "threatcluster-public-iocs",
   "version": 1,
-  "generated_at": "2026-12-25T13:41:52Z",
+  "generated_at": "2026-12-26T12:58:03Z",
   "filters": {
     "confidence": "high",
     "window_days": 30,
@@ -14,6 +14,30 @@
   "count": 793,
   "notice": "Free 30-day blocklist: indicator values only. The reason, sources, campaign and malware tags and categories behind each indicator are on Starter, with 90 days of history: https://threatcluster.io/pricing",
   "iocs": [
+    {
+      "type": "domain",
+      "value": "clarityws.org"
+    },
+    {
+      "type": "domain",
+      "value": "git.citalab.com"
+    },
+    {
+      "type": "domain",
+      "value": "git.citalab.net"
+    },
+    {
+      "type": "domain",
+      "value": "pytorch-models-cdn.com"
+    },
+    {
+      "type": "ipv4",
+      "value": "43.250.54.165"
+    },
+    {
+      "type": "ipv4",
+      "value": "43.250.54.169"
+    },
     {
       "type": "domain",
       "value": "lowes.bigbullmarketing.com"
@@ -288,14 +312,6 @@
     },
     {
       "type": "domain",
-      "value": "git.citalab.com"
-    },
-    {
-      "type": "domain",
-      "value": "git.citalab.net"
-    },
-    {
-      "type": "domain",
       "value": "digicert.selusogrowh.com"
     },
     {
@@ -413,10 +429,6 @@
     {
       "type": "domain",
       "value": "heaucts.click"
-    },
-    {
-      "type": "domain",
-      "value": "rust-axum-kit.surge.sh"
     },
     {
       "type": "domain",
@@ -3080,6 +3092,10 @@
     },
     {
       "type": "domain",
+      "value": "huntrole.org"
+    },
+    {
+      "type": "domain",
       "value": "accurasofthire.com"
     },
     {
@@ -3169,22 +3185,6 @@
     {
       "type": "domain",
       "value": "wallpaper-engine.pro"
-    },
-    {
-      "type": "ipv4",
-      "value": "209.99.188.119"
-    },
-    {
-      "type": "domain",
-      "value": "keef.cc"
-    },
-    {
-      "type": "ipv4",
-      "value": "156.234.43.98"
-    },
-    {
-      "type": "domain",
-      "value": "cloaderx.sytes.net"
     }
   ],
   "license": "Free to use in your own environment and in non-commercial community defense, with attribution to ThreatCluster (https://threatcluster.io). Redistributing it in a commercial product or service requires a license: https://threatcluster.io/terms",
