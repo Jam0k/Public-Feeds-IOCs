@@ -237,17 +237,17 @@ the indicator and we'll review and remove it.
 ## Current feed
 
 <!--STATS-->
-_Last updated: 2026-12-27 13:11 UTC_
+_Last updated: 2026-12-28 16:32 UTC_
 
-**765 network indicators** · **552 hashes** · **5 wallets** · 30-day window
+**805 network indicators** · **607 hashes** · **6 wallets** · 30-day window
 
 | Type | Last 30 days | All time |
 |---|---|---|
-| domain | 654 | 3127 |
-| sha256 | 403 | 3047 |
+| domain | 679 | 3148 |
+| sha256 | 458 | 3091 |
 | md5 | 107 | 1673 |
-| ipv4 | 111 | 856 |
-| eth | 2 | 720 |
+| ipv4 | 126 | 871 |
+| eth | 3 | 720 |
 | sha1 | 42 | 540 |
 | btc | 0 | 53 |
 | xmr | 3 | 8 |
