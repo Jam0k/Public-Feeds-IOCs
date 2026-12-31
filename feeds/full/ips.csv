@@ -1,19 +1,34 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
-ipv4,196.251.107.17,high,2026-12-30T11:42:48+00:00,2026-12-30T11:53:18.540852+00:00,2,,"Described as the C2 host serving the loader, agent API and operator panel for RPG Stealer.",c2|malware
+ipv4,178.16.54.109,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as a C2 panel,c2
+ipv4,178.16.55.234,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as a C2 panel,c2
+ipv4,185.11.61.149,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as a C2 panel,c2
+ipv4,2.56.179.16,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as a C2 panel,c2
+ipv4,188.137.178.48,high,2026-12-31T05:06:19+00:00,2026-12-31T07:29:35+00:00,3,,NetSupport RAT gateway the iron.exe client registers with,c2|malware
+ipv4,196.251.107.17,high,2026-12-30T11:42:48+00:00,2026-12-31T04:18:18.303637+00:00,5,,C2 server and operator panel host for RPG Stealer,c2|malware
+ipv4,164.52.193.95,high,2026-12-31T03:18:21.952514+00:00,2026-12-31T03:18:21.952514+00:00,1,,Source of the PaperCut exploit and host serving the crew's payloads and web server log,exploit|malware
+ipv4,38.17.125.28,high,2026-12-31T03:18:21.952514+00:00,2026-12-31T03:18:21.952514+00:00,1,,Described as a fallback host of the Monero mining crew,c2|cryptomining
+ipv4,43.240.29.28,high,2026-12-28T16:10:45+00:00,2026-12-30T22:53:19.449814+00:00,2,,"Cluster host running CyberStrikeAI, PentAGI and linked by shared SSH keys and certificate to the operator.",c2
+ipv4,43.240.29.33,high,2026-12-28T16:10:45+00:00,2026-12-30T22:53:19.449814+00:00,2,,Cluster host tied to the operator via identical 8090 application and passive DNS overlap.,scanner
+ipv4,185.207.15.86,high,2026-12-30T21:16:25+00:00,2026-12-30T21:19:31.469688+00:00,2,,Panel was visible on this IP; attacker-operated CorvusMiner panel host,cryptomining|malware
+ipv4,156.9.183.62,high,2026-12-30T20:46:20+00:00,2026-12-30T20:49:41.597716+00:00,2,,"Hermes panel server with login page and malware contacting port 8700 on it, identified as attacker C2 infrastructure",c2
+ipv4,199.204.143.4,high,2026-12-30T20:46:20+00:00,2026-12-30T20:49:41.597716+00:00,2,,"Listed among servers running the same Hermes panel login page, attacker-operated",c2
+ipv4,23.94.252.171,high,2026-12-30T20:46:20+00:00,2026-12-30T20:49:41.597716+00:00,2,,"Listed among servers running the same Hermes panel login page, attacker-operated",c2
+ipv4,87.58.197.172,high,2026-12-30T20:46:20+00:00,2026-12-30T20:49:41.597716+00:00,2,,"Listed among servers running the same Hermes panel login page, attacker-operated",c2
+ipv4,87.58.197.94,high,2026-12-30T20:46:20+00:00,2026-12-30T20:49:41.597716+00:00,2,,"Listed among servers running the same Hermes panel login page, attacker-operated",c2
+ipv4,96.62.218.124,high,2026-12-30T20:46:20+00:00,2026-12-30T20:49:41.597716+00:00,2,,"Listed among servers running the same Hermes panel login page, attacker-operated",c2
+ipv4,45.143.130.195,high,2026-12-30T15:38:33.642477+00:00,2026-12-30T15:38:33.642477+00:00,1,,Attacker host used in exploit payloads and as the C2 listener for CVE-2026-88771 injection,exploit|c2
 ipv4,38.97.60.137,high,2026-12-30T03:46:27+00:00,2026-12-30T03:50:39.309065+00:00,2,,Described as the live C2 login panel address on port 5000 that malware sends data to.,c2
 ipv4,151.247.210.210,high,2026-12-28T09:49:21.916326+00:00,2026-12-29T17:06:36.244395+00:00,1,,Listed as C2 address in NukeRAT samples and a NukeRAT server,c2
 ipv4,172.81.132.29,high,2026-12-28T09:49:21.916326+00:00,2026-12-29T17:06:36.244395+00:00,1,,Operator build connects to this address on port 9090 as C2,c2
 ipv4,45.14.227.58,high,2026-10-30T12:00:43.950153+00:00,2026-12-29T12:17:49.219051+00:00,1,,Associated with DAFOM malware,malware
-ipv4,77.90.185.117,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Server address shared with infrwin.ink serving attacker payloads,malware|c2
-ipv4,94.183.203.50,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Address of file-installer.cc hosting the attacker payload,exploit
+ipv4,77.90.185.117,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Address hosting infrwin.ink and securitycenter.ink attacker infrastructure,malware|c2
+ipv4,94.183.203.50,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Hosting address of file-installer.cc and eu-srv01.xyz command server,exploit
 ipv4,103.246.145.201,high,2026-12-29T03:41:18+00:00,2026-12-29T03:41:18+00:00,1,,Hosts Atom Stealer panel on port 8089 serving malware /api/gate path,malware|c2
 ipv4,212.43.147.164,high,2026-12-29T03:41:18+00:00,2026-12-29T03:41:18+00:00,1,,Command-and-control login page for Atom Stealer on port 8089,c2
 ipv4,77.91.100.138,high,2026-12-28T23:56:18+00:00,2026-12-29T00:03:56.492237+00:00,2,,"C2 server for QtrStealer on port 8443, connected to by the stealer.",c2|malware
 ipv4,77.91.100.56,high,2026-12-28T23:56:18+00:00,2026-12-29T00:03:56.492237+00:00,2,,Live command-and-control panel login page for QtrStealer.,c2
 ipv4,143.203.216.236,high,2026-12-28T20:26:22+00:00,2026-12-28T20:32:49.999724+00:00,2,,"Explicitly described as the C2 login page server for Red Console, linked to SteamRAT, XWorm and VenomRAT samples",c2
 ipv4,39.43.191.75,high,2026-12-28T16:27:40+00:00,2026-12-28T16:27:40+00:00,1,,Sent CVE-2026-42271 exploit request and callback spraying,scanner
-ipv4,43.240.29.28,high,2026-12-28T16:10:45+00:00,2026-12-28T16:19:02.613819+00:00,2,,"Cluster host running CyberStrikeAI, PentAGI and linked by shared SSH keys and certificate to the operator.",c2
-ipv4,43.240.29.33,high,2026-12-28T16:10:45+00:00,2026-12-28T16:19:02.613819+00:00,2,,Cluster host tied to the operator via identical 8090 application and passive DNS overlap.,scanner
 ipv4,166.1.228.121,high,2026-12-28T16:16:17+00:00,2026-12-28T16:18:59.413210+00:00,2,,"Hosts the C2 login page and PowerShell loader service operated by the attacker, per the article.",c2|malware
 ipv4,145.79.140.47,high,2026-12-28T15:00:14+00:00,2026-12-28T15:44:15+00:00,2,,Digger C2 traffic endpoint for CL-CRI-1313,c2|exfiltration
 ipv4,58.187.49.229,high,2026-12-28T15:00:14+00:00,2026-12-28T15:44:15+00:00,2,,Attacker's interactive AnyDesk session source IP,spyware
@@ -156,7 +171,7 @@ ipv4,192.157.198.103,high,2026-11-30T17:41:06.546938+00:00,2026-11-30T17:41:06.5
 ipv4,64.95.13.164,high,2026-11-29T16:31:58+00:00,2026-11-29T16:31:58+00:00,1,,Described as payload C2 and open directory host run by the operator,c2|exfiltration
 ipv4,154.91.0.103,high,2026-11-27T13:36:17.344726+00:00,2026-11-27T13:36:17.344726+00:00,1,,Attacker bootstrapper server address at port 27017 used for C2,c2|malware
 ipv4,85.239.60.213,high,2026-11-27T13:36:17.344726+00:00,2026-11-27T13:36:17.344726+00:00,1,,Attacker upload endpoint for stolen data at port 27017,exfiltration|c2
-ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address extracted from the NullReceiver wallet and used to fetch payloads.,malware
+ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address decoded from the NullReceiver wallet in the first-stage chain,malware
 ipv4,118.45.196.225,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,Listed in the Cling C2/payload distribution URL list as an attacker-operated host serving alya binaries on port 800,malware
 ipv4,202.110.70.60,high,2026-11-26T15:05:50.662051+00:00,2026-11-26T15:05:50.662051+00:00,1,,"Hosts alya payload binaries at port 800 in the IOC table, indicating attacker-controlled distribution infrastructure",malware|botnet
 ipv4,58.211.144.243,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,"Hosts alya payload binaries at port 800 in the IOC table, indicating attacker-controlled distribution infrastructure",malware
@@ -168,8 +183,8 @@ ipv4,95.164.46.35,high,2026-11-24T17:02:16.639839+00:00,2026-11-24T17:02:16.6398
 ipv4,150.242.254.199,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Listed in the article's Indicators of Compromise as the reverse shell target used in the attack,c2
 ipv4,204.194.54.240,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Described as the hard-coded attacker C2 server used for payload staging and cradles,c2|malware
 ipv4,38.253.224.12,high,2026-11-24T15:08:21+00:00,2026-11-24T15:08:21+00:00,1,,Listed in the IOC section as GSocket and SSH tunnel relay used by the attackers,proxy_tunnel|c2
-ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Historical C2 server listed in the wallet's heartbeat timeline.,c2
-ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Historical C2 server listed in the wallet's heartbeat timeline.,c2
+ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Earlier C2 server in the wallet heartbeat history,c2
+ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,C2 server the wallet pointed to for one heartbeat in the timeline,c2
 ipv4,217.60.102.123,high,2026-11-23T11:35:39+00:00,2026-11-23T11:35:39+00:00,1,,Listed as LOLD C2 server in the IOC list,c2
 ipv4,91.92.243.204,high,2026-11-23T11:35:39+00:00,2026-11-23T11:35:39+00:00,1,,Listed as LOLD C2 server in the IOC list,c2
 ipv4,103.147.251.5,high,2026-11-20T14:14:50+00:00,2026-11-20T14:14:50+00:00,1,,Listed as a suspected obfuscation-network IP address associated with ARMORY CASTLE intrusion,other
@@ -283,10 +298,6 @@ ipv4,193.57.9.17,high,2026-11-09T18:31:57.060802+00:00,2026-11-09T18:31:57.06080
 ipv4,91.108.240.156,high,2026-11-09T18:31:57.060802+00:00,2026-11-09T18:31:57.060802+00:00,1,,IP address used as a hub in the attack infrastructure,c2
 ipv4,82.26.72.21,high,2026-11-09T18:18:15+00:00,2026-11-09T18:18:15+00:00,1,,Identified as an attacker IP hitting specific URLs,scanner
 ipv4,113.23.212.15,high,2026-11-09T17:02:47.578875+00:00,2026-11-09T17:02:47.578875+00:00,1,,Listed as a tool download server used by the attacker,malware
-ipv4,178.16.54.109,high,2026-11-09T16:30:59.657125+00:00,2026-11-09T16:30:59.657125+00:00,1,,Listed as a C2 panel,c2
-ipv4,178.16.55.234,high,2026-11-09T16:30:59.657125+00:00,2026-11-09T16:30:59.657125+00:00,1,,Listed as a C2 panel,c2
-ipv4,185.11.61.149,high,2026-11-09T16:30:59.657125+00:00,2026-11-09T16:30:59.657125+00:00,1,,Listed as a C2 panel,c2
-ipv4,2.56.179.16,high,2026-11-09T16:30:59.657125+00:00,2026-11-09T16:30:59.657125+00:00,1,,Listed as a C2 panel,c2
 ipv4,37.16.75.128,high,2026-11-09T14:24:06+00:00,2026-11-09T14:24:06+00:00,1,,IP address involved in exploitation attempt,exploit|scanner
 ipv4,136.0.141.71,high,2026-11-05T17:00:49.402066+00:00,2026-11-09T13:28:25+00:00,2,,IP address used to host and distribute a backdoor,malware|c2
 ipv4,38.207.176.218,high,2026-11-09T06:02:06+00:00,2026-11-09T06:02:06+00:00,1,,IP address associated with exposed Mythic C2 interface,c2

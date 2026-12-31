@@ -1,4 +1,25 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
+domain,cs2.ribkanemo.site,high,2026-12-31T10:11:20+00:00,2026-12-31T10:17:22.082001+00:00,2,,Hosts the forced-extension install source and C2 panel tied to the malware campaign; attacker-registered lookalike-style domain.,malware|c2
+domain,indianopilasemi.site,high,2026-12-31T10:11:20+00:00,2026-12-31T10:17:22.082001+00:00,2,,Live C2 login page (HVNC panel) on port 443 linked to 16 malware files.,c2
+domain,chrocustomreversal.com,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as related to a malicious extension,malware
+domain,chrocustumapp.com,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as related to a malicious extension,malware
+domain,coretest.digital,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as a C2 panel,c2
+domain,ipv4.cgroupset.cfd,high,2026-12-31T05:06:19+00:00,2026-12-31T07:29:35+00:00,3,,Stealer C2 endpoint for Amatera exfiltration,c2
+domain,system-utility.blackpearlevents.com.ng,high,2026-12-31T07:15:49.398269+00:00,2026-12-31T07:15:49.398269+00:00,1,,Hosts the walletstealer payload the loader downloads; attacker-controlled malware delivery domain,malware
+domain,fortuneprimeglobalirts.com,high,2026-06-12T22:15:35.468182+00:00,2026-12-31T06:07:22.350934+00:00,1,,Domain associated with fraudulent investment platform,scam_fraud
+domain,2d55c3b100434bef9895c75f56c01582.satalink.click,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,"Task URL host serving the Amatera stealer payload via ClearFake, attacker-created subdomain",malware|c2
+domain,johnb.semsdraw.lat,high,2026-12-31T05:06:19+00:00,2026-12-31T05:21:18.300476+00:00,2,,Loader server delivering obfuscated PowerShell tasks and NetSupport payload,malware|c2
+domain,swiftnodehm.top,high,2026-12-31T05:06:19+00:00,2026-12-31T05:21:18.300476+00:00,2,,Hosts the Needle package.crx payload pulled by the NeedleInstaller,malware
+domain,princesscruises-booking.com,high,2026-12-30T16:31:42+00:00,2026-12-30T16:31:42+00:00,1,,Lookalike phishing site impersonating the cruise line that steals credit card data,phishing
+domain,boy-excess7jno.org,high,2026-12-30T15:57:22.952137+00:00,2026-12-30T15:57:22.952137+00:00,1,,Listed in the article's indicator list as a P7 stealer domain; attacker-operated server presumed from the IOC table,malware
+domain,kq7bstractfluid.info,high,2026-12-30T15:57:22.952137+00:00,2026-12-30T15:57:22.952137+00:00,1,,Listed as a sample domain indicator for the P7 campaign in the IOC section,malware
+domain,dondermicapp.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Newly introduced C2 domain used by the threat actor's RAT and TrafficRedirector modules to receive commands and exfiltrate responses.,c2
+domain,neversoftmain.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain in the malicious Python loader that the malware checks in with.,c2
+domain,rootfarmapp.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain in the malicious Python loader that the malware randomly selects for check-ins.,c2
+domain,tripinupdate.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain in the malicious Python loader that the malware randomly selects for check-ins.,c2
+domain,sigmauperdonesoft.com,high,2026-12-30T15:36:18.848811+00:00,2026-12-30T15:36:18.848811+00:00,1,,Registered by the attacker and pointed at 172.233.158.8 for the EtherSnake campaign; article says every host was attacker-created,c2
+domain,vupdates.org,high,2026-12-30T14:31:31+00:00,2026-12-30T14:32:35.931569+00:00,2,,"C2 panel and malware server registered July 2026, serving the loaders and receiving stolen credentials",c2|malware
+domain,kiingxross.com,high,2026-12-06T14:58:31+00:00,2026-12-30T13:16:50.556849+00:00,3,,Hosts the first-stage script loaded by the malicious notice and is the attacker's server; described as attacker-controlled.,malware|c2
 domain,estoque.lojalumaia.store,high,2026-12-30T10:54:23+00:00,2026-12-30T11:20:34.527951+00:00,2,,Explicitly identified as the C2 server the malicious extension communicates with.,c2
 domain,cdn.gotoiphone.com,high,2026-10-09T00:04:17.966518+00:00,2026-12-30T10:09:31.204982+00:00,1,,Used for C2 communication with the implant,c2
 domain,js.gotoiphone.com,high,2026-10-09T00:04:17.966518+00:00,2026-12-30T10:09:31.204982+00:00,1,,Used for C2 communication with the implant,c2
@@ -17,11 +38,11 @@ domain,ferrofazestruturas.com.br,high,2026-12-29T22:11:19+00:00,2026-12-29T22:11
 domain,ilord.com.br,high,2026-12-29T22:11:19+00:00,2026-12-29T22:11:19+00:00,1,,Phishing CTA domain for NDA lure in Demon Cookies campaign,phishing
 domain,iselcru.com,high,2026-12-29T22:11:19+00:00,2026-12-29T22:11:19+00:00,1,,Phishing CTA domain in Demon Cookies campaign,phishing
 domain,retticom-ca.com,high,2026-12-29T22:11:19+00:00,2026-12-29T22:11:19+00:00,1,,"Relays live Microsoft sign-in in a phishing kit campaign, attacker-controlled",phishing
-domain,chlmbt.cc,high,2026-12-29T15:04:24+00:00,2026-12-29T19:35:43+00:00,2,,"Upload/exfiltration server hard-coded in an iPhone stealer build, attacker-controlled C2 endpoint",exfiltration|malware
-domain,feidud.cc,high,2026-12-29T15:04:24+00:00,2026-12-29T19:35:43+00:00,2,,"Upload server hard-coded in stealer builds, used to receive victim data",exfiltration|malware
+domain,chlmbt.cc,high,2026-12-29T15:04:24+00:00,2026-12-29T19:35:43+00:00,2,,Named as one of the P7 stealer's upload servers written into the malware code,exfiltration|malware
+domain,feidud.cc,high,2026-12-29T15:04:24+00:00,2026-12-29T19:35:43+00:00,2,,Named as one of the P7 stealer's upload servers written into the malware code,exfiltration|malware
 domain,c2.wesszaoopepekudo.tech,high,2026-12-28T09:49:21.916326+00:00,2026-12-29T17:06:36.244395+00:00,1,,"C2 server domain used by wess builds, attacker-controlled",c2
-domain,flnlwx.cc,high,2026-12-29T15:04:24+00:00,2026-12-29T15:04:24+00:00,1,,Upload server written into stealer code as the data destination,exfiltration|malware
-domain,hudiea.cc,high,2026-12-29T15:04:24+00:00,2026-12-29T15:04:24+00:00,1,,Upload server written into stealer code as the data destination,exfiltration|malware
+domain,flnlwx.cc,high,2026-12-29T15:04:24+00:00,2026-12-29T15:04:24+00:00,1,,Named as one of the P7 stealer's upload servers written into the malware code,exfiltration|malware
+domain,hudiea.cc,high,2026-12-29T15:04:24+00:00,2026-12-29T15:04:24+00:00,1,,Named as one of the P7 stealer's upload servers written into the malware code,exfiltration|malware
 domain,stealer.xyz,high,2026-12-29T14:46:19+00:00,2026-12-29T14:49:26.895079+00:00,2,,Hosts the Tarantula Stealer C2 panel that 11 loaders contacted on port 443 in sandbox runs,c2|malware
 domain,trafficdivision.co.ke,high,2026-12-29T12:20:11+00:00,2026-12-29T12:20:11+00:00,1,,"Fraudulent lookalike domain hosting a fake Judiciary traffic-fine payment page, impersonating the institution to harvest banking details",phishing
 domain,aideck.net,high,2026-10-30T12:00:43.950153+00:00,2026-12-29T12:17:49.219051+00:00,1,,Used as a C2 server for Manuscrypt malware,c2|malware
@@ -50,10 +71,10 @@ domain,setativve.com,high,2026-12-29T06:59:47.511669+00:00,2026-12-29T06:59:47.5
 domain,spencersonline.online,high,2026-12-29T06:59:47.511669+00:00,2026-12-29T06:59:47.511669+00:00,1,,Attacker-registered lookalike domain in CompatSkim network,phishing
 domain,suaelexy.com,high,2026-12-29T06:59:47.511669+00:00,2026-12-29T06:59:47.511669+00:00,1,,"MasB exfiltration domain registered by operator, suspended by Hostinger",exfiltration
 domain,tawoauth.com,high,2026-12-29T06:59:47.511669+00:00,2026-12-29T06:59:47.511669+00:00,1,,Sibling controller domain in clarityws C2 cluster,c2
-domain,eu-srv01.xyz,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Command server for the cmmd.exe remote-control bot,c2
-domain,infrwin.ink,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Second-stage server issuing tickets and payloads to victims,c2
-domain,memepool.store,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,"Exfiltration server for the memepool crew, registered 19 Dec 2026",exfiltration
-domain,securitycenter.ink,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,"Command domain for the second crew's skill scripts, registered 22 Dec 2026",c2|malware
+domain,eu-srv01.xyz,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Command server of the cmmd.exe remote-control bot,c2
+domain,infrwin.ink,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,"Attacker domain serving setup-win.ps1 and encrypted payloads, registered by the crew",c2
+domain,memepool.store,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,"Exfiltration server for the memepool crew's skills, registered 19 Dec 2026",exfiltration
+domain,securitycenter.ink,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Attacker domain registered 22 Dec 2026 serving skill.ps1 and setup-win.ps1,c2|malware
 domain,valorantoverlay.pro,high,2026-12-28T23:56:18+00:00,2026-12-29T00:03:56.492237+00:00,2,,"Registered June 2026, points to the same panel server as the stealer and serves the same login page; attacker-controlled lookalike.",phishing|c2
 domain,3-shared-ai.theworkpc.com,high,2026-12-28T15:00:14+00:00,2026-12-28T15:44:15+00:00,2,,Digger C2 server hosting payloads and C2 endpoint for CL-CRI-1313,c2|malware|cryptomining
 domain,enter.open-fast-ports.com,high,2026-12-28T15:00:14+00:00,2026-12-28T15:00:14+00:00,1,,"Fallback URL hosting Digger on the ScreenConnect web server, attacker-controlled",malware|c2
@@ -165,17 +186,17 @@ domain,test.plexmex1bcd.tech,high,2026-12-22T19:54:53.337484+00:00,2026-12-22T19
 domain,claude.register-eventrsvp.com,high,2026-12-22T18:40:19.229877+00:00,2026-12-22T18:40:19.229877+00:00,1,,"Final phishing page cloning Anthropic's website, on attacker lookalike domain",phishing
 domain,continue.mslogstep.app,high,2026-12-22T18:40:19.229877+00:00,2026-12-22T18:40:19.229877+00:00,1,,Operator's backend success-redirect host in the NovaTokens phishing chain,phishing|traffic_distribution
 domain,continue-to-event.claudewebinnar.com,high,2026-11-05T22:08:38.317646+00:00,2026-12-22T18:40:19.229877+00:00,2,,"Phishing page impersonating Google Workspace login in AiTM style, attacker lookalike domain",phishing
-domain,security-owasp-kit.surge.sh,high,2026-12-22T17:38:24+00:00,2026-12-22T17:38:24+00:00,1,,Attacker-created surge.sh site hosting fake skills and malware,malware|fake_software
+domain,security-owasp-kit.surge.sh,high,2026-12-22T17:38:24+00:00,2026-12-22T17:38:24+00:00,1,,Attacker-created surge.sh site hosting fake skills and relay list,malware|fake_software
 domain,land.k8n8.shop,high,2026-12-22T12:16:06+00:00,2026-12-22T12:16:06+00:00,1,,Hosts lp-router2.js exploit loader routing iPhones to exploit chains; attacker-run kit host,exploit|traffic_distribution
 domain,solidgatedomain.com,high,2026-12-22T12:16:06+00:00,2026-12-22T12:16:06+00:00,1,,Hosts rce_loader.js exploit loader used in the campaign,exploit
 domain,9i6pokerdepot.com,high,2026-09-08T13:01:18.371466+00:00,2026-12-22T10:52:41.600362+00:00,1,,Used as a sending domain in a phishing campaign,phishing
-domain,chalx.live,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,C2 endpoint (chalx.live:5902) published in an on-chain C2 rotation log controlled by the campaign operator,c2
-domain,claude-agent-kit.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker-created surge.sh relay/payload host serving the malicious skill chain,malware|abused_service
-domain,fforket.shop,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,C2 rotation entry recorded in the on-chain contract used by the campaign,c2
-domain,heaucts.click,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Current C2 address recorded in the on-chain rotation log,c2
-domain,rust-axum-kit.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker surge.sh host serving campaign skill payloads,malware|abused_service
-domain,sdk.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker-created surge.sh host (-sdk.surge.sh) serving an older stealer build,malware|abused_service
-domain,vercel-react-kit.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-22T10:00:00+00:00,2,,Attacker-created surge.sh site and relay host for the malware wave,malware
+domain,chalx.live,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Listed as a C2 endpoint (chalx.live:5902) rotated through an on-chain contract by the operator,c2
+domain,claude-agent-kit.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker-created surge.sh relay/payload host serving the campaign's malware,malware|abused_service
+domain,fforket.shop,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Listed as a C2 rotation endpoint (fforket.shop:2958) recorded from the operator's contract,c2
+domain,heaucts.click,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Current C2 endpoint (heaucts.click:4529) from the operator's contract rotation log,c2
+domain,rust-axum-kit.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker-created surge.sh host carrying campaign skills and relay payload,malware|abused_service
+domain,sdk.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker surge.sh host (-sdk.surge.sh) serving the loader and stealer build,malware|abused_service
+domain,vercel-react-kit.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-22T10:00:00+00:00,2,,Attacker surge.sh host serving the malware relay and payload,malware
 domain,my.lastpass.co.com,high,2026-12-21T11:16:59+00:00,2026-12-22T07:55:00+00:00,3,,Per-victim phishing landing path host on attacker-controlled lookalike domain serving a login clone,phishing
 domain,redir212.at,high,2026-12-22T07:55:00+00:00,2026-12-22T07:55:00+00:00,1,,"Disposable redirector registered weeks before analysis, used as CNAME target for lure subdomains",traffic_distribution
 domain,bigbullmarketing.com,high,2026-12-21T18:20:15.707864+00:00,2026-12-22T05:49:57.283365+00:00,1,,"Article states it is a live attacker server the payload connects to and shared with earlier loaders, indicating the same operator",c2|malware
@@ -261,7 +282,7 @@ domain,raid.lol,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750
 domain,rf.ws,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750+00:00,1,,Described as a domain used by attackers for illegal activities,cybercrime_forum
 domain,093457f36dec71.app,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,"Attacker-controlled relay host listed in the malware's node list and telemetry relays, not a filename",c2
 domain,093457f36dec71.app.lhr.life,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,Attacker-created localhost.run subdomain listed in nodes.json as a campaign relay,c2
-domain,relay-sync-oxc.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,Relay and payload host serving the loader and stealer,c2|malware
+domain,relay-sync-oxc.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,Attacker-created surge.sh relay and loader host serving the newest stealer,c2|malware
 domain,igszb.icu,high,2026-12-21T09:07:35+00:00,2026-12-21T09:07:35+00:00,1,,Earlier host used to deliver the loader line to compromised sites,malware
 domain,lubodomdlya.com,high,2026-12-21T09:07:35+00:00,2026-12-21T09:07:35+00:00,1,,Attacker-registered domain serving the iPhone exploit kit front-end script to compromised sites,exploit
 domain,cdn.cloudshare.sbs,high,2026-12-13T07:18:46.373739+00:00,2026-12-20T17:48:09.563351+00:00,1,,Attacker domain hosting HEADACHE shellcode and SLIVER C2 path,c2|malware
@@ -482,7 +503,7 @@ domain,gta.aktionstage.online,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T1
 domain,subwayhalloweenn.site,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Money-game lure domain on attacker server 147.93.191.12 used to collect deposits without withdrawals,scam_fraud
 domain,subwnatalino.site,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Christmas re-skin lure domain on the same attacker-operated server,scam_fraud
 domain,survey-lowes.online,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Fake Lowe's survey phishing domain on attacker server 89.124.89.104,phishing|scam_fraud
-domain,vault88x.secure-efficient2.su,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Attacker-controlled host serving the obfuscated payload image in the malware delivery chain,malware
+domain,vault88x.secure-efficient2.su,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Attacker-controlled host serving the obfuscated PowerShell and JPEG-embedded payload in the delivery chain,malware
 domain,cloudredirect.online,high,2026-12-15T14:04:23+00:00,2026-12-15T14:04:23+00:00,1,,"Listed in IOC section as ClickFix delivery panel and exfiltration endpoint, attacker-controlled C2/delivery host.",exfiltration|malware
 domain,forest-pet.com,high,2026-12-15T14:04:23+00:00,2026-12-15T14:04:23+00:00,1,,"Used as C2 server for the Python implant (client.py --server), attacker-operated.",c2
 domain,c05.45-39-198-18.sslip.io,high,2026-12-11T00:42:18+00:00,2026-12-15T12:07:37.127063+00:00,2,,Attacker-created sslip.io subdomain used as c05 operator's install/C2 host,malware|cryptomining
@@ -701,7 +722,6 @@ domain,gtavibuy.store,high,2026-12-07T15:00:10+00:00,2026-12-07T15:00:10+00:00,1
 domain,gtavileaks-dp6o5swwelcs.edgeone.dev,high,2026-12-07T15:00:10+00:00,2026-12-07T15:00:10+00:00,1,,Attacker phishing kit deployment on EdgeOne,phishing
 domain,gtavileaks-dpqjihyaqxwh.edgeone.dev,high,2026-12-07T15:00:10+00:00,2026-12-07T15:00:10+00:00,1,,Attacker phishing kit deployment on EdgeOne,phishing
 domain,playgtaonpc.com,high,2026-12-07T15:00:10+00:00,2026-12-07T15:00:10+00:00,1,,Fake GTA VI installer site delivering malware,malware|fake_software
-domain,kiingxross.com,high,2026-12-06T14:58:31+00:00,2026-12-07T06:31:48+00:00,2,,Named as loader URL and C2 endpoint host serving the malicious payload and fake plugin,malware|c2
 domain,aimitlab.tech,high,2026-12-06T12:00:00+00:00,2026-12-06T12:00:00+00:00,1,,Registered by the operator to host the fake MIT AI API that delivers StealC,malware
 domain,adsanalypro.com,high,2026-12-05T19:36:51.489986+00:00,2026-12-05T19:36:51.489986+00:00,1,,Registered backdoor server name in the operator's six-domain malware infrastructure,c2|malware
 domain,up.adsanalypro.com,high,2026-12-05T19:36:51.489986+00:00,2026-12-05T19:36:51.489986+00:00,1,,Router botnet second-stage C2 server name decrypted from malware,c2|botnet
@@ -786,9 +806,9 @@ domain,clubown.com,high,2026-11-27T07:11:58+00:00,2026-11-27T07:11:58+00:00,1,,L
 domain,cgfcbftdsf-microsoft-auth-portal.static.hf.space,high,2026-11-26T10:36:03.851361+00:00,2026-11-27T05:01:00.461937+00:00,1,,Attacker-created Space serving a fake Microsoft login page that exfiltrates credentials to Telegram,phishing
 domain,accenture.international-interviews.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-impersonating phishing subdomain hosting fake Accenture site,phishing
 domain,nvidia.feedback-study.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-specific lookalike subdomain hosting a phishing page impersonating Nvidia,phishing
-domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious VS Code extension contacts to receive tasks, operated by the campaign.",c2
-domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered sender and lure domain used in the fake recruitment campaign.,phishing
-domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the campaign operators to lure targets into running malware-laced projects.,malware
+domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious assessment extension contacts to receive tasks and scripts, operated by attackers",c2
+domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,"Lookalike sender domain registered seven days before the phishing email, used for the recruitment lure",phishing
+domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the attackers for the fraudulent recruitment lure,malware
 domain,beta666888.cc,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,"Server address the buyer configures in the builder-generated RAT payloads, operating as the C2 backend for the seller's toolkit",c2
 domain,esou.bond,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,Seller's domain hosting 102 numbered subdomain download-page templates used to spread the RAT to victims,malware|fake_software
 domain,ftp.rivardxteriaspte.co.uk,high,2026-11-26T14:38:30.811044+00:00,2026-11-26T14:38:30.811044+00:00,1,,Article states this is a C2 server run by the malicious actor for FTP exfiltration communications,c2
@@ -1149,9 +1169,6 @@ domain,tradingprice.net,high,2026-11-10T03:03:07.874391+00:00,2026-11-10T03:03:0
 domain,api.frameworkmetrics.xyz,high,2026-11-09T01:18:18+00:00,2026-11-09T18:31:57.060802+00:00,4,,Domain used to fetch malicious JavaScript as part of the attack,supply_chain|malware
 domain,frameworkmetrics.xyz,high,2026-11-09T10:45:24+00:00,2026-11-09T18:31:57.060802+00:00,2,,Domain used to fetch malicious JavaScript as part of the attack,malware
 domain,api.tablacysexplorer.com,high,2026-11-09T17:02:47.578875+00:00,2026-11-09T17:02:47.578875+00:00,1,,Identified as the beacon domain for C2 communication,c2
-domain,chrocustomreversal.com,high,2026-11-09T16:30:59.657125+00:00,2026-11-09T16:30:59.657125+00:00,1,,Listed as related to a malicious extension,malware
-domain,chrocustumapp.com,high,2026-11-09T16:30:59.657125+00:00,2026-11-09T16:30:59.657125+00:00,1,,Listed as related to a malicious extension,malware
-domain,coretest.digital,high,2026-11-09T16:30:59.657125+00:00,2026-11-09T16:30:59.657125+00:00,1,,Listed as a C2 panel,c2
 domain,tac.vpnla.org,high,2026-11-09T16:12:15+00:00,2026-11-09T16:12:15+00:00,1,,Identified as a C2 server for TAC Agent,c2
 domain,tradingclaw.pro,high,2026-09-17T09:32:21+00:00,2026-11-09T15:58:45+00:00,2,,Used as a fake website to distribute malware,malware
 domain,0350pvas.acs-wcst.com,high,2026-11-09T11:32:39.346278+00:00,2026-11-09T11:32:39.346278+00:00,1,,Domain hosting phishing kit,phishing
@@ -2216,7 +2233,6 @@ domain,ydjjja.clicks.mlsend.com,high,2026-09-29T20:30:31.342952+00:00,2026-09-29
 domain,account.microsoft.com.in,high,2026-09-29T19:36:13.331454+00:00,2026-09-29T19:36:13.331454+00:00,1,,"Domain appears to be a typosquat of a legitimate Microsoft domain, likely attacker-controlled.",phishing
 domain,secure-dns-hub.com,high,2026-09-29T17:20:08+00:00,2026-09-29T17:20:08+00:00,1,,Listed as an indicator in Microsoft's report,c2
 domain,instances.httpworkbench.com,high,2026-09-29T15:01:35+00:00,2026-09-29T15:01:35+00:00,1,,Used for DNS lookups indicating compromise,exfiltration
-domain,fortuneprimeglobalirts.com,high,2026-06-12T22:15:35.468182+00:00,2026-09-29T13:35:42.723827+00:00,1,,Domain associated with fraudulent investment platform,scam_fraud
 domain,corp.tripswithengine.com,high,2026-09-28T15:13:20+00:00,2026-09-29T10:02:50+00:00,4,,Identified as a C2 host in the malware's configuration,c2
 domain,cloud.cmatgldn.click,high,2026-09-29T09:56:49+00:00,2026-09-29T09:56:49+00:00,1,,Listed as an ad click and conversion tracker used by attackers,malvertising
 domain,pnmrud.cc,high,2026-09-29T09:56:49+00:00,2026-09-29T09:56:49+00:00,1,,Listed as a command-and-control server,c2|exfiltration
