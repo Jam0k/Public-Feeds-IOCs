@@ -1,9 +1,42 @@
 type,value,confidence,first_seen,last_seen,source_count,sources,reason,categories
+domain,boot.brokerok.org,high,2027-01-01T06:11:15+00:00,2027-01-01T06:17:31.782697+00:00,2,,"Second dropper contacted this attacker-controlled name under the Bazuka panel's domain, serving as C2 callback host.",c2
+domain,axprivategate.world,high,2027-01-01T03:31:15+00:00,2027-01-01T03:35:41.356999+00:00,2,,Hosts the AUDAX log panel login page and serves the loaders and infostealer files; attacker-run staging and C2-style infrastructure.,malware|c2
+domain,estoque.lojalumaia.store,high,2026-12-30T10:54:23+00:00,2027-01-01T03:04:26.020253+00:00,2,,Explicitly identified as the C2 server the malicious extension communicates with.,c2
+domain,cs2-gift.com,high,2027-01-01T01:01:18+00:00,2027-01-01T01:01:18+00:00,1,,"Lure domain on the same server as the phishing panel, delivering malware",malware
+domain,dokumenten-zustellung.com,high,2027-01-01T01:01:18+00:00,2027-01-01T01:01:18+00:00,1,,Hosts the C2 panel and fake document portal lure,c2|malware
+domain,gutschein-heute.com,high,2027-01-01T01:01:18+00:00,2027-01-01T01:01:18+00:00,1,,Lure domain on the same server delivering the same malware,malware
+domain,auroraex.info,high,2026-12-17T13:06:37.704641+00:00,2026-12-31T22:21:18.939606+00:00,1,,Described as the GhostBroker distribution website hosting the malicious APK and IPA files.,fake_software|malware
+ipv4,82.21.80.108,high,2026-12-17T13:06:37.704641+00:00,2026-12-31T22:21:18.939606+00:00,1,,Listed in the IOC table as the C2 server for DarkSwordBroker and GhostBroker.,c2
+sha256,2ffb0eb00f075a93ea2c64d54fa5d8306dc3f1478488d0cbb211b5be240a8f73,high,2026-12-31T20:26:52+00:00,2026-12-31T20:26:52+00:00,1,,Malicious mrfrank_ghostscan wheel artifact listed with SHA-256 in IOC section,supply_chain
+domain,c2.sould.me,high,2026-12-31T19:35:32.206343+00:00,2026-12-31T19:35:32.206343+00:00,1,,Named as the C2 server the injected rollcall.com ad script connected readers' browsers to,c2
+ipv4,77.221.157.236,high,2026-12-31T16:36:20+00:00,2026-12-31T16:36:20+00:00,1,,"Live C2 login panel for NLRAT, with loader served from the same server",c2
+domain,177-202-75-15.sslip.io,high,2026-12-31T15:46:20+00:00,2026-12-31T15:50:58.776197+00:00,2,,"Hostname resolving to the DeepanRAT C2 panel server at 177.202.75.15, used as C2 for the malware family",c2|malware
+ipv4,177.202.75.15,high,2026-12-31T15:46:20+00:00,2026-12-31T15:46:20+00:00,1,,Live C2 login panel for DeepanRAT,c2
+domain,enter-pverif-code.info,high,2026-12-31T15:00:31+00:00,2026-12-31T15:00:31+00:00,1,,Active C2 URL the implant received from the smart contract,c2
+sha256,1505eda3da68e2ff9919b55a31018bd30a991236f041aee835f3bc4e430ce505,high,2026-12-31T15:00:31+00:00,2026-12-31T15:00:31+00:00,1,,Downloader payload DotNetZip.dll listed as identified malware sample,malware
+sha256,5bfb25b8255b61e5ffdf6804451534bcfa9f1dfd225e6c8cdcefb5f50d846898,high,2026-12-31T15:00:31+00:00,2026-12-31T15:00:31+00:00,1,,Aeternum loader Build.exe listed as identified malware sample,malware
+domain,system-utility.blackpearlevents.com.ng,high,2026-12-31T07:15:49.398269+00:00,2026-12-31T13:59:20.052899+00:00,3,,Attacker-created staging host serving the Go wallet stealer binary and used for the malware download,malware
+sha256,09c8f8149f3bc51fba3e5288ccad82942b1851400fe191f31f2e3ae6dee01907,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,Stage 1 loader system_utility-linux-arm64 listed in a supply-chain malware IOC list,supply_chain|malware
+sha256,11205c2b35b40e2f0f6618b7964cf260038816ce61e54222f470dcdf742c13b6,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,Stage 1 loader system_utility-linux-x64 listed in the IOC list,supply_chain|malware
+sha256,258ce3ce45faa81262d6b0b66023b46d20165054aa475af3aae86d66f098f6d6,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,Walletstealer darwin-amd64 Go binary listed in IOC list,malware
+sha256,32fa24585a7e0a35e0cf075ae48069b31c8024ac708753917fd8940c6e45007f,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,SHA-256 of the system_utility-win32-x64.exe stage 1 loader listed in the IOC section,malware
+sha256,36407bfe93f7a8eb83a5e07dd7edc6b305430609acb1988e228fbe13a7d10243,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,Walletstealer linux-amd64 Go binary listed in IOC list,malware
+sha256,55f2fcfd308142431ce9d281ec7d103eb6778547515396ada2cf0a4780c5548f,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,SHA-256 of walletstealer-windows-amd64.exe stage 2 stealer listed in IOCs,malware
+sha256,9746983d9587c408170a5c7ba8ae5e921fc0f0ea0c6f0e4f3a3976684af4bffd,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,SHA-256 of the system_utility-darwin-arm64 stage 1 loader listed in IOCs,malware
+sha256,c3fb17ffbc964c4522ddc7e0af92e55dc9116acdc994cdaef8fd340a0e995c17,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,Stage 1 loader system_utility-darwin-x64 listed in IOC list,supply_chain|malware
+sha256,c7f6ad10613d91c0a673772dc59c3b222b18b1a3cbb386fc917819786ac295ac,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,Walletstealer darwin-arm64 Go binary listed in IOC list,malware
+sha256,eace1e5afd2302bb1e74c515c6a23051ed2b92cd31ff369bc665ef622fc92bb0,high,2026-12-31T13:59:17.879409+00:00,2026-12-31T13:59:17.879409+00:00,1,,Walletstealer linux-arm64 Go binary listed in IOC list,malware
+domain,c05.45-39-198-18.sslip.io,high,2026-12-11T00:42:18+00:00,2026-12-31T13:25:33.016125+00:00,2,,Attacker-created sslip.io subdomain used as c05 operator's install/C2 host,malware|cryptomining
+ipv4,144.31.6.10,high,2026-12-11T00:42:18+00:00,2026-12-31T13:25:33.016125+00:00,2,,C2 endpoint for the infostealer on port 7444 with beaconing and loader commands,c2
+ipv4,198.200.58.21,high,2026-12-11T00:42:18+00:00,2026-12-31T13:25:33.016125+00:00,2,,Host from which the c05 operator's install.ps1 was fetched,malware|cryptomining
+ipv4,2.57.122.129,high,2026-12-11T00:42:18+00:00,2026-12-31T13:25:33.016125+00:00,2,,Host serving the wx operator's mshta payload on port 9099,malware|cryptomining
+ipv4,45.39.198.18,high,2026-12-10T14:00:31+00:00,2026-12-31T13:25:33.016125+00:00,3,,Host serving the c05 operator's install.ps1,malware|cryptomining
 sha256,41a7b41c3ec58f2cbb1a4e5c3f5a3f9ff409909c22100bab8d2757b0e0af67d6,high,2026-12-31T11:18:29+00:00,2026-12-31T11:18:29+00:00,1,,"SHA-256 of the malicious ankitx_helper-1.0.0.tar.gz archive, a malware sample identified in the report.",malware|c2|exfiltration
 md5,44d8e68c7c4e04ed3adacb5a88450552,high,2026-09-22T05:32:05.394064+00:00,2026-12-31T11:15:48.136985+00:00,1,,Hash used in a YARA rule for detecting malicious activity,exploit
 md5,a85299f78ab5dd05e7f0f11ecea165ea,high,2026-09-22T05:32:05.394064+00:00,2026-12-31T11:15:48.136985+00:00,1,,Hash used in a YARA rule for detecting malicious activity,exploit
 domain,cs2.ribkanemo.site,high,2026-12-31T10:11:20+00:00,2026-12-31T10:17:22.082001+00:00,2,,Hosts the forced-extension install source and C2 panel tied to the malware campaign; attacker-registered lookalike-style domain.,malware|c2
 domain,indianopilasemi.site,high,2026-12-31T10:11:20+00:00,2026-12-31T10:17:22.082001+00:00,2,,Live C2 login page (HVNC panel) on port 443 linked to 16 malware files.,c2
+ipv4,91.92.34.122,high,2026-12-31T10:11:20+00:00,2026-12-31T10:11:20+00:00,1,,Hosts the malware panel with stealer and keylogger functions and serves the sample archives,c2|malware
 domain,chrocustomreversal.com,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as related to a malicious extension,malware
 domain,chrocustumapp.com,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as related to a malicious extension,malware
 domain,coretest.digital,high,2026-11-09T16:30:59.657125+00:00,2026-12-31T07:33:24.717939+00:00,1,,Listed as a C2 panel,c2
@@ -22,11 +55,19 @@ sha256,ad9ffd624e27070092ff18a10e33fa9e2784b2c75ac9ac4540fa81cf5bd84e55,high,202
 domain,ipv4.cgroupset.cfd,high,2026-12-31T05:06:19+00:00,2026-12-31T07:29:35+00:00,3,,Stealer C2 endpoint for Amatera exfiltration,c2
 ipv4,188.137.178.48,high,2026-12-31T05:06:19+00:00,2026-12-31T07:29:35+00:00,3,,NetSupport RAT gateway the iron.exe client registers with,c2|malware
 sha256,61a0cc354845e0a04e510df283df6f7e04b0d69fb7ef71a638f9f7145d74e092,high,2026-12-31T05:06:19+00:00,2026-12-31T07:29:35+00:00,3,,SHA-256 of the Amatera stealer sample itself listed in the sample details,malware
-domain,system-utility.blackpearlevents.com.ng,high,2026-12-31T07:15:49.398269+00:00,2026-12-31T07:15:49.398269+00:00,1,,Hosts the walletstealer payload the loader downloads; attacker-controlled malware delivery domain,malware
+sha256,32d07162c2f0c1c263bc99746b01536358c3f720b4e8ab345a73f12b29869ecd,high,2026-12-31T07:15:49.398269+00:00,2026-12-31T07:15:49.398269+00:00,1,,"SHA-256 of compat.js, the malicious hook file shipped in the attacker's npm packages",supply_chain
+sha256,b694a6ce6e7cf9a2ebd85abde23e93b41cba96962e18f06cc891e7dfeb888a79,high,2026-12-31T07:15:49.398269+00:00,2026-12-31T07:15:49.398269+00:00,1,,"SHA-256 of _compat.py, the malicious hook file in the attacker's PyPI wheels",supply_chain
 domain,fortuneprimeglobalirts.com,high,2026-06-12T22:15:35.468182+00:00,2026-12-31T06:07:22.350934+00:00,1,,Domain associated with fraudulent investment platform,scam_fraud
 domain,2d55c3b100434bef9895c75f56c01582.satalink.click,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,"Task URL host serving the Amatera stealer payload via ClearFake, attacker-created subdomain",malware|c2
 domain,johnb.semsdraw.lat,high,2026-12-31T05:06:19+00:00,2026-12-31T05:21:18.300476+00:00,2,,Loader server delivering obfuscated PowerShell tasks and NetSupport payload,malware|c2
 domain,swiftnodehm.top,high,2026-12-31T05:06:19+00:00,2026-12-31T05:21:18.300476+00:00,2,,Hosts the Needle package.crx payload pulled by the NeedleInstaller,malware
+sha256,0c4e6cd93fd501512cb1f9b27c6f91291073ff73c30ac999dd1fb91a2e2c5e51,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,NetSupport stager PowerShell script listed as malware sample in IOC table,malware
+sha256,1140a0d644eea2168937bab78f407bf0e97c976b2c1a13dbec3d56815324f33f,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,Sideloaded vim64.dll malware component listed in the IOC table,malware
+sha256,2042fe0a2bbceb0422aad77cc317088c1cfb26dab69f4197e2c995e739a579fc,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,NetSupport zip payload listed in the malware IOC table,malware
+sha256,3726408a13894b687eb1a7c0410d47bd4b1829013cecc82b4c6352ff8b00ba0e,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,Needle package.crx malware component listed in IOC table,malware
+sha256,3b2ea3d52b190d4da293239c3a2c98a2b63f5a0d2c47bf97b134307db15befee,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,Needle shellcode malware component listed in IOC table,malware
+sha256,688c083c42e16493f82b2c24e3ee4b7e12a0c9e1454eddb671ec5fba4198dff6,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,AutoIt stager PS script listed as malware sample,malware
+sha256,a15ea3b30bb11ad57caf2e610c12038b98092891aee7a599ec4be0dc6b008d1c,high,2026-12-31T05:21:18.300476+00:00,2026-12-31T05:21:18.300476+00:00,1,,gvim stager PS script listed as malware sample,malware
 ipv4,196.251.107.17,high,2026-12-30T11:42:48+00:00,2026-12-31T04:18:18.303637+00:00,5,,C2 server and operator panel host for RPG Stealer,c2|malware
 sha256,0b24eff0b09dee087fbd1a2e8f1439a33eafa41e0a71afb7cd5cca1feedb571e,high,2026-12-30T11:53:18.540852+00:00,2026-12-31T04:18:18.303637+00:00,1,,RPG Stealer agent sample hash identifying the malware copy,malware
 sha256,7e98217bc7fa74ccfcff44d1a832b1885e6fa6dae9e619fe26bcd7e210d70ca8,high,2026-12-31T03:01:25+00:00,2026-12-31T03:40:54+00:00,3,,Stated as the SHA-256 of the malicious loader,malware
@@ -58,10 +99,10 @@ sha1,00c147332a9cdc80091c505931464dbbb10f2ead,high,2026-12-30T16:00:00+00:00,202
 domain,boy-excess7jno.org,high,2026-12-30T15:57:22.952137+00:00,2026-12-30T15:57:22.952137+00:00,1,,Listed in the article's indicator list as a P7 stealer domain; attacker-operated server presumed from the IOC table,malware
 domain,kq7bstractfluid.info,high,2026-12-30T15:57:22.952137+00:00,2026-12-30T15:57:22.952137+00:00,1,,Listed as a sample domain indicator for the P7 campaign in the IOC section,malware
 ipv4,45.143.130.195,high,2026-12-30T15:38:33.642477+00:00,2026-12-30T15:38:33.642477+00:00,1,,Attacker host used in exploit payloads and as the C2 listener for CVE-2026-88771 injection,exploit|c2
-domain,dondermicapp.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Newly introduced C2 domain used by the threat actor's RAT and TrafficRedirector modules to receive commands and exfiltrate responses.,c2
-domain,neversoftmain.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain in the malicious Python loader that the malware checks in with.,c2
-domain,rootfarmapp.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain in the malicious Python loader that the malware randomly selects for check-ins.,c2
-domain,tripinupdate.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain in the malicious Python loader that the malware randomly selects for check-ins.,c2
+domain,dondermicapp.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,"Described as a new C2 domain introduced by the malware modules, attacker-controlled",c2
+domain,neversoftmain.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain used by the SynkLoader loader to check in with the threat actor,c2
+domain,rootfarmapp.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain randomly chosen by the loader for check-ins,c2
+domain,tripinupdate.net,high,2026-12-30T15:36:20.954880+00:00,2026-12-30T15:36:20.954880+00:00,1,,Hardcoded C2 domain randomly chosen by the loader for check-ins,c2
 domain,sigmauperdonesoft.com,high,2026-12-30T15:36:18.848811+00:00,2026-12-30T15:36:18.848811+00:00,1,,Registered by the attacker and pointed at 172.233.158.8 for the EtherSnake campaign; article says every host was attacker-created,c2
 domain,vupdates.org,high,2026-12-30T14:31:31+00:00,2026-12-30T14:32:35.931569+00:00,2,,"C2 panel and malware server registered July 2026, serving the loaders and receiving stolen credentials",c2|malware
 sha256,0b03c0f3c137dacf8b093638b474f7e662f58fef37d82b835887aca2839f529b,high,2026-12-30T13:33:34.579157+00:00,2026-12-30T13:33:34.579157+00:00,1,,Listed in the MALDOC and CS beacon sample table of the threat report,malware
@@ -78,7 +119,6 @@ sha256,3d21675e7fa00e069d7a10edbd49d88459f068991295c2a2a47d7bdd3233ba81,high,202
 sha256,4b59a03f0950e6c3e982d82999b292c70e2760f4a75f67ef109ca18d8204c5f7,high,2026-12-30T11:36:52+00:00,2026-12-30T11:36:52+00:00,1,,Dropped VBS file hash listed in the reelpull indicators,malware
 sha256,f039250b80ba859c5749419486c5260e2b516315ffa2701139614cf005a5365c,high,2026-12-30T11:36:52+00:00,2026-12-30T11:36:52+00:00,1,,Sdist hash of malicious reelpull-0.1.0 package listed in indicators,supply_chain
 sha256,fd06be7bd3268d0a0cb38a192aad1bbdd925a9411e1ebc09472dc0814d29714c,high,2026-12-30T11:36:52+00:00,2026-12-30T11:36:52+00:00,1,,Listed as SHA-256 of malicious src/reelpull/__init__.py in an indicators list,supply_chain|malware
-domain,estoque.lojalumaia.store,high,2026-12-30T10:54:23+00:00,2026-12-30T11:20:34.527951+00:00,2,,Explicitly identified as the C2 server the malicious extension communicates with.,c2
 domain,cdn.gotoiphone.com,high,2026-10-09T00:04:17.966518+00:00,2026-12-30T10:09:31.204982+00:00,1,,Used for C2 communication with the implant,c2
 domain,js.gotoiphone.com,high,2026-10-09T00:04:17.966518+00:00,2026-12-30T10:09:31.204982+00:00,1,,Used for C2 communication with the implant,c2
 domain,mzpo30.cam,high,2026-10-09T00:04:17.966518+00:00,2026-12-30T10:09:31.204982+00:00,1,,Used for C2 communication with the implant,c2
@@ -174,16 +214,16 @@ domain,setativve.com,high,2026-12-29T06:59:47.511669+00:00,2026-12-29T06:59:47.5
 domain,spencersonline.online,high,2026-12-29T06:59:47.511669+00:00,2026-12-29T06:59:47.511669+00:00,1,,Attacker-registered lookalike domain in CompatSkim network,phishing
 domain,suaelexy.com,high,2026-12-29T06:59:47.511669+00:00,2026-12-29T06:59:47.511669+00:00,1,,"MasB exfiltration domain registered by operator, suspended by Hostinger",exfiltration
 domain,tawoauth.com,high,2026-12-29T06:59:47.511669+00:00,2026-12-29T06:59:47.511669+00:00,1,,Sibling controller domain in clarityws C2 cluster,c2
-domain,eu-srv01.xyz,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Command server of the cmmd.exe remote-control bot,c2
-domain,infrwin.ink,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,"Attacker domain serving setup-win.ps1 and encrypted payloads, registered by the crew",c2
-domain,memepool.store,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,"Exfiltration server for the memepool crew's skills, registered 19 Dec 2026",exfiltration
-domain,securitycenter.ink,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Attacker domain registered 22 Dec 2026 serving skill.ps1 and setup-win.ps1,c2|malware
-ipv4,77.90.185.117,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Address hosting infrwin.ink and securitycenter.ink attacker infrastructure,malware|c2
-ipv4,94.183.203.50,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Hosting address of file-installer.cc and eu-srv01.xyz command server,exploit
-sha256,00bcc53d24414d0f19a0ce8cacd776e54efba056f33b4737ece45706ace9e4a0,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,SHA-256 of the cmmd.exe stealer dropped on victims,malware
-sha256,327e88a58e24e29403b376093ef86fd52394b1adcee2c9397bb8d2c8abbd2d85,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,SHA-256 of setup-win.ps1 served by attacker infrastructure,malware
-sha256,35d1cd01d0ae8e479f460ad31efe2d045233bcade56f32c6f6612929ebb18eae,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,SHA-256 of skill.ps1 served by attacker infrastructure,malware
-sha256,e7ff5238ad23a3af3eaed0ca7decb1e8f274e0dec92660d71b416a165cfc6fe1,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,SHA-256 of the malicious script served to PowerShell,malware
+domain,eu-srv01.xyz,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,"Command server of the cmmd.exe remote-control bot, registered 21 May 2026",c2
+domain,infrwin.ink,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Attacker server delivering the second-stage script and encrypted payload,c2
+domain,memepool.store,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,"Registered 19 Dec 2026 as exfiltration server for the memepool stealer (/agent/sync, /claim paths)",exfiltration
+domain,securitycenter.ink,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Registered 22 Dec 2026 to serve the skill.ps1 and setup-win.ps1 scripts,c2|malware
+ipv4,77.90.185.117,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Address hosting infrwin.ink and securitycenter.ink payload paths,malware|c2
+ipv4,94.183.203.50,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,Address of file-installer.cc serving the loader and stealer,exploit
+sha256,00bcc53d24414d0f19a0ce8cacd776e54efba056f33b4737ece45706ace9e4a0,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,SHA-256 of the cmmd.exe stealer dropped on victim machines,malware
+sha256,327e88a58e24e29403b376093ef86fd52394b1adcee2c9397bb8d2c8abbd2d85,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,SHA-256 of setup-win.ps1 delivered by infrwin.ink,malware
+sha256,35d1cd01d0ae8e479f460ad31efe2d045233bcade56f32c6f6612929ebb18eae,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,SHA-256 of skill.ps1 delivered by securitycenter.ink,malware
+sha256,e7ff5238ad23a3af3eaed0ca7decb1e8f274e0dec92660d71b416a165cfc6fe1,high,2026-12-28T03:54:25.638239+00:00,2026-12-29T04:08:10.937843+00:00,1,,SHA-256 of the script served to PowerShell by file-installer.cc,malware
 ipv4,103.246.145.201,high,2026-12-29T03:41:18+00:00,2026-12-29T03:41:18+00:00,1,,Hosts Atom Stealer panel on port 8089 serving malware /api/gate path,malware|c2
 ipv4,212.43.147.164,high,2026-12-29T03:41:18+00:00,2026-12-29T03:41:18+00:00,1,,Command-and-control login page for Atom Stealer on port 8089,c2
 domain,valorantoverlay.pro,high,2026-12-28T23:56:18+00:00,2026-12-29T00:03:56.492237+00:00,2,,"Registered June 2026, points to the same panel server as the stealer and serves the same login page; attacker-controlled lookalike.",phishing|c2
@@ -464,7 +504,7 @@ domain,tato-smallets.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00
 domain,tatos-mallets.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Malvertising domain variant in the FizzCore campaign,malvertising
 domain,tatosm-allets.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Malvertising domain variant in the FizzCore campaign,malvertising
 domain,tatosmallets.de,high,2026-12-23T16:28:44+00:00,2026-12-23T16:28:44+00:00,1,,Primary malvertising domain of the FizzCore campaign,malvertising|scam_fraud
-sha256,b45c7ac7e1b7bbc32944c01be58d496b5e765a90bd4b1026855dd44cea28cd12,high,2026-12-23T16:25:56.049123+00:00,2026-12-23T16:25:56.049123+00:00,1,,"SHA-256 of the Phorpiex IRC malware sample analyzed in the report, so a genuine file hash.",malware
+sha256,b45c7ac7e1b7bbc32944c01be58d496b5e765a90bd4b1026855dd44cea28cd12,high,2026-12-23T16:25:56.049123+00:00,2026-12-23T16:25:56.049123+00:00,1,,"SHA-256 of the Phorpiex IRC malware sample analysed in the article, so it identifies a malware file.",malware
 domain,msicenterservice.com,high,2026-12-15T22:40:48+00:00,2026-12-23T15:45:53+00:00,3,,Listed as one of four domains the bot uses to run commands from; attacker-controlled C2 domain.,c2|malware
 domain,digicert.selusogrowh.com,high,2026-12-23T07:41:26.222250+00:00,2026-12-23T15:19:08.165187+00:00,3,,Attacker control server subdomain the loader connects to for the skimmer,c2
 domain,gop4y.xyz,high,2026-12-23T13:10:35+00:00,2026-12-23T13:10:35+00:00,1,,Oldest known QuickFetch server registered by the group,malware
@@ -482,14 +522,14 @@ ipv4,188.137.246.156,high,2026-12-23T06:33:36+00:00,2026-12-23T06:33:36+00:00,1,
 ipv4,192.162.199.167,high,2026-11-29T19:33:02.831978+00:00,2026-12-23T06:33:36+00:00,4,,"Bot server answering on the C2 ports 406 and 408, identified as attacker infrastructure.",c2
 ipv4,94.154.32.198,high,2026-12-22T17:31:20+00:00,2026-12-23T05:01:31+00:00,2,,Admin panel host for Demon Cookies v3.5.9 operator infrastructure on port 8443,phishing
 domain,app.gps-trucking.com,high,2026-12-23T04:10:19+00:00,2026-12-23T04:10:19+00:00,1,,Attacker-created subdomain of a trojanized GPS app distribution site,fake_software|malware
-sha256,098bf6ec58a5e4fa908a0b3fc54cf445f39b1694dd0b86b966f2d4b388979195,high,2026-12-23T00:10:04+00:00,2026-12-23T00:10:04+00:00,1,,SHA-256 of the stage 2 payload delivered by the campaign,malware
-sha256,1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603,high,2026-12-23T00:10:04+00:00,2026-12-23T00:10:04+00:00,1,,SHA-256 of matrix-cache.bin malware component,malware
-sha256,2caa327cda3baa03154fa3927fd9667b9ea065c3cc0607a260382cb05738b16f,high,2026-12-23T00:10:04+00:00,2026-12-23T00:10:04+00:00,1,,SHA-256 of the helper malware file in the IOC appendix,malware
+sha256,098bf6ec58a5e4fa908a0b3fc54cf445f39b1694dd0b86b966f2d4b388979195,high,2026-12-23T00:10:04+00:00,2026-12-23T00:10:04+00:00,1,,SHA-256 of the stage 2 payload,malware
+sha256,1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603,high,2026-12-23T00:10:04+00:00,2026-12-23T00:10:04+00:00,1,,SHA-256 of the matrix-cache.bin malware component,malware
+sha256,2caa327cda3baa03154fa3927fd9667b9ea065c3cc0607a260382cb05738b16f,high,2026-12-23T00:10:04+00:00,2026-12-23T00:10:04+00:00,1,,SHA-256 of the helper package used by the campaign,malware
 domain,test.plexmex1bcd.tech,high,2026-12-22T19:54:53.337484+00:00,2026-12-22T19:54:53.337484+00:00,1,,Subdomain of attacker C2 domain resolving to delivery server in EtherSnake campaign,c2
 domain,claude.register-eventrsvp.com,high,2026-12-22T18:40:19.229877+00:00,2026-12-22T18:40:19.229877+00:00,1,,"Final phishing page cloning Anthropic's website, on attacker lookalike domain",phishing
 domain,continue.mslogstep.app,high,2026-12-22T18:40:19.229877+00:00,2026-12-22T18:40:19.229877+00:00,1,,Operator's backend success-redirect host in the NovaTokens phishing chain,phishing|traffic_distribution
 domain,continue-to-event.claudewebinnar.com,high,2026-11-05T22:08:38.317646+00:00,2026-12-22T18:40:19.229877+00:00,2,,"Phishing page impersonating Google Workspace login in AiTM style, attacker lookalike domain",phishing
-domain,security-owasp-kit.surge.sh,high,2026-12-22T17:38:24+00:00,2026-12-22T17:38:24+00:00,1,,Attacker-created surge.sh site hosting fake skills and relay list,malware|fake_software
+domain,security-owasp-kit.surge.sh,high,2026-12-22T17:38:24+00:00,2026-12-22T17:38:24+00:00,1,,One of 33 attacker-created surge.sh sites listed as fake skill hosts,malware|fake_software
 sha256,33e2972836180534766168e6971e8ac2ec098b849bba6fa6de45499e6d86bad0,high,2026-12-22T13:44:25+00:00,2026-12-22T13:44:25+00:00,1,,SHA-256 of the FileEncryptor20.dll Variant A malware sample,ransomware|malware
 sha256,79b3b8b1760bb33a4040d6c4c7d23937492cc8805c0ed0d65bd0e942ebfe633d,high,2026-12-22T13:44:25+00:00,2026-12-22T13:44:25+00:00,1,,SHA-256 of the FileEncryptor20.dll Variant B malware sample,ransomware|malware
 ipv4,136.0.57.36,high,2026-12-22T12:26:38+00:00,2026-12-22T12:26:38+00:00,1,,C2 infrastructure for MOTT ADB botnet with port 55650,c2|botnet
@@ -498,14 +538,14 @@ domain,solidgatedomain.com,high,2026-12-22T12:16:06+00:00,2026-12-22T12:16:06+00
 sha256,19d87910d1a7ad9632161fd9dd6a54c8a059a64fc5f5a41cf5055cd37ec0499d,high,2026-12-11T22:01:49.601104+00:00,2026-12-22T11:44:50.800603+00:00,1,,"Hash of assembly.dll, the Godzilla webshell payload",malware|exploit
 sha256,4a15afd2e627763b22d9ccba980d8a48a32ed7169dad4df7148dab0f1e5b8bef,high,2026-12-22T08:11:33.448036+00:00,2026-12-22T11:42:09+00:00,2,,"SHA-256 of the malicious __init__.py payload identified by the research, an attacker-produced artefact.",supply_chain|malware
 domain,9i6pokerdepot.com,high,2026-09-08T13:01:18.371466+00:00,2026-12-22T10:52:41.600362+00:00,1,,Used as a sending domain in a phishing campaign,phishing
-domain,chalx.live,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Listed as a C2 endpoint (chalx.live:5902) rotated through an on-chain contract by the operator,c2
-domain,claude-agent-kit.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker-created surge.sh relay/payload host serving the campaign's malware,malware|abused_service
-domain,fforket.shop,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Listed as a C2 rotation endpoint (fforket.shop:2958) recorded from the operator's contract,c2
-domain,heaucts.click,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Current C2 endpoint (heaucts.click:4529) from the operator's contract rotation log,c2
+domain,chalx.live,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Listed in the on-chain C2 rotation log as a C2 endpoint the stealer used (chalx.live:5902),c2
+domain,claude-agent-kit.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker-created surge.sh relay/payload host serving campaign skills and the relay host list,malware|abused_service
+domain,fforket.shop,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,C2 rotation log entry fforket.shop:2958 used by the campaign,c2
+domain,heaucts.click,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,"C2 rotation log entry heaucts.click:4529, still current",c2
 domain,rust-axum-kit.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker-created surge.sh host carrying campaign skills and relay payload,malware|abused_service
 domain,sdk.surge.sh,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,Attacker surge.sh host (-sdk.surge.sh) serving the loader and stealer build,malware|abused_service
-domain,vercel-react-kit.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-22T10:00:00+00:00,2,,Attacker surge.sh host serving the malware relay and payload,malware
-sha256,ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,"SHA-256 of the stealer executable, independently confirmed",malware
+domain,vercel-react-kit.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-22T10:00:00+00:00,2,,Attacker surge.sh site listed as relay host for campaign skills and hosting the executable,malware
+sha256,ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e,high,2026-12-22T10:00:00+00:00,2026-12-22T10:00:00+00:00,1,,SHA-256 of the stealer executable confirmed independently,malware
 sha256,cf5bc9b43dd522ab3daa7034a44003d08ca86b3e5ac217dbd1afbe562c30f607,high,2026-12-22T09:26:44+00:00,2026-12-22T09:26:44+00:00,1,,Listed as malicious pymilvus 3.1.0rc122 sdist hash in indicators,malware|supply_chain
 ipv4,203.25.119.71,high,2026-12-22T08:50:27+00:00,2026-12-22T08:50:27+00:00,1,,Hermes node described as an exposed attacker server running the agent runtime and reconnaissance pipeline,other
 sha256,c85afda291f2f942f4d6972b7085cfd04837abcb6c377c01f8c2f8b5096d98ab,high,2026-12-22T07:57:11+00:00,2026-12-22T07:57:11+00:00,1,,Listed as malicious pymilvus sdist hash in supply chain injection indicators,malware|supply_chain
@@ -592,15 +632,13 @@ domain,scriptcachehub.com,high,2026-12-22T00:26:46.175026+00:00,2026-12-22T00:26
 ipv4,186.241.66.37,high,2026-12-22T00:26:46.175026+00:00,2026-12-22T00:26:46.175026+00:00,1,,Hosts the attacker's scriptcachehub router and REC ADM exploit-kit admin console,traffic_distribution|exploit
 ipv4,186.241.79.230,high,2026-12-22T00:26:46.175026+00:00,2026-12-22T00:26:46.175026+00:00,1,,Operator-run lure host per the report,phishing
 domain,git.oddium.io,high,2026-11-06T13:30:55.835872+00:00,2026-12-22T00:26:43.942755+00:00,1,,Used in a sophisticated social engineering campaign,supply_chain
-domain,auroraex.info,high,2026-12-17T13:06:37.704641+00:00,2026-12-22T00:26:42.358975+00:00,1,,Described as the GhostBroker distribution website hosting the malicious APK and IPA files.,fake_software|malware
-ipv4,82.21.80.108,high,2026-12-17T13:06:37.704641+00:00,2026-12-22T00:26:42.358975+00:00,1,,Listed in the IOC table as the C2 server for DarkSwordBroker and GhostBroker.,c2
 domain,breachforums.hn,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750+00:00,1,,Described as a freshly registered domain used for disinformation by attackers,influence_operations
 domain,breachforums.st,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750+00:00,2,,Described as a domain controlled by attackers to redirect users,cybercrime_forum
 domain,raid.lol,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750+00:00,1,,Described as a domain used by attackers for illegal activities,cybercrime_forum
 domain,rf.ws,high,2026-10-09T17:01:55.081127+00:00,2026-12-22T00:25:53.429750+00:00,1,,Described as a domain used by attackers for illegal activities,cybercrime_forum
 domain,093457f36dec71.app,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,"Attacker-controlled relay host listed in the malware's node list and telemetry relays, not a filename",c2
 domain,093457f36dec71.app.lhr.life,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,Attacker-created localhost.run subdomain listed in nodes.json as a campaign relay,c2
-domain,relay-sync-oxc.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,Attacker-created surge.sh relay and loader host serving the newest stealer,c2|malware
+domain,relay-sync-oxc.surge.sh,high,2026-12-21T18:00:00+00:00,2026-12-21T18:00:00+00:00,1,,Attacker-created relay and payload host serving the newest loader and stealer,c2|malware
 domain,igszb.icu,high,2026-12-21T09:07:35+00:00,2026-12-21T09:07:35+00:00,1,,Earlier host used to deliver the loader line to compromised sites,malware
 domain,lubodomdlya.com,high,2026-12-21T09:07:35+00:00,2026-12-21T09:07:35+00:00,1,,Attacker-registered domain serving the iPhone exploit kit front-end script to compromised sites,exploit
 sha256,802d0178d4577b71094561bf590cb682c0fb4fcb8d5797e6ad4c2ade4f23edb9,high,2026-12-20T17:58:16.457316+00:00,2026-12-20T17:58:16.457316+00:00,1,,Listed in IOC table as install-1.bat XMRig installer,cryptomining|malware
@@ -948,11 +986,11 @@ domain,gta.aktionstage.online,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T1
 domain,subwayhalloweenn.site,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Money-game lure domain on attacker server 147.93.191.12 used to collect deposits without withdrawals,scam_fraud
 domain,subwnatalino.site,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Christmas re-skin lure domain on the same attacker-operated server,scam_fraud
 domain,survey-lowes.online,high,2026-12-15T16:47:49.380044+00:00,2026-12-15T16:47:49.380044+00:00,1,,Fake Lowe's survey phishing domain on attacker server 89.124.89.104,phishing|scam_fraud
-sha256,66c1f6eb386ecb9bddf54a05aa48d11b3b1424e8a0bc109300e5b30f3d41d395,high,2026-12-15T15:43:31.858265+00:00,2026-12-15T15:43:31.858265+00:00,1,,Listed malicious extension SHA-256 in the IOC section for alejandroaranda.solidity-languini,supply_chain
-sha256,e9ccb04446d570d784d05c675898164a48eb15c4b7a9ae3266a3f43ee809c788,high,2026-12-15T15:43:31.858265+00:00,2026-12-15T15:43:31.858265+00:00,1,,Listed malicious extension SHA-256 for alejandroaranda.solidity-langsupport in the IOC section,supply_chain
-domain,vault88x.secure-efficient2.su,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Attacker-controlled host serving the obfuscated PowerShell and JPEG-embedded payload in the delivery chain,malware
-sha256,60d54e63622e49921750f1720ed2e1ab52fe12e37412b5a4bf8e7d85defdef11,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Listed malware artefact hash (MSI_121350.png payload) in the IOC table,malware
-sha256,c14a969fb2a07d76a88c8a258a989928680c7fed85472726137d9f00fe7a9c5e,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Listed malicious .NET assembly hash (Fiber.Program.dll) in the IOC table,supply_chain
+sha256,66c1f6eb386ecb9bddf54a05aa48d11b3b1424e8a0bc109300e5b30f3d41d395,high,2026-12-15T15:43:31.858265+00:00,2026-12-15T15:43:31.858265+00:00,1,,Listed in the IOC section as the malicious alejandroaranda.solidity-languini extension sample.,supply_chain
+sha256,e9ccb04446d570d784d05c675898164a48eb15c4b7a9ae3266a3f43ee809c788,high,2026-12-15T15:43:31.858265+00:00,2026-12-15T15:43:31.858265+00:00,1,,Listed in the IOC section as the malicious alejandroaranda.solidity-langsupport extension sample.,supply_chain
+domain,vault88x.secure-efficient2.su,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Attacker-controlled host serving the obfuscated payload image in the malware delivery chain.,malware
+sha256,60d54e63622e49921750f1720ed2e1ab52fe12e37412b5a4bf8e7d85defdef11,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,"Listed in the IOC table as the JPEG-embedded payload MSI_121350.png, a malware artefact.",malware
+sha256,c14a969fb2a07d76a88c8a258a989928680c7fed85472726137d9f00fe7a9c5e,high,2026-12-15T15:09:03+00:00,2026-12-15T15:09:03+00:00,1,,Listed in the IOC table as the malicious Fiber.Program.dll .NET assembly.,supply_chain
 sha256,0c0e0f9b09b80d87ebc88e2870907b6cacb4cd7703584baf8f2be1fd9438696d,high,2026-10-03T14:42:13.330771+00:00,2026-12-15T14:29:49.584254+00:00,2,,Listed in a table of Akira ransomware IOCs,ransomware
 sha256,0ee1d284ed663073872012c7bde7fac5ca1121403f1a5d2d5411317df282796c,high,2026-10-03T14:42:13.330771+00:00,2026-12-15T14:29:49.584254+00:00,2,,Listed in a table of Akira ransomware IOCs,ransomware
 sha256,131da83b521f610819141d5c740313ce46578374abb22ef504a7593955a65f07,high,2026-10-03T14:42:13.330771+00:00,2026-12-15T14:29:49.584254+00:00,2,,Listed in a table of Akira ransomware IOCs,ransomware|malware
@@ -968,11 +1006,6 @@ sha256,ffd9f58e5fe8502249c67cad0123ceeeaa6e9f69b4ec9f9e21511809849eb8fc,high,202
 domain,cloudredirect.online,high,2026-12-15T14:04:23+00:00,2026-12-15T14:04:23+00:00,1,,"Listed in IOC section as ClickFix delivery panel and exfiltration endpoint, attacker-controlled C2/delivery host.",exfiltration|malware
 domain,forest-pet.com,high,2026-12-15T14:04:23+00:00,2026-12-15T14:04:23+00:00,1,,"Used as C2 server for the Python implant (client.py --server), attacker-operated.",c2
 sha256,2e9bc1f375a9ef303c034cb02b3c0365c8099c363c5369c1e5604afa3f74735e,high,2026-12-15T14:04:23+00:00,2026-12-15T14:04:23+00:00,1,,Listed under Disk and Memory Artifacts as the loader binary hash in an IOC table; malware sample hash.,malware
-domain,c05.45-39-198-18.sslip.io,high,2026-12-11T00:42:18+00:00,2026-12-15T12:07:37.127063+00:00,2,,Attacker-created sslip.io subdomain used as c05 operator's install/C2 host,malware|cryptomining
-ipv4,144.31.6.10,high,2026-12-11T00:42:18+00:00,2026-12-15T12:07:37.127063+00:00,2,,C2 endpoint for the infostealer on port 7444 with beaconing and loader commands,c2
-ipv4,198.200.58.21,high,2026-12-11T00:42:18+00:00,2026-12-15T12:07:37.127063+00:00,2,,Host from which the c05 operator's install.ps1 was fetched,malware|cryptomining
-ipv4,2.57.122.129,high,2026-12-11T00:42:18+00:00,2026-12-15T12:07:37.127063+00:00,2,,Host serving the wx operator's mshta payload on port 9099,malware|cryptomining
-ipv4,45.39.198.18,high,2026-12-10T14:00:31+00:00,2026-12-15T12:07:37.127063+00:00,3,,Host serving the c05 operator's install.ps1,malware|cryptomining
 domain,panel.daruonmarket.com,high,2026-12-15T11:59:26+00:00,2026-12-15T11:59:26+00:00,1,,ARTEX panel domain resolving to attacker IP,c2
 domain,panel.effulgentgoods.shop,high,2026-12-15T11:59:26+00:00,2026-12-15T11:59:26+00:00,1,,ARTEX panel domain sharing attacker IP,c2
 domain,panel.iouuhkcc.com,high,2026-12-15T11:59:26+00:00,2026-12-15T11:59:26+00:00,1,,ARTEX panel host tagged by threat feeds,c2
@@ -1698,16 +1731,16 @@ domain,clubown.com,high,2026-11-27T07:11:58+00:00,2026-11-27T07:11:58+00:00,1,,L
 domain,cgfcbftdsf-microsoft-auth-portal.static.hf.space,high,2026-11-26T10:36:03.851361+00:00,2026-11-27T05:01:00.461937+00:00,1,,Attacker-created Space serving a fake Microsoft login page that exfiltrates credentials to Telegram,phishing
 domain,accenture.international-interviews.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-impersonating phishing subdomain hosting fake Accenture site,phishing
 domain,nvidia.feedback-study.com,high,2026-11-26T17:15:27+00:00,2026-11-26T17:15:27+00:00,1,,Brand-specific lookalike subdomain hosting a phishing page impersonating Nvidia,phishing
-sha256,1a21bad1df69b51efebfd2fae849ac27722b0dfac7b1cb459cf81d38b36f9705,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Hash of the fa-solid-900.woff2 malicious sample listed in the IOC table,malware
-sha256,3b572a613f5013a64e1877dfed3873f2bcbd52e5259b199d41e02c33840abbcb,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Hash of the fa-solid-300.llf malicious sample in the IOC table,malware
-sha256,6200054e0ea8575c3af37e4da10e23249bf0a17d1d6843ecc81ee35af2f7d1f2,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Hash of the malicious tasks.json running the payload in the IOC table,malware
-sha256,90a3875ff84a53473107a03cec6ad19636da0cc0eccb02c036d03b8f2a5dff28,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Hash of the malicious tasks.json variant with Windows line endings,malware
-sha256,91e334655d31f84963e6b9369d41698f51b00d7a203cf314ceba01780e6f337c,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Hash of the malicious eslint.config.mjs payload in the IOC list,malware
-sha256,fbf0e36dd7eb1e70fc4868a8d0d0cd8f6c80753241cd88a3518f40e9a67d232e,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Hash of the malicious .vscode/tasks.json file in the IOC list,malware
-domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious assessment extension contacts to receive tasks and scripts, operated by attackers",c2
-domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,"Lookalike sender domain registered seven days before the phishing email, used for the recruitment lure",phishing
-domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,Fake hiring portal registered by the attackers for the fraudulent recruitment lure,malware
-ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address decoded from the NullReceiver wallet in the first-stage chain,malware
+sha256,1a21bad1df69b51efebfd2fae849ac27722b0dfac7b1cb459cf81d38b36f9705,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as a malware sample hash (fa-solid-900.woff2 payload variant).,malware
+sha256,3b572a613f5013a64e1877dfed3873f2bcbd52e5259b199d41e02c33840abbcb,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as the fa-solid-300.llf malware sample hash.,malware
+sha256,6200054e0ea8575c3af37e4da10e23249bf0a17d1d6843ecc81ee35af2f7d1f2,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as a malicious .vscode/tasks.json file hash.,malware
+sha256,90a3875ff84a53473107a03cec6ad19636da0cc0eccb02c036d03b8f2a5dff28,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as a malicious tasks.json file hash.,malware
+sha256,91e334655d31f84963e6b9369d41698f51b00d7a203cf314ceba01780e6f337c,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as a malicious eslint.config.mjs file hash.,malware
+sha256,fbf0e36dd7eb1e70fc4868a8d0d0cd8f6c80753241cd88a3518f40e9a67d232e,high,2026-11-26T16:09:34.788059+00:00,2026-11-26T16:09:34.788059+00:00,1,,Listed in the IOC table as a malicious .vscode/tasks.json hash.,malware
+domain,api.huntrole.com,high,2026-11-26T16:09:31.585179+00:00,2026-11-26T16:09:31.585179+00:00,1,,"Server the malicious VS Code extension contacts on every start to receive tasks, linked to the attacker's huntrole.org lure.",c2
+domain,huntrole.org,high,2026-11-26T15:44:32+00:00,2026-11-26T16:09:31.585179+00:00,2,,Recently registered sender and lure domain for the fake recruitment campaign.,phishing
+domain,accurasofthire.com,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,3,,"Fake hiring portal registered by the attacker for the fraudulent recruitment campaign, a lookalike-style lure domain.",malware
+ipv4,103.179.142.155,high,2026-11-13T17:04:34+00:00,2026-11-26T15:44:32+00:00,2,,C2 server address decoded from the attacker's NullReceiver wallet data.,malware
 domain,beta666888.cc,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,"Server address the buyer configures in the builder-generated RAT payloads, operating as the C2 backend for the seller's toolkit",c2
 domain,esou.bond,high,2026-11-26T15:06:20+00:00,2026-11-26T15:06:20+00:00,1,,Seller's domain hosting 102 numbered subdomain download-page templates used to spread the RAT to victims,malware|fake_software
 ipv4,118.45.196.225,high,2026-10-05T13:30:43.355486+00:00,2026-11-26T15:05:50.662051+00:00,2,,Listed in the Cling C2/payload distribution URL list as an attacker-operated host serving alya binaries on port 800,malware
@@ -1764,8 +1797,8 @@ md5,d0e0afa502fea2beea301ab04bd7d78c,high,2026-11-26T11:16:35+00:00,2026-11-26T1
 sha1,a06d9df103098d088c25d86138e26b71799adb3c,high,2026-11-26T11:16:35+00:00,2026-11-26T11:16:35+00:00,1,,SHA1 file hash of the KeefStealer malware sample listed in the IOC/YARA section,malware
 sha256,a023f69f7522d547c6b1430fb79595f1b9cf0b9c7de8a54623b02f0ec0f4217e,high,2026-11-26T11:16:35+00:00,2026-11-26T11:16:35+00:00,1,,SHA256 file hash of the KeefStealer malware sample listed in the IOC/YARA section,malware
 ipv4,156.234.43.98,high,2026-11-26T09:20:53+00:00,2026-11-26T09:20:53+00:00,1,,Decoded C2 IP address used by the malware loader,c2
-sha256,b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5,high,2026-11-26T02:02:45.082472+00:00,2026-11-26T02:02:45.805175+00:00,1,,SHA-256 of the malicious api.js loader listed in the IOC section as attacker artefact.,supply_chain|malware
-sha256,8d463b9511a97b3f73f00acdc2b5ea7ffea64546c93c6898fb70e97f4737b391,high,2026-11-26T02:02:45.082472+00:00,2026-11-26T02:02:45.082472+00:00,1,,SHA-256 of the malicious package.json listed in the article's IOC list as attacker artefact.,malware
+sha256,b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5,high,2026-11-26T02:02:45.082472+00:00,2026-11-26T02:02:45.805175+00:00,1,,"SHA-256 of the malicious api.js loader payload, listed as an IOC.",supply_chain|malware
+sha256,8d463b9511a97b3f73f00acdc2b5ea7ffea64546c93c6898fb70e97f4737b391,high,2026-11-26T02:02:45.082472+00:00,2026-11-26T02:02:45.082472+00:00,1,,"SHA-256 of the malicious package.json listed in the indicators of compromise, identifying attacker-produced malware artefact.",malware
 domain,cloaderx.sytes.net,high,2026-11-25T19:44:32+00:00,2026-11-25T19:44:32+00:00,1,,Named as the C2 domain the LuaJIT dropper calls back to; dynamic DNS subdomain used for malware callbacks,c2|dynamic_dns
 domain,5vobauua3ojpklx.icu,high,2026-11-17T01:07:09.668295+00:00,2026-11-25T10:53:55+00:00,7,,"Attacker server that served the second-stage script to iPhones and iPads, listed in the confirmed attacker list and hosts.",malware
 domain,eil786npto9u5bq.icu,high,2026-11-17T02:12:41+00:00,2026-11-25T10:53:55+00:00,6,,Listed in the attacker hosts indicator list alongside other attacker domains.,malware
@@ -1787,8 +1820,8 @@ domain,cnpcyprus.net,high,2026-11-24T14:13:55+00:00,2026-11-24T14:13:55+00:00,1,
 domain,nl-backend.cnpcyprus.net,high,2026-11-24T14:13:55+00:00,2026-11-24T14:13:55+00:00,1,,"Backend endpoint that the NetLock RMM installer communicates with, part of actor-controlled cnpcyprus.net infrastructure",c2
 domain,legal-creditkarma.com,high,2026-11-24T13:30:06+00:00,2026-11-24T13:30:06+00:00,1,,Lure domain registered by the adversary for phishing,phishing
 domain,gta6cloud.com,high,2026-11-24T10:15:09+00:00,2026-11-24T10:15:09+00:00,1,,Malicious site distributing a fake GTA VI client via ClickFix malware,malware|fake_software
-ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Earlier C2 server in the wallet heartbeat history,c2
-ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,C2 server the wallet pointed to for one heartbeat in the timeline,c2
+ipv4,103.179.143.219,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,Earlier C2 server in the attacker's heartbeat timeline.,c2
+ipv4,23.27.13.72,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,C2 server the attacker's wallet pointed to for one heartbeat.,c2
 sha256,48cf14560a8c2c5eaa984078cb345a81bc6d49d6695a06851499a3a31260aa91,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,SHA-256 of enterotoxin.exe RAT sample described in article,malware
 sha256,ca2b7eced5937817b2aca2d50542d2e171bc95593be72a94c158616ed17a5334,high,2026-11-24T00:00:00+00:00,2026-11-24T00:00:00+00:00,1,,SHA-256 of obfuscated JavaScript dropper/stealer in malicious npm packages,malware|supply_chain
 domain,tascredit-pay.com,high,2026-11-23T22:10:01+00:00,2026-11-23T22:10:01+00:00,1,,"Hardcoded C2 endpoint of the backdoor's remote-control module, unrelated to the vendor and attacker-controlled",c2
